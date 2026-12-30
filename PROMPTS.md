@@ -713,3 +713,229 @@ Do not invent human listening approval.
 Do not generate production beat data before receiving
 the approved production song.
 Do not begin final timeline construction yet.
+
+## Request 10
+
+Project responsibility update:
+
+Liat is now responsible for finalizing the original Hebrew
+lyrics and producing the selected song in Suno.
+
+Livnat will assist with media research, licensing
+documentation and independent creative review.
+
+Do not wait specifically for Livnat's song delivery.
+
+The final production song will be supplied by Liat.
+Update COLLABORATION.md and TASKS.md accordingly.
+
+Preserve Livnat's genuine contribution as the original
+lyric author.
+
+## Request 11
+
+# HW5 – Phase 2B: Production Song Analysis and Controlled Music Experiment
+
+Continue the existing project:
+
+**JUST ONE MORE PROMPT – לבנת וליאת נגד הטוקנים**
+
+Group: LIATLVNT
+
+Repository:
+https://github.com/liatkaf/HW5-Beat-Synced-Video
+
+Project directory:
+[local project directory]
+
+## Current status
+
+- Phase 1 has been completed and published.
+- Phase 2A has been completed and published.
+- The reusable beat detection pipeline passed all 13 automated tests.
+- Both original production song versions have now been downloaded and placed in the local project directory.
+- Livnat created Version A.
+- Liat created Version B using Suno's Reuse Prompt feature.
+- The intended controlled variable was the requested musical tempo:
+  - Version A: 108 BPM.
+  - Version B: 120 BPM.
+- The lyrics and musical style were retained when producing Version B.
+
+Do not wait for additional music delivery from Livnat.
+
+## 1. Locate and preserve the production audio files
+
+Inspect the project directory and identify the two newly added audio files.
+
+For each file:
+
+- Verify format and integrity.
+- Record its exact filename.
+- Record its SHA-256 hash.
+- Identify the associated song version using filenames and available metadata.
+- Preserve the original files without modification.
+- Ensure raw audio files are excluded from the public repository.
+
+If the available evidence cannot establish which file corresponds to which version, document that uncertainty instead of guessing.
+
+## 2. Analyze both versions independently
+
+Use the existing, validated scripts/analyze_audio.py pipeline.
+
+Run actual audio analysis on both production songs.
+
+For each version, measure:
+
+- Actual duration.
+- Actual BPM.
+- Number of detected beats.
+- First and last beat timestamps.
+- Beat interval consistency.
+- Opening beat detection.
+- Tempo stability.
+- Frame quantization error at 30 fps.
+- Suitability for synchronized editing.
+
+Generate separate analysis files and waveform visualizations for both versions.
+
+Use separate candidate output directories to prevent overwriting existing artifacts or generating ambiguous results.
+
+Validate the outputs against the lecturer's beats.example.json schema.
+
+## 3. Compare both versions
+
+Create a structured comparative analysis containing:
+
+| Measurement | Version A | Version B |
+|-------------|-----------|-----------|
+| Creator | Livnat | Liat |
+| Requested BPM | 108 | 120 |
+| Measured BPM | Actual result | Actual result |
+| Duration | Actual result | Actual result |
+| Detected beats | Actual result | Actual result |
+| Beat stability | Actual result | Actual result |
+| Quantization error | Actual result | Actual result |
+| Compliance with 30–60 second requirement | Result | Result |
+| Technical suitability for editing | Result | Result |
+
+Only include measurements obtained from actual analysis.
+
+Explain how the requested BPM relates to the measured BPM.
+
+Clearly distinguish the single intentionally changed prompt parameter from other differences that may naturally occur during AI music generation.
+
+## 4. Verify lecturer requirements
+
+Evaluate both songs against all applicable lecturer requirements.
+
+In particular:
+
+- Song duration between 30 and 60 seconds.
+- Original song.
+- Clear, measurable beat.
+- Lyrics containing 8–12 lines.
+- Maximum 7 words per line.
+- Verse, chorus and ending.
+- A controlled two-version musical experiment.
+- An authentic human lyric modification.
+
+Do not assume lyrics or human modifications are verified if the supporting evidence is missing.
+
+Report any compliance issues and propose practical corrections without changing the original recordings.
+
+## 5. Technical recommendation and human approval
+
+Recommend the stronger song for the final music video, based on measurable characteristics and technical suitability.
+
+Prepare a concise human listening checklist covering:
+
+- Clarity of the Hebrew lyrics.
+- Vocal quality.
+- Humor and personality.
+- Musical energy.
+- Suitability for the planned animated video.
+- Audible beat consistency.
+
+Present the recommendation to Liat for final approval.
+
+Do not fabricate human listening results.
+
+Do not permanently designate the final production track before human approval.
+
+## 6. Prepare the production handoff
+
+After the selected version is approved:
+
+- Preserve both original source files.
+- Prepare the selected local production track as song.mp3.
+- Generate the final beats.json.
+- Generate artifacts/beats.png.
+- Generate artifacts/beat-analysis.json.
+- Prepare a local production click-track for optional listening verification.
+- Record actual duration and measured BPM.
+- Prepare the audio data required for the subsequent storyboard and timeline construction.
+
+## 7. Documentation
+
+Update:
+
+- README.md
+- TASKS.md
+- REQUIREMENTS.md
+- PROMPTS.md
+- ai-usage.md
+- COLLABORATION.md
+- style.md
+
+Create a dedicated music-experiment.md report.
+
+Also generate a comparative visual chart showing the measured characteristics of both versions.
+
+Accurately document Livnat's original songwriting contribution and Liat's production and analysis contribution.
+
+## 8. Security and GitHub
+
+The repository is public.
+
+Do not upload the original MP3 files or other restricted audio artifacts unless public redistribution is explicitly authorized.
+
+Do not download additional music from external sources. Work only with the audio files already provided in the local project directory.
+
+Publish only approved code, documentation and permissible analysis evidence.
+
+Preserve all existing Git history.
+
+Do not overwrite Livnat's independent contributions.
+
+If the local repository is behind remote main, safely inspect and synchronize it without discarding uncommitted work.
+
+## 9. Autonomous execution
+
+Perform all technical work independently.
+
+Reuse the existing Phase 2A pipeline rather than rebuilding it.
+
+Run the relevant automated tests and verify the actual production results.
+
+If environment restrictions prevent FFmpeg, Python or uv execution, prepare a validated PowerShell script for normal Windows PowerShell.
+
+Do not invent any measurements, listening approvals or publication results.
+
+Pause only at the required final human song-selection checkpoint.
+
+## Final report
+
+Provide:
+
+1. Identified audio files.
+2. Actual measurements for both versions.
+3. Comparative analysis and visualizations.
+4. Lecturer compliance assessment.
+5. Technical recommendation.
+6. Remaining human approvals.
+7. Files generated.
+8. Test results.
+9. GitHub status.
+10. Readiness for Phase 3.
+
+Do not begin final storyboard construction or video rendering until the production song has been selected.

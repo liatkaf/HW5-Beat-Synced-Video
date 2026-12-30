@@ -215,7 +215,8 @@ def audit_attacks(samples: np.ndarray, rate: int, entries: list[dict], fps: int)
             "max_frame_to_attack_ms": round(1000 * max(frame_errors), 4) if frame_errors else None}
 
 
-def analyze(samples: np.ndarray, rate: int, fps: int = 30, bpm_hint: float | None = None) -> tuple[dict, dict]:
+def analyze(samples: np.ndarray, rate: int, fps: int = 30, bpm_hint: float | None = None,
+            candidate_review: bool = False) -> tuple[dict, dict]:
     if isinstance(rate, bool) or not isinstance(rate, int) or rate < 8000 or isinstance(fps, bool) or not isinstance(fps, int) or fps <= 0:
         raise ValueError("Sample rate must be at least 8000 Hz and FPS positive")
     if samples.ndim != 1 or not len(samples) or not np.isfinite(samples).all():
@@ -262,17 +263,25 @@ def analyze(samples: np.ndarray, rate: int, fps: int = 30, bpm_hint: float | Non
                         "novelty": round(float(novelty[peak]), 5), "energy_rise": round(float(strength[energy_peak]), 5)})
     # Only interpolate a missing position bracketed by directly supported beats.
     # Opening and trailing gaps are never extrapolated without audio evidence.
+    grid_count = len(entries)
     confirmed = [i for i, entry in enumerate(entries) if entry["status"] != "unconfirmed_grid"]
-    if len(confirmed) < 3 or len(confirmed) < 0.65 * len(entries):
+    minimum_coverage = 0.40 if candidate_review else 0.65
+    if len(confirmed) < 3 or len(confirmed) < minimum_coverage * len(entries):
         raise ValueError("Too few grid positions supported by audio; review tempo or supply a BPM hint")
     excluded = entries[:confirmed[0]] + entries[confirmed[-1] + 1:]
     entries = entries[confirmed[0]:confirmed[-1] + 1]
-    if any(a["status"] == b["status"] == "unconfirmed_grid" for a, b in zip(entries, entries[1:])):
-        raise ValueError("Consecutive unsupported beats require manual review")
-    for i, entry in enumerate(entries):
-        if entry["status"] == "unconfirmed_grid":
-            entry["time"] = round((entries[i - 1]["time"] + entries[i + 1]["time"]) / 2, 6)
-            entry["status"] = "interpolated_review"
+    unsupported = [entry for entry in entries if entry["status"] == "unconfirmed_grid"]
+    if candidate_review:
+        # Candidate comparison must expose sparse evidence instead of inventing a
+        # continuous beat grid. A review output is not a production timing approval.
+        entries = [entry for entry in entries if entry["status"] != "unconfirmed_grid"]
+    else:
+        if any(a["status"] == b["status"] == "unconfirmed_grid" for a, b in zip(entries, entries[1:])):
+            raise ValueError("Consecutive unsupported beats require manual review")
+        for i, entry in enumerate(entries):
+            if entry["status"] == "unconfirmed_grid":
+                entry["time"] = round((entries[i - 1]["time"] + entries[i + 1]["time"]) / 2, 6)
+                entry["status"] = "interpolated_review"
     direct = [entry for entry in entries if entry["status"] in {"audio_onset", "opening_boundary"}]
     measured = direct if len(direct) >= 3 else [entry for entry in entries if entry["status"] != "interpolated_review"]
     slope, intercept = np.polyfit([e["index"] for e in measured], [e["time"] for e in measured], 1)
@@ -287,6 +296,9 @@ def analyze(samples: np.ndarray, rate: int, fps: int = 30, bpm_hint: float | Non
     residuals = [abs(e["time"] - (float(intercept) + e["index"] * float(slope))) for e in measured]
     counts = {status: sum(e["status"] == status for e in entries)
               for status in ("audio_onset", "opening_boundary", "spectral_only", "interpolated_review")}
+    intervals = np.diff([e["time"] for e in entries])
+    index_steps = np.diff([e["index"] for e in entries])
+    per_beat_intervals = intervals / index_steps
     attack_audit = audit_attacks(samples, rate, entries, fps)
     max_attack_error = attack_audit["max_frame_to_attack_ms"]
     diagnostics = {"duration_seconds": duration, "sample_rate": rate, "samples": len(samples),
@@ -298,8 +310,20 @@ def analyze(samples: np.ndarray, rate: int, fps: int = 30, bpm_hint: float | Non
                    "mean_measured_grid_residual_ms": round(1000 * float(np.mean(residuals)), 4),
                    "excluded_unsupported_boundary_positions": excluded_boundaries,
                    "excluded_terminal_boundary_positions": len(terminal),
+                   "candidate_review_mode": candidate_review,
+                   "candidate_grid_positions": grid_count,
+                   "unsupported_interior_positions": len(unsupported),
+                   "unsupported_interior_grid_seconds": [e["grid_seconds"] for e in unsupported],
+                   "unsupported_boundary_grid_seconds": [e["grid_seconds"] for e in excluded if e not in terminal],
+                   "supported_grid_fraction": round(len(confirmed) / max(1, grid_count - len(terminal)), 6),
+                   "interval_statistics": {"mean_seconds": round(float(np.mean(per_beat_intervals)), 6),
+                                           "standard_deviation_ms": round(float(np.std(per_beat_intervals) * 1000), 4),
+                                           "min_seconds": round(float(np.min(per_beat_intervals)), 6),
+                                           "max_seconds": round(float(np.max(per_beat_intervals)), 6),
+                                           "max_raw_gap_seconds": round(float(np.max(intervals)), 6),
+                                           "normalization": "interval divided by ordinal index difference"},
                    "attack_audit": attack_audit,
-                   "review_required": bool(counts["spectral_only"] or counts["interpolated_review"] or excluded_boundaries
+                   "review_required": bool(counts["spectral_only"] or counts["interpolated_review"] or excluded_boundaries or unsupported
                                            or max(residuals) > 1 / fps or max_attack_error is None
                                            or max_attack_error > 1000 / fps),
                    "beat_details": entries}
@@ -408,6 +432,14 @@ def write_waveform(path: Path, samples: np.ndarray, rate: int, beats: dict, diag
             color = marker if entry["status"] in {"audio_onset", "opening_boundary"} else uncertain
             image[top:bottom, x] = color
             image[top:top + 5, max(left, x - 2):min(right, x + 3)] = color
+        if diagnostics.get("candidate_review_mode"):
+            missing = diagnostics["unsupported_interior_grid_seconds"] + diagnostics["unsupported_boundary_grid_seconds"]
+            for time in missing:
+                if not 0 <= time < stop:
+                    continue
+                x = left + round(time / stop * (right - left - 1))
+                for y in range(top, bottom, 10):
+                    image[y:min(y + 5, bottom), x] = uncertain
     def chunk(name: bytes, data: bytes) -> bytes:
         return struct.pack(">I", len(data)) + name + data + struct.pack(">I", zlib.crc32(name + data) & 0xffffffff)
     raw = b"".join(b"\x00" + row.tobytes() for row in image)
@@ -426,6 +458,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--click-track", type=Path, help="Optional temporary mixed click-track WAV")
     parser.add_argument("--fps", type=int, default=30)
     parser.add_argument("--bpm-hint", type=float, help="Optional requested tempo to resolve plausible octave ambiguity")
+    parser.add_argument("--candidate-review", action="store_true", help="Export supported candidate beats and flag gaps for review, without interpolating unsupported positions")
     args = parser.parse_args(argv)
     try:
         beat_path = args.output_dir / "beats.json"
@@ -439,7 +472,7 @@ def main(argv: list[str] | None = None) -> int:
         if args.audio.resolve().is_relative_to(project / "practice") and any(not p.is_relative_to(project / "work") for p in resolved):
             raise ValueError("Practice outputs must remain under the ignored work/ directory")
         samples, rate, decoder = load_audio(args.audio)
-        beats, diagnostics = analyze(samples, rate, args.fps, args.bpm_hint)
+        beats, diagnostics = analyze(samples, rate, args.fps, args.bpm_hint, args.candidate_review)
         diagnostics.update({"input_name": args.audio.name, "decoder": decoder,
                             "input_sha256": hashlib.sha256(args.audio.read_bytes()).hexdigest(), "numpy_version": np.__version__})
         for path in outputs:

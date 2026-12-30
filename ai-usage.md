@@ -10,4 +10,8 @@
 | 2026-12-30 | Liat/Codex | Collaborator invitation recovery | JSON-based idempotent script and simulated tests; local status report later records pending write invitation | 1 | unavailable |
 | 2026-12-30 | Liat/Codex | Phase 2A reusable beat detection | real local NumPy audio analysis, generated practice waveform/grid/click track, 13 automated tests and report | 1 | unavailable |
 | 2026-12-30 | Liat/Codex | Phase 2A handoff | retained test log and practice diagnostics, audited technical release and prepared production intake | 1 | unavailable |
-Livnat/Claude and Suno logs pending handoff. Record each future request, purpose, outcome and actual tokens where available. Local deterministic processing avoids repeated AI requests.
+| 2026-12-30 | Liat/Codex | Responsibility update | Liat responsible for Suno production and selection; Livnat remains original lyric author and independent reviewer | 1 | unavailable |
+| 2026-12-30 | Livnat/Suno | Version A generation | 108 BPM requested, actual source supplied | unavailable | unavailable |
+| 2026-12-30 | Liat/Suno | Version B via Reuse Prompt | 120 BPM requested, intended tempo-only change; source supplied | unavailable | unavailable |
+| 2026-12-30 | Liat/Codex | Phase 2B candidate comparison | both MP3s fully decoded locally, supported-beat grids analyzed, embedded lyric metadata checked, 14 tests passed, chart and report prepared | 1 | unavailable |
+Exact Suno prompts, request counts, Claude logs and actual tokens pending handoff. Record each future request, purpose, outcome and actual tokens where available. Local deterministic processing avoids repeated AI requests.

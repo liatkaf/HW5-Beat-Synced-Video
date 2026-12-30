@@ -78,6 +78,19 @@ class AnalysisTests(unittest.TestCase):
         self.assertGreater(diagnostics["opening_beats_first_5s"], 0)
         self.assertEqual(len(result["beats"]), 15)
 
+    def test_candidate_review_never_invents_consecutive_missing_beats(self):
+        rate = 16000
+        samples = pulse_train(rate, 12, 120)
+        samples[round(4.9 * rate):round(5.9 * rate)] = 0
+        with self.assertRaisesRegex(ValueError, "Consecutive unsupported beats"):
+            analyze(samples, rate)
+        result, diagnostics = analyze(samples, rate, candidate_review=True)
+        self.assertTrue(diagnostics["review_required"])
+        self.assertEqual(diagnostics["unsupported_interior_positions"], 2)
+        self.assertEqual(diagnostics["beat_status_counts"]["interpolated_review"], 0)
+        self.assertEqual(len(result["beats"]), 22)
+        self.assertFalse(any(4.9 <= beat < 5.9 for beat in result["beats"]))
+
     def test_invalid_audio(self):
         for samples, rate in ((np.array([]), 16000), (np.zeros(64000), 16000), (np.ones(10), 16000),
                               (np.array([float("nan")]), 16000), (np.ones((3, 3)), 16000), (np.ones(100), 0)):
