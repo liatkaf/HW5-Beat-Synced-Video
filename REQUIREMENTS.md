@@ -10,8 +10,8 @@ Sources: lecturer slides practice stages (S1–S13), theory, unchanged check_pro
 | 5 | S4 | Original 30–60 s song, clear drum; Hebrew project choice | song.mp3 | probe and listen | Pending |
 | 6 | S4 | Five style elements, requested BPM | style.md | emotion genre instruments voice BPM | Pending |
 | 7 | S4 | ≥2 versions one controlled variable; download selected only | comparison notes | compare prompts and decision | Pending |
-| 8 | S5 | Actual BPM 60–200, beat timestamps, one-line summary | beats.json / script | audio analysis and checker | Pending |
-| 9 | S5 | Waveform, intro coverage, click audition, half/double tempo | artifacts/beats.png / corrections | ear check | Pending |
+| 8 | S5 | Actual BPM 60–200, beat timestamps, one-line summary | beats.json / script | audio analysis and checker | Practice pipeline verified; production pending |
+| 9 | S5 | Waveform, intro coverage, click audition, half/double tempo | artifacts/beats.png / corrections | ear check | Practice waveform, intro and click sample check complete; production and human listening pending |
 | 10 | S6 | Shot list per section, type, English search, calculate count, vary neighbors | shotlist.json | human review | Pending |
 | 11 | S6–7 | Human approval before acquiring; rejected proposal | approval log / README | approval timestamp | Pending |
 | 12 | S7 | ≥8 distinct licensed clips, only needed seconds | clips/ and sources.csv | count and license review | Pending |
