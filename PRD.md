@@ -1,0 +1,4 @@
+# Product requirements
+JUST ONE MORE PROMPT / לבנת וליאת נגד הטוקנים. LIATLVNT.
+A humorous original Hebrew musical satire of two AI-course students, using cinematic 3D animation, affectionate self-deprecation and perseverance. Audience: classmates and lecturer. Song is the leading track, 30–60 s, target 45–55 s. Eight distinct licensed clips; beat-driven JSON, faster chorus, overlays, title and synchronized Hebrew. Rebuild in one command and replace clip via JSON only. Final <95 MB. Initial plan 1920×1080, CFR 30, H.264/yuv420p and AAC MP4; lecturer example 1280×720 is fallback if needed.
+Livnat/Claude own creative choices; Liat/Codex own technical implementation. No production or creative timing in Phase 1. The student confirmed Homework 5 is paired, while the slides describe an individual classroom exercise. One shared film, public repository and report for LIATLVNT; Moodle instructions have not been independently inspected.

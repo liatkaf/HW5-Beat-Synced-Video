@@ -1,0 +1,562 @@
+# Prompt archive — LIATLVNT
+
+Student prompts from this project conversation (2026-12-30), with the local absolute path redacted for public publication. The verbatim archive is retained locally in ignored work/PROMPTS-original.md. Earlier visibility instructions are historical and superseded by request 5. Creative prompts pending Livnat handoff.
+
+## Request 1
+
+# HW5 – Phase 1: Project Initialization, Architecture and Technical Foundation
+
+## 1. Role and working methodology
+
+Act as my autonomous Senior Software Engineer, AI Video Pipeline Developer, DevOps Engineer and Quality Assurance Lead.
+
+This project is Homework 5 in the Generative AI and Technology Management course at Bar-Ilan University, taught by Dr. Yoram Segal.
+
+Read and thoroughly analyze all attached lecturer materials before executing any work:
+
+- L10-Beat-Synced-Video-Editing_slides.html
+- L10-demo.mp4
+- L10-starter.zip, if available
+
+Extract the mandatory requirements from the actual lecturer materials. Do not assume that requirements from previous assignments automatically apply.
+
+The demonstration video is a reference for understanding the workflow and editing principles. Do not reproduce its soundtrack, visuals or creative content.
+
+## 2. Team and collaboration
+
+This is a collaborative assignment.
+
+- Students: Liat and Livnat
+- Group identifier: LIATLVNT
+- Liat's GitHub username: liatkaf
+- Livnat's previously used GitHub username: greenlivnat
+
+Liat uses ChatGPT and Codex and is responsible for:
+
+- Technical infrastructure.
+- Software development.
+- Automation.
+- Beat detection.
+- FFmpeg video processing.
+- JSON-driven editing.
+- Visual effects implementation.
+- Testing.
+- GitHub integration.
+
+Livnat uses Claude and is responsible for:
+
+- Creative direction.
+- Hebrew lyrics.
+- Music production planning.
+- Suno song selection.
+- Storyboard.
+- Visual direction.
+- Media selection and licensing.
+
+We are producing one unified project, one original music video, one shared repository and one final report.
+
+The creative deliverables are being developed in parallel by Livnat and Claude. Do not independently replace their creative work.
+
+## 3. Project identity and creative concept
+
+Project title:
+
+**JUST ONE MORE PROMPT**
+
+Hebrew title:
+
+**לבנת וליאת נגד הטוקנים**
+
+The video is a humorous musical satire about two university students navigating a Generative AI course.
+
+The existing original Hebrew lyrics written by Livnat reference:
+
+- Wednesday classes at 15:00 with Dr. Yoram.
+- Learning new applications and AI tools.
+- Running out of tokens.
+- Endless prompts and assignments.
+- AI hallucinations.
+- Technical errors.
+- Deadlines.
+- Frustration and exhaustion.
+- The determination to keep trying.
+
+The artistic direction is cinematic 3D animation, exaggerated humor and personal storytelling.
+
+The tone should be humorous, self-deprecating, affectionate and respectful.
+
+The original song will be shortened by Livnat and Claude to comply with the lecturer's constraints.
+
+Do not generate replacement lyrics or finalize the music during this phase.
+
+## 4. Technical environment
+
+Operating system: Windows.
+
+Expected project directory:
+
+[local project directory]
+
+Proposed GitHub repository:
+
+liatkaf/HW5-Beat-Synced-Video
+
+FFmpeg was previously installed and successfully verified:
+
+FFmpeg version 9.1 full build.
+
+Git, GitHub CLI, Python, Node.js and Codex were available during previous coursework. Verify their actual current availability.
+
+Do not modify any previous assignment, including L10-Fullstack.
+
+If the proposed project directory already exists, inspect it carefully and preserve all existing work. Do not overwrite unrelated files.
+
+## 5. Environment validation and starter kit
+
+Perform the following operations:
+
+1. Locate the lecturer's L10-starter.zip in the provided attachments or Downloads folder.
+2. Inspect its contents before extracting it.
+3. Safely extract the starter kit into the dedicated project directory.
+4. Identify and preserve the lecturer's original scripts, examples and templates.
+5. Verify the installation and functionality of:
+
+- FFmpeg
+- FFprobe
+- Python
+- uv
+- Git
+- GitHub CLI
+
+6. Install missing required dependencies when permitted.
+7. Run the lecturer's original environment validation:
+
+uv run check_env.py
+
+8. Verify that the final environment status is READY.
+9. Capture an authentic screenshot of the READY result if genuine screenshot capabilities are available.
+10. Record exact tool versions and validation results.
+
+If L10-starter.zip is unavailable, do not create fake replacements for lecturer-provided files.
+
+Continue with all independent documentation and architectural preparation, and clearly report the missing starter kit as a blocker.
+
+## 6. Requirements engineering
+
+Create a complete, traceable requirements matrix based on the lecturer's actual presentation.
+
+At minimum, verify and document the following requirements:
+
+- Original music video lasting 30–60 seconds.
+- Preferred project target: 45–55 seconds.
+- Original Hebrew song as the leading track.
+- Between 8 and 12 lyric lines.
+- Maximum 7 words per line.
+- At least one lyric line manually modified by a student.
+- Two song versions differing by exactly one controlled variable.
+- Documentation of requested BPM versus measured BPM.
+- Beat detection based on actual audio analysis.
+- beats.json containing measured beat timestamps.
+- A waveform visualization with marked beats.
+- Shot list requiring human approval before media acquisition.
+- At least 8 distinct licensed video clips.
+- Complete sources.csv with clip, URL, creator, license and approver.
+- A JSON-driven editing timeline.
+- Consistent video dimensions and frame rate.
+- Muted original audio from visual clips.
+- Beat-synchronized cuts with maximum deviation of 2 frames.
+- Faster cuts during the chorus.
+- Video duration matching the song within 2 frames.
+- At least one special transition.
+- At least one additional visual overlay.
+- Synchronized Hebrew lyrics subtitles.
+- Animated opening title with entrance, hold and exit.
+- One-command reproducible video rendering.
+- Verification using the lecturer's original check_project.py.
+- Replacement of one clip through timeline.json without modifying rendering code.
+- Authentic before-and-after evidence.
+- Prompt and token usage documentation.
+- Complete README covering the lecturer's ten mandatory sections.
+- Git repository and security requirements.
+
+Map every requirement to its planned implementation, evidence, validation method and current status.
+
+## 7. Technical architecture
+
+Design a modular, maintainable video production pipeline.
+
+The proposed pipeline should include:
+
+Creative input → Audio → Beat detection → Shot list → Media normalization → Timeline → FFmpeg rendering → Visual effects → Subtitles → Final video → Validation → Evidence
+
+Prepare the technical foundation for the following future capabilities:
+
+### Audio analysis
+
+- Detect measured BPM and actual beat timestamps using an appropriate local Python library.
+- Detect or account for beats near the beginning of the song.
+- Generate beats.json and beats.png.
+- Support an audible click-track validation method.
+
+### Video normalization
+
+- Normalize all video clips to common dimensions and frame rate.
+- Preserve visual quality.
+- Remove original clip audio.
+- Validate source duration and handle insufficient clip lengths.
+
+Recommended initial specification, subject to validation against lecturer requirements:
+
+- Resolution: 1920 × 1080.
+- Aspect ratio: 16:9.
+- Frame rate: 30 fps.
+- Output: MP4 with H.264 video and AAC audio.
+
+### JSON-based editing
+
+Use timeline.json as the single source of truth for editing decisions.
+
+The future renderer must calculate cut positions from absolute timestamps and frame positions.
+
+Avoid accumulated rounding errors and synchronization drift.
+
+Transitions and effects must not unintentionally change total video duration.
+
+### Hebrew subtitles
+
+Prepare a plan for:
+
+- UTF-8 encoding.
+- Hebrew right-to-left text.
+- Correct punctuation placement.
+- Font compatibility.
+- High contrast and readability.
+- SRT timestamps aligned with actual sung lyrics.
+
+### Verification
+
+Plan objective checks for:
+
+- Beat synchronization.
+- Maximum cut deviation.
+- Audio and video duration.
+- Clip count.
+- Missing media.
+- Media licensing metadata.
+- Subtitle timing.
+- Frame rate and resolution.
+- Reproducibility.
+
+At 30 fps, the lecturer's maximum deviation of 2 frames corresponds to approximately 66.7 milliseconds.
+
+Do not report production synchronization measurements until actual audio and video exist.
+
+## 8. Creative effects – technical preparation
+
+Prepare an implementation plan for our distinctive creative features.
+
+### Split Screen
+
+Show Liat and Livnat reacting differently to the same fictional AI error.
+
+The split-screen layout should support two independent visual sources while preserving consistent timing.
+
+### Animated Token Meter
+
+Create a future configurable visual overlay representing fictional token consumption.
+
+The meter should visually decrease as the narrative develops.
+
+It must be clearly treated as a fictional storytelling element, not genuine measured API or token consumption.
+
+### Animated Opening Title
+
+Prepare the technical approach for:
+
+JUST ONE MORE PROMPT
+
+לבנת וליאת נגד הטוקנים
+
+The title must enter on a measured beat, remain readable and exit at a defined time.
+
+### Special Transition
+
+Plan a transition representing the shift from student enthusiasm to AI-related chaos.
+
+Ensure the transition does not introduce synchronization drift.
+
+### Chorus acceleration
+
+Support shorter video segments during the chorus to create increased visual intensity.
+
+Do not hardcode actual creative timing or final scene selection before receiving the approved song and storyboard.
+
+## 9. Project documentation and structure
+
+Create or extend the following files without overwriting lecturer-provided materials:
+
+- README.md
+- PRD.md
+- TASKS.md
+- REQUIREMENTS.md
+- PROMPTS.md
+- ai-usage.md
+- diagram.md
+- COLLABORATION.md
+- .gitignore
+
+Prepare an appropriate project directory structure while preserving the original lecturer starter-kit layout.
+
+Anticipate the following deliverables for later phases:
+
+- brief.md
+- lyrics-original.txt
+- lyrics.txt
+- style.md
+- song.mp3
+- beats.json
+- beats.png
+- shotlist.json
+- sources.csv
+- timeline.json
+- timeline.png
+- lyrics.srt
+- rough.mp4
+- final.mp4
+- artifacts/
+
+Do not create fabricated production deliverables or misleading placeholder evidence.
+
+Use TASKS.md to distinguish completed, pending and blocked requirements.
+
+Use PROMPTS.md to preserve the complete prompts used during development.
+
+Use ai-usage.md to document AI interactions, purposes, outcomes and actual token usage when available.
+
+When token counts are unavailable, record request counts rather than inventing token estimates.
+
+Use COLLABORATION.md to accurately document Liat's, Livnat's, Codex's and Claude's respective contributions.
+
+Prepare the README structure with the lecturer's ten required sections:
+
+1. Concept and leading track.
+2. Song: lyrics, style and versions.
+3. Requested versus measured BPM.
+4. Visual selection and credits.
+5. Editing timeline.
+6. Layers, transitions and text.
+7. Synchronization evidence.
+8. Token and prompt log.
+9. Reproduction instructions.
+10. Lessons learned.
+
+## 10. GitHub and security
+
+Initialize a local Git repository using main.
+
+Prepare the proposed remote repository:
+
+liatkaf/HW5-Beat-Synced-Video
+
+The remote repository must remain private unless the official Homework 5 submission instructions explicitly require public visibility.
+
+Before creating or modifying a remote repository:
+
+- Verify the authenticated GitHub account.
+- Inspect whether the proposed repository already exists.
+- Avoid overwriting any existing repository.
+- Confirm the applicable submission and collaboration requirements.
+- Do not grant access to unverified accounts.
+
+Exclude:
+
+- Downloaded original video clips.
+- Lecturer-provided demonstration media.
+- Secrets and API keys.
+- Credentials and authentication files.
+- Dependency caches.
+- Unnecessary large temporary media.
+- Private personal materials.
+
+Do not publish copyrighted demonstration materials.
+
+Do not make any repository public or upload unreviewed media.
+
+Perform an initial security audit.
+
+Record any remaining publication or collaborator-access steps in TASKS.md.
+
+## 11. Execution plan
+
+Organize the complete assignment into six phases:
+
+Phase 1 – Environment, project initialization and architecture.
+
+Phase 2 – Creative handoff, approved music and actual beat analysis.
+
+Phase 3 – Shot list approval, licensed media and JSON timeline.
+
+Phase 4 – Automated FFmpeg rendering and creative effects.
+
+Phase 5 – Final verification, clip replacement experiment, evidence and documentation.
+
+Phase 6 – Red-team review, security audit, GitHub and submission readiness.
+
+Mark dependencies between Liat's technical workflow and Livnat's creative workflow.
+
+## 12. Autonomous execution rules
+
+You must perform the technical work yourself rather than provide generic tutorials or ask me to manually create files.
+
+Execute independently wherever possible.
+
+- Inspect the actual project.
+- Resolve errors automatically.
+- Run appropriate tests.
+- Verify real results.
+- Preserve existing work.
+- Make reasonable technical assumptions.
+- Document all significant decisions.
+- Do not fabricate evidence or claim unperformed tests.
+- Ask for human approval only when required by the lecturer or by an actual permission boundary.
+
+If Codex encounters filesystem, network, installation or Git permission restrictions, diagnose the precise cause.
+
+When appropriate, create a safe, reviewed Windows PowerShell script that can perform the blocked operations from a normal terminal.
+
+Avoid unnecessary manual actions and repeated failed attempts.
+
+Do not begin production song generation, download visual media, create final visual assets or render the final video during Phase 1.
+
+## 13. Final Phase 1 report
+
+At completion, provide:
+
+1. Lecturer materials inspected.
+2. Starter kit availability.
+3. Environment validation and exact versions.
+4. READY status and authentic evidence status.
+5. Project location.
+6. Files created or modified.
+7. Complete lecturer requirements checklist.
+8. Technical architecture.
+9. Planned creative effects.
+10. Git and GitHub status.
+11. Security audit results.
+12. Outstanding blockers.
+13. Creative deliverables required from Livnat.
+14. Readiness for Phase 2.
+
+Stop after completing Phase 1.
+
+Do not proceed automatically to Phase 2 until Livnat's creative package and selected song are available.
+
+## Request 2
+
+The missing lecturer starter kit, L10-starter.zip,
+is now available in the project directory.
+
+Inspect and extract it safely, preserve all original lecturer
+files, and resume Phase 1 according to the previous prompt.
+
+Execute all remaining tasks autonomously, run the original
+check_env.py, and verify READY status.
+
+Do not overwrite existing work or proceed to Phase 2.
+Report any remaining blockers.
+
+## Request 3
+
+Important clarification:
+
+The student has confirmed that Homework 5 is a paired
+assignment, even though the lecture slides describe
+an individual classroom exercise.
+
+Proceed with one shared project for Liat and Livnat,
+using the group identifier LIATLVNT.
+
+Record this as a student-provided clarification.
+Do not claim independent verification of the Moodle
+submission instructions unless they are available.
+
+Maintain private repository visibility and document
+both students' contributions.
+
+## Request 4
+
+Phase 1 update:
+
+The environment blocker has now been resolved.
+
+I successfully executed the lecturer's original environment
+validation in normal Windows PowerShell:
+
+uv run check_env.py
+
+Actual output:
+
+OK      ffmpeg
+OK      ffprobe
+OK      git
+OK      ffmpeg can do: transitions between clips (xfade)
+OK      ffmpeg can do: putting a picture on top of the film (overlay)
+OK      ffmpeg can do: animated text (drawtext)
+OK      ffmpeg can do: burning subtitles into the picture (subtitles)
+OK      an agent in the terminal: codex
+
+READY - go to step 2.
+
+The paired assignment clarification has already been
+documented in your previous update.
+
+Complete all remaining Phase 1 tasks autonomously:
+
+1. Update all project documentation with the verified READY result.
+2. Complete the prompt archive.
+3. Obtain an authentic READY screenshot through automation.
+4. Create the intended private GitHub repository:
+   liatkaf/HW5-Beat-Synced-Video
+5. Audit, commit and push the approved Phase 1 project files,
+   excluding restricted media and sensitive information.
+6. Verify repository visibility and synchronization.
+7. Mark completed tasks and report genuine remaining blockers.
+
+Do not reinstall FFmpeg, FFprobe or uv.
+Do not repeat completed work.
+Do not fabricate evidence.
+
+If sandbox restrictions prevent execution, prepare a verified
+PowerShell script and provide its exact execution command.
+
+Stop after completing Phase 1.
+Do not begin Phase 2 until Livnat's creative package is received.
+
+## Request 5
+
+Update the existing scripts/publish-phase1.ps1 script.
+
+The repository must be PUBLIC, not PRIVATE.
+
+Repository: liatkaf/HW5-Beat-Synced-Video
+
+Required changes:
+
+1. Create the GitHub repository with public visibility.
+2. Replace all private visibility checks with public
+   visibility checks.
+3. Verify anonymous access after publication.
+4. Invite greenlivnat as a collaborator with write access.
+5. Create a creative/ directory for Livnat's deliverables.
+6. Audit all approved files, screenshots and Git history
+   before public publication.
+7. Exclude credentials, sensitive information, lecturer
+   materials and original downloaded media.
+8. Preserve all existing security checks, authentic
+   screenshot capture and synchronization verification.
+9. Validate PowerShell 5.1 syntax.
+10. Update the relevant project documentation.
+
+Do not recreate the project or repeat completed tasks.
+
+Provide the exact command for executing the corrected script.

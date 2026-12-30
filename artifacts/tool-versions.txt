@@ -1,0 +1,6 @@
+ffmpeg version 9.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
+ffprobe version 9.1-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers
+uv 0.13.13 (f213d1e48 2026-12-04 x86_64-pc-windows-msvc)
+Python 3.11.9
+git version 2.54.0.windows.1
+gh version 2.106.1 (2026-12-04)

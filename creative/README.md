@@ -1,0 +1,2 @@
+﻿# Creative handoff — Livnat
+Use this directory for reviewed creative deliverables and handoff notes: brief, original and revised lyrics, style, storyboard, comparison and selection notes, shot list, and AI usage log. Keep selected audio, unreviewed assets, personal material and original downloads local in ignored work/ or media/. Publication of creative files follows student approval and licensing review. No production files have been received yet.

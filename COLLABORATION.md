@@ -1,0 +1,7 @@
+# Collaboration
+Liat (liatkaf) supplied project scope, concept and archives; owns engineering. Livnat (greenlivnat, student-confirmed invitation recipient) wrote original lyrics as described by Liat, owns creative direction, style, Suno selection, storyboard and licenses. Codex inspected archives/slides/demo, initialized Git, checked environment and drafted architecture. Claude supports Livnat; no outputs/logs received yet.
+Handoff: approved brief.md, lyrics-original.txt and lyrics.txt with manual edit rationale, style.md (emotion, genre, instruments, voice, BPM), two versions' prompts differing by one variable, selection notes, authorized song.mp3, storyboard/section notes, prompt logs and actual token counts if available. Later human approval of shots and sources before acquisition.
+On 2026-12-30 Liat clarified that Homework 5 is a paired assignment despite the individual classroom exercise in the slides. The shared project, film, public repository and report belong to Liat and Livnat (LIATLVNT). Source: student-provided clarification; Moodle submission instructions have not been independently inspected. Both students' actual contributions will be documented throughout development.
+
+
+The latest student instruction explicitly authorizes a public repository and a write-access invitation to greenlivnat. The script checks the exact GitHub login, requests write permission after public verification, and records whether the invitation is pending or accepted. Creative handoff belongs under creative/ with unreviewed assets excluded from Git.
