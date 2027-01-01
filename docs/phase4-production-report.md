@@ -56,3 +56,7 @@ The lecturer's interpretation of eight stock clips embedded as substantial visua
 ## Phase 5 continuation
 
 The original `final.mp4` remains the verified baseline. See [creative polish report](phase5-creative-improvement.md), [subtitle correction](phase5-subtitles.md), [replacement experiment](phase5-replacement.md), [red team](phase5-red-team.md) and [submission checklist](phase5-submission-checklist.md) for the separate improved cut.
+
+## Phase 6 continuation
+
+The Phase 4 film remains the unchanged historical baseline. The student rejected the Phase 5 visual approach and requested direct use of the original approved storyboard. The new independent [storyboard master](phase6-production-report.md) and [16-scene fidelity gallery](../artifacts/phase6-validation/README.md) preserve all history.

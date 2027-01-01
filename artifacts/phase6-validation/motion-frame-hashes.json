@@ -1,0 +1,56 @@
+[
+  {
+    "scene": "S02",
+    "early_sha256": "4706083cb0533fa8b25ffafec1319e1f52ab7ff50c5ca03e0f928699f2270ea0",
+    "late_sha256": "754d3c70eb404cf498502fbe82b4ab1d866ddf40b625d97ac412e41086db7f46",
+    "different": true
+  },
+  {
+    "scene": "S04",
+    "early_sha256": "5003af92557179cc7420d5c784b7f03b32b4cf3446a49443a65d24f7af55ac38",
+    "late_sha256": "5e035ca97045b7c41578d0e5f3ef755b35862b4ca25c7dacc71ca39ca27a8d40",
+    "different": true
+  },
+  {
+    "scene": "S07",
+    "early_sha256": "95565e1e77e7d2fa78ae984c391c70301c0b31378a88e09b4b09b40ef81d2a3d",
+    "late_sha256": "89e57c3da60195e2bee6e904076a2ab717d9a190521175f8f98ff4b4d1b630c4",
+    "different": true
+  },
+  {
+    "scene": "S09",
+    "early_sha256": "f1126c65560881940bfd4fe59e9264b160007024c0769729615f1c88cdf1fe4d",
+    "late_sha256": "02fe57cb34d97818125ec3fb69351fff6edcc8b7d31276b6a5a4c3bdc0f78b1f",
+    "different": true
+  },
+  {
+    "scene": "S11",
+    "early_sha256": "caa4aa865b88bc30bb9cfb58d573536dd37c74d56d7a3f62e187f8d0f70491ec",
+    "late_sha256": "15dac6830b92cee617e16e271e731d3eb949e363968bb41dbbc3836c6cd036d8",
+    "different": true
+  },
+  {
+    "scene": "S12",
+    "early_sha256": "760d64e19d437bd3e214a097612ce732029745a663dd114d70c3d3da9d5daaa3",
+    "late_sha256": "43d2b4ebeda1f6cee9bf8722fc7432355b278b931362976fd26605402acd3a49",
+    "different": true
+  },
+  {
+    "scene": "S14",
+    "early_sha256": "bcf9786f985faa0926c792c572575122d90a40b5cbf6b5a061ff4d3137655214",
+    "late_sha256": "7b9c2c6cb59d5524273d19be8f165dd883ae0a47471dcd83eac08a891f616983",
+    "different": true
+  },
+  {
+    "scene": "S15",
+    "early_sha256": "54a23476c62392cf4aee4ba1daf7ddd6e3f9870267b54520543b6d03785e8252",
+    "late_sha256": "f840e52869221a84a55ba6f855cbf171174aabbbdc3322040a268b8231f58694",
+    "different": true
+  },
+  {
+    "scene": "S16",
+    "early_sha256": "d491e26488fd117628060449b6773032edb5a35f354616839b59435eb3f5b71f",
+    "late_sha256": "bb1486ca528130ed8dbc75a3139824b68c507817591f24c17c085e6c11a5aadc",
+    "different": true
+  }
+]

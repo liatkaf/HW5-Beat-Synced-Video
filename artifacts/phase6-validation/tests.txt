@@ -1,0 +1,38 @@
+test_candidate_review_never_invents_consecutive_missing_beats (test_analyze_audio.AnalysisTests.test_candidate_review_never_invents_consecutive_missing_beats) ... ok
+test_click_track_absolute_sample_positions_and_last_sample (test_analyze_audio.AnalysisTests.test_click_track_absolute_sample_positions_and_last_sample) ... ok
+test_compressed_decoder_contract_and_failure (test_analyze_audio.AnalysisTests.test_compressed_decoder_contract_and_failure) ... ok
+test_delayed_intro_at_another_tempo (test_analyze_audio.AnalysisTests.test_delayed_intro_at_another_tempo) ... ok
+test_detect_known_120_bpm_from_zero (test_analyze_audio.AnalysisTests.test_detect_known_120_bpm_from_zero) ... ok
+test_invalid_audio (test_analyze_audio.AnalysisTests.test_invalid_audio) ... ok
+test_missing_input_and_conflicting_paths (test_analyze_audio.AnalysisTests.test_missing_input_and_conflicting_paths) ... ok
+test_practice_artifacts_cannot_use_production_path (test_analyze_audio.AnalysisTests.test_practice_artifacts_cannot_use_production_path) ... ok
+test_wav_and_cli_outputs (test_analyze_audio.AnalysisTests.test_wav_and_cli_outputs) ... ok
+test_duration_boundaries_and_nonfinite_values (test_analyze_audio.SchemaTests.test_duration_boundaries_and_nonfinite_values) ... ok
+test_empty_array (test_analyze_audio.SchemaTests.test_empty_array) ... ok
+test_non_monotonic_or_duplicate (test_analyze_audio.SchemaTests.test_non_monotonic_or_duplicate) ... ok
+test_reject_invalid_fields (test_analyze_audio.SchemaTests.test_reject_invalid_fields) ... ok
+test_valid_schema_and_opening_zero (test_analyze_audio.SchemaTests.test_valid_schema_and_opening_zero) ... ok
+test_rejects_non_increasing_cues (test_lyric_review_cues.AcousticCueTests.test_rejects_non_increasing_cues) ... ok
+test_selects_measured_minima_near_anchors (test_lyric_review_cues.AcousticCueTests.test_selects_measured_minima_near_anchors) ... ok
+test_song_metadata_does_not_fabricate_synchronized_lyrics (test_lyric_review_cues.AcousticCueTests.test_song_metadata_does_not_fabricate_synchronized_lyrics) ... ok
+test_overlay_rejects_unsafe_geometry (test_lyric_review_cues.OverlayTests.test_overlay_rejects_unsafe_geometry) ... ok
+test_scene_relative_motion (test_lyric_review_cues.OverlayTests.test_scene_relative_motion) ... ok
+test_camera_filter_has_exact_frame_count (test_phase4_preparation.RenderTests.test_camera_filter_has_exact_frame_count) ... ok
+test_cut_gap (test_phase4_preparation.RenderTests.test_cut_gap) ... ok
+test_existing_proposal_frame_math (test_phase4_preparation.RenderTests.test_existing_proposal_frame_math) ... ok
+test_reject_proposal (test_phase4_preparation.RenderTests.test_reject_proposal) ... ok
+test_rtl_render_copy_preserves_text_and_timestamps (test_phase4_preparation.RenderTests.test_rtl_render_copy_preserves_text_and_timestamps) ... ok
+test_token_sequence (test_phase4_preparation.RenderTests.test_token_sequence) ... ok
+test_cut_order (test_phase4_preparation.ReviewTests.test_cut_order) ... ok
+test_hash_mismatch (test_phase4_preparation.ReviewTests.test_hash_mismatch) ... ok
+test_insufficient_beats (test_phase4_preparation.ReviewTests.test_insufficient_beats) ... ok
+test_invalid_line_bounds (test_phase4_preparation.ReviewTests.test_invalid_line_bounds) ... ok
+test_lyrics_mismatch (test_phase4_preparation.ReviewTests.test_lyrics_mismatch) ... ok
+test_overlapping_lines (test_phase4_preparation.ReviewTests.test_overlapping_lines) ... ok
+test_unapproved_review (test_phase4_preparation.ReviewTests.test_unapproved_review) ... ok
+test_valid_fixture (test_phase4_preparation.ReviewTests.test_valid_fixture) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 1.153s
+
+OK

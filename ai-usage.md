@@ -30,3 +30,7 @@ No new music or production images were generated during this resumed execution. 
 ## Phase 5
 
 One student Phase 5 direction and agent execution (repeated request recognized as the same task). Deterministic FFmpeg/Python production and isolated full-film replacement, browser playback verification and reporting. No ImageGen, music-generation or third-party transcription requests. Exact token consumption is unavailable.
+
+## Phase 6
+
+One student Phase 6 instruction, deterministic original-pixel restoration and animation (OpenCV/Pillow, FFmpeg), preliminary preview and two corrected full renders, full decoded audit and browser playback. No image generation or music generation requests were used; exact agent token consumption is unavailable.

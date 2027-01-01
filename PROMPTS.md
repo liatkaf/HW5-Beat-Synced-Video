@@ -2512,3 +2512,383 @@ validated PowerShell completion script.
 Do not submit to Moodle.
 
 Complete all feasible work in this execution.
+
+## Phase 6 full student request (verbatim with workstation path redacted)
+
+PHASE 6 — COMPLETE STORYBOARD-DRIVEN VIDEO REBUILD
+
+Project: HW5 — Beat-Synced Video Editing
+Group: LIATLVNT
+Students: Liat and Livnat
+Workspace: [redacted workstation path]
+Repository: https://github.com/liatkaf/HW5-Beat-Synced-Video
+
+Act as a senior animation director, cinematic editor,
+visual consistency specialist and FFmpeg engineer.
+
+CRITICAL STUDENT FEEDBACK:
+
+The student has rejected final-v2.mp4.
+
+The previous revisions did not remain sufficiently faithful
+to the original approved Phase 3 storyboard.
+
+This is NOT another polishing iteration.
+
+Create a completely new visual edit of the music video
+using the original approved 16-panel storyboard as
+the mandatory visual blueprint.
+
+Execute autonomously. Do not ask routine questions.
+Resolve technical issues independently and report
+limitations honestly at the end.
+
+1. PRESERVE ALL EXISTING WORK
+
+Read AGENTS.md, the original lecturer materials,
+REQUIREMENTS.md, storyboard.md, character-design.md,
+visual-direction.md and the existing production reports.
+
+Preserve:
+
+- final.mp4.
+- final-v2.mp4.
+- The approved Version B song.
+- All existing source media and original artwork.
+- Existing validation results and Git history.
+- Livnat's independent branch and contributions.
+
+Use drive D for all production and temporary files.
+
+The new deliverable must be named:
+
+final-v3-storyboard.mp4
+
+Do not overwrite either previous version.
+
+2. STORYBOARD IS THE SINGLE VISUAL SOURCE OF TRUTH
+
+Locate the original approved storyboard contact sheet
+and all 16 individual storyboard panels in:
+
+artifacts/phase3-review/
+
+Inspect the actual original images before production.
+
+Use the individual approved storyboard images directly
+as the visual foundation of the new film.
+
+Do not replace them with unrelated interpretations.
+
+Do not use Phase 4 or Phase 5 scene compositions
+as the starting point for this new edit.
+
+For every shot, preserve:
+
+- Original framing and composition.
+- Character poses and facial expressions.
+- Character appearance and clothing.
+- Lighting and color palette.
+- Original classroom environment.
+- Original visual objects.
+- Narrative purpose.
+
+Use clean, high-resolution individual assets.
+
+If only a contact-sheet crop is available, locate the
+original source or faithfully restore the individual
+panel at production resolution.
+
+Remove storyboard numbering and contact-sheet borders.
+
+The student should immediately recognize every scene
+from the approved storyboard when watching the film.
+
+3. EXACT SCENE-BY-SCENE REQUIREMENTS
+
+SCENE 01
+Liat and Livnat in the university classroom.
+Preserve the original composition with the wall clock.
+Clearly establish Wednesday at 15:00.
+
+SCENE 02
+Growing stacks of assignments and paperwork.
+Animate the increasing paper piles and arrows.
+Keep the original warm classroom atmosphere.
+
+SCENE 03
+Liat whispers to Livnat.
+Preserve the original intimate framing, dramatic
+expressions and whispering pose.
+
+SCENE 04
+The computer displays hallucinated objects:
+a yellow duck, rocket, pineapple and grand piano.
+
+These exact humorous objects are essential.
+Do not substitute generic technology graphics,
+glowing cubes or unrelated stock footage.
+
+SCENE 05
+Both characters react with exaggerated surprise
+while looking at the computer.
+
+SCENE 06
+Preserve the original diagonal split-screen.
+Liat is frustrated while Livnat continues typing.
+
+SCENE 07
+Both characters work behind separate laptop screens
+with purple document icons and loading indicators.
+
+SCENE 08
+Both students work intensely in the classroom.
+Preserve the original composition.
+
+SCENE 09
+A glowing document with a golden success checkmark.
+Animate the glow and success indicator.
+
+SCENE 10
+Multiple colorful prompt and interface cards appear
+around the laptop.
+
+SCENE 11
+A steaming coffee cup surrounded by colorful
+floating prompt cards.
+Preserve the original arrangement and visual language.
+
+SCENE 12
+A red system warning displayed on the laptop.
+Animate the warning and loading indicator.
+
+SCENE 13
+Exaggerated dramatic reactions in a split-screen.
+Preserve the character close-ups.
+
+SCENE 14
+Frozen cursor, ice effect and depleting token meter.
+Preserve the original dark technology interface.
+
+SCENE 15
+Dramatic red countdown above both students.
+Preserve their original determined expressions.
+
+SCENE 16
+Both characters smile with renewed hope.
+Preserve the golden token and original warm ending.
+Animate the final token as the humorous payoff.
+
+All 16 original storyboard concepts are mandatory.
+
+4. ANIMATION AND VISUAL QUALITY
+
+Animate the original storyboard artwork rather than
+placing generic graphic elements on top of it.
+
+Use available authorized animation capabilities.
+
+Where technically possible, animate:
+
+- Growing paper stacks.
+- Floating objects in the AI hallucination scene.
+- Loading progress bars.
+- Floating prompt cards.
+- Coffee steam.
+- Warning lights.
+- Frozen cursor effects.
+- Countdown digits.
+- Token depletion.
+- Golden final token.
+- Cinematic camera movement and subtle depth.
+
+Match the depth, colors, lighting and apparent
+three-dimensional style of the original artwork.
+
+Do not introduce:
+
+- Large rectangular stock-video windows.
+- Unrelated abstract technology footage.
+- Generic glowing cubes.
+- Flat labels that visually disconnect from the scene.
+- Unnecessary English interface captions.
+- New character designs.
+- Different illustration styles.
+
+If full character animation is not available,
+use faithful cinematic motion of the original artwork.
+
+Do not claim that animated still images constitute
+full character animation.
+
+Do not sacrifice storyboard fidelity merely to add motion.
+
+5. LICENSED FOOTAGE REQUIREMENT
+
+The lecturer's requirement for eight licensed video
+clips must still be addressed.
+
+Review the exact lecturer wording.
+
+Use the storyboard compositions as the visual priority.
+
+Where suitable, integrate licensed video material
+naturally into existing computer screens, interface
+elements, backgrounds or other appropriate areas.
+
+The footage must remain genuinely visible, meaningful,
+properly credited and compliant with the assignment.
+
+Do not replace an original storyboard scene with
+an unrelated full-screen stock video.
+
+Do not use tiny or invisible footage merely to
+artificially satisfy the required clip count.
+
+If the original eight sources do not fit the storyboard,
+select more suitable licensed sources where possible.
+
+If strict storyboard fidelity and the lecturer's
+footage requirement genuinely conflict, document the
+specific conflict and preserve the approved visual
+master rather than silently compromising its design.
+
+Do not falsely claim lecturer compliance.
+
+6. APPROVED SONG AND SUBTITLES
+
+Use the existing approved Version B song unchanged.
+
+Use the following exact student-approved Hebrew
+subtitle transcript:
+
+יום רביעי בשלוש, שוב בינה מלאכותית יוצרת
+עוד מטלה באורך הגלות
+ליאת לוחשת: זה פשוט לא ייתכן!
+המודל שוב הוזה ומתעכב, המוח מתאבן
+לבנת וליאת, כל אחת מול מסך משלה
+נותנות נשמה, נותנות את הגרסה הכי בשלה
+טובעות בפרומפטים, בלי שום נתיב
+והמסך מהבהב, מסרב להגיב
+הדדליין סוגר עלינו בלי שום רחמים
+דוקטור יורם, רק תוסיף לנו טוקנים!
+
+Preserve verified sung timing unless actual evidence
+supports a correction.
+
+Maintain correct Hebrew RTL rendering, punctuation,
+readability and safe screen margins.
+
+Avoid covering important storyboard elements.
+
+Do not generate or modify the approved song.
+
+7. TECHNICAL IMPLEMENTATION
+
+Create a separate storyboard-driven timeline and
+reusable rendering configuration.
+
+Preserve the original approved scene-to-beat
+alignment wherever possible.
+
+Maintain:
+
+- 1920 x 1080 resolution.
+- Constant 30 FPS.
+- Approximately 42.433 seconds.
+- Expected 1,273 decoded frames.
+- Approved audio track.
+- Beat-aligned cuts.
+- Required title, transition and overlays.
+- Faster chorus editing.
+- Lecturer synchronization tolerances.
+
+Keep the entire production reproducible through JSON
+and a single rendering command.
+
+Run all existing tests and the unchanged
+original lecturer checker.
+
+Repeat the JSON-only clip replacement experiment
+against the new production timeline.
+
+8. MANDATORY STORYBOARD FIDELITY AUDIT
+
+Compare all 16 finished scenes individually against
+the corresponding original storyboard panels.
+
+Create a visual comparison gallery with:
+
+- Original approved storyboard panel.
+- Actual rendered frame from the corresponding scene.
+- Scene description.
+- Implemented animation.
+- Any remaining differences.
+
+Inspect actual decoded frames.
+
+Do not mark a scene as complete merely because
+its narrative description matches.
+
+Check composition, characters, objects, lighting,
+visual style and framing.
+
+Correct material deviations before final rendering.
+
+9. DOCUMENTATION AND PUBLICATION
+
+Record that the student rejected the previous visual
+approach and requested a storyboard-driven rebuild.
+
+Preserve the previous production history.
+
+Update README.md, TASKS.md, PROMPTS.md,
+REQUIREMENTS.md and the production reports.
+
+Publish all eligible and reviewed new materials:
+
+- Storyboard-driven timeline and rendering scripts.
+- Original-to-rendered visual comparison gallery.
+- Creative decision records.
+- Genuine production screenshots.
+- Testing and validation results.
+- Licensing records.
+- New replacement experiment evidence.
+
+Keep restricted raw media, music recordings,
+credentials and private material out of GitHub.
+
+Do not publish the complete film publicly unless
+distribution rights have been verified and authorized.
+
+Verify public repository accessibility and
+publication integrity.
+
+10. FINAL DELIVERY
+
+Deliver:
+
+- final-v3-storyboard.mp4.
+- New storyboard-driven timeline.
+- Complete 16-scene visual comparison.
+- Actual validation results.
+- Licensing and lecturer-compliance assessment.
+- Updated GitHub documentation.
+- Local HTML review page with the new film and
+  side-by-side storyboard comparisons.
+
+Provide simple PowerShell commands to open the
+new film and review page in Chrome.
+
+Report all remaining limitations honestly.
+
+Do not submit to Moodle.
+
+SUCCESS CRITERION:
+
+The new video must visibly resemble the original,
+approved 16-panel storyboard brought to life.
+
+Storyboard fidelity is the central creative goal.
+Technical compliance must be preserved and
+independently verified.

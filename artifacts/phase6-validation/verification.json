@@ -1,0 +1,75 @@
+{
+  "final-v3-storyboard.mp4": {
+    "sha256": "7b5e73757249030c4c0e379e3d3a047fe9b8cf9ae6ee630e6ccc2629d04cb803",
+    "bytes": 13904447,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": "30/1",
+    "decoded_frames": 1273,
+    "max_cfr_timestamp_error_seconds": 3.3333333604446125e-07,
+    "video_duration": 42.433333,
+    "audio_duration": 42.4,
+    "audio_video_difference_ms": 33.33299999999895,
+    "audio_correlation": 0.9991905642506487,
+    "audio_samples": 2035200,
+    "full_decode": true
+  },
+  "work/final-v3-storyboard-alternative.mp4": {
+    "sha256": "8fa7003918ad925ee36def7a5c945f17d22b41ea83d12dfff2c250708470c6c3",
+    "bytes": 13906452,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": "30/1",
+    "decoded_frames": 1273,
+    "max_cfr_timestamp_error_seconds": 3.3333333604446125e-07,
+    "video_duration": 42.433333,
+    "audio_duration": 42.4,
+    "audio_video_difference_ms": 33.33299999999895,
+    "audio_correlation": 0.9991905642506487,
+    "audio_samples": 2035200,
+    "full_decode": true
+  },
+  "checker_exit": 0,
+  "environment_exit": 0,
+  "tests_exit": 0,
+  "baseline_sha256": "7bedc5f169ce6ba494bb9c150f56f00aa6afaf888500998b57019e9dead106cc",
+  "v2_sha256": "83e55b4aced774135e69079f5ff3d61a6fee7830392f34a35cb378b4df4f0916",
+  "song_sha256": "91dcc65a90a20adaefecb7453fe929384674003469700df8658060ea5c1fb656",
+  "unchanged_cut_boundaries": true,
+  "max_beat_deviation_frames": 0.5000000000000782,
+  "render_runs": [
+    {
+      "output": "final-v3-storyboard.mp4",
+      "sha256": "f2cfd27dc1e4b8a1d689af8264094c23f4c2dd32ca8c92355838b953d00e268e",
+      "seconds": 333.1641999000001
+    },
+    {
+      "output": "final-v3-storyboard-corrected.mp4",
+      "sha256": "7b5e73757249030c4c0e379e3d3a047fe9b8cf9ae6ee630e6ccc2629d04cb803",
+      "seconds": 286.7102388999997
+    },
+    {
+      "output": "final-v3-storyboard-alternative.mp4",
+      "sha256": "8fa7003918ad925ee36def7a5c945f17d22b41ea83d12dfff2c250708470c6c3",
+      "seconds": 286.4364518000002
+    }
+  ],
+  "changed_json_field": "slots[2].clip",
+  "changed_reference": "artifacts/phase3-review/panels/panel-08.png",
+  "all_other_json_fields_equal": true,
+  "untouched_normalized_slots_identical": 15,
+  "credited_stock_files_retained": 8,
+  "actual_licensed_video_sources_in_master": 1,
+  "actual_stock_scene": [
+    {
+      "scene": "S12",
+      "clip": "clips/stock-07.mp4",
+      "seconds": 1.5
+    }
+  ],
+  "renderer_sha256": "503d34fda5b54426ac5ebe5756e90e7776206d6bc08551f55e49e468b1b10cfc"
+}

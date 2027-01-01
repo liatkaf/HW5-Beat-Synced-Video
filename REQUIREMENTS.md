@@ -39,3 +39,7 @@ Phase 4 superseding evidence: [actual production report](docs/phase4-production-
 ## Phase 5 independent requirement classifications
 
 [Final Red Team audit](docs/phase5-red-team.md) classifies all 30 requirements with genuine evidence and residual limitations.
+
+## Phase 6 superseding assessment
+
+The student rejected the Phase 5 visuals. The current storyboard master fulfills the 16 original scene concepts, source-audio and timecode integrity, 1920×1080 CFR/frame count, title, transition, faster chorus, exact Hebrew subtitle and whole-film JSON-only replacement tests. The unchanged original checker reports 15/15 and regression suite 33/33. The eight-source footage condition is **PARTIAL / not met by this master:** eight files and complete original credits are retained, only one actual compatible licensed source is used for 1.5 s in S12. The checker does not validate actual source visibility. Full character animation remains unavailable; source pixels are faithfully moved. [Actual evidence](artifacts/phase6-validation/verification.json), [licensed footage assessment](docs/phase6-licensing.md), [16-scene audit](artifacts/phase6-validation/README.md).

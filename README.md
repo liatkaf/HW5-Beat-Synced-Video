@@ -2,7 +2,7 @@
 ## לבנת וליאת נגד הטוקנים
 LIATLVNT · Liat and Livnat · Bar-Ilan University · Dr. Yoram Segal
 
-Phases 1–3 are complete and published. Phase 4 has produced a playable, fully decoded local first cut, using the approved Version B song, all 16 production scene compositions, eight acquired and credited Pexels videos, and Liat’s ten confirmed Hebrew lyric cues. [Production report and validation evidence](docs/phase4-production-report.md). Final screening and lecturer confirmation of composite footage qualification remain due.
+Phase 6 is the current storyboard-driven master. Liat rejected the Phase 5 visual approach, and the separate local `final-v3-storyboard.mp4` directly animates the original 16 approved storyboard panels. Both earlier films and the approved song remain preserved. [Current production report](docs/phase6-production-report.md) · [16-scene visual comparison](artifacts/phase6-validation/README.md) · [Licensing assessment](docs/phase6-licensing.md). Final student screening and the eight-used-clips requirement remain unresolved.
 
 ## Development record
 
@@ -13,6 +13,8 @@ Phases 1–3 are complete and published. Phase 4 has produced a playable, fully 
 | 2B ? Audio experiment | [A/B comparison](music-experiment.md) ? [Final supported beat data](beats.json) ? [Lyrics and section structure](artifacts/lyrics-structure.json) |
 | 3 ? Creative development | [**Complete visual review gallery**](artifacts/phase3-review/README.md) ? [Portable HTML review](artifacts/phase3-review/review.html) ? [Storyboard](storyboard.md) ? [Creative decisions](docs/development-decisions.md) ? [Approval and remaining timing checks](docs/phase3-approval.md) |
 | 4 · Production | [Completed first-cut report](docs/phase4-production-report.md) · [Approved original scene gallery](artifacts/phase4-scenes/README.md) · [Credits](sources.csv) · [Final timeline](timeline.json) · [Subtitles](lyrics.srt) · [33-test log](artifacts/phase4-validation/tests.txt) · [15/15 checker](artifacts/phase4-validation/check-project.txt) · [Release audit](docs/phase4-release-audit.md) |
+| 5 · Historical polish | [Phase 5 production record — subsequently rejected](docs/phase5-production-report.md) · [Original red-team report](docs/phase5-red-team.md) |
+| 6 · Storyboard master | [**Original-to-rendered 16-scene gallery**](artifacts/phase6-validation/README.md) · [Production report](docs/phase6-production-report.md) · [Timeline](timeline-storyboard.json) · [Actual validation](artifacts/phase6-validation/verification.json) · [Licensing status](docs/phase6-licensing.md) |
 | Collaboration and development practice | [Student contributions](COLLABORATION.md) ? [Task tracker](TASKS.md) ? [Prompt archive](PROMPTS.md) ? [AI usage](ai-usage.md) ? [Permanent publication policy](docs/publication-policy.md) ? [Verified Phase 3 release audit](docs/phase3-release-audit.md) |
 
 ![Approved Liat and Livnat character reference sheet](artifacts/phase3-review/character-reference.png)
@@ -51,3 +53,9 @@ Run `powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\complete-phas
 ## Phase 5 · Creative polish and submission readiness
 
 The separate local `final-v2.mp4` preserves the Phase 4 baseline and the approved song. Explore [Phase 5 production report](docs/phase5-production-report.md), [creative improvements](docs/phase5-creative-improvement.md), [corrected Hebrew display transcript](lyrics-display.txt), [subtitle timing](lyrics-v2.srt), [polished timeline](timeline-v2.json), [full-film replacement experiment](docs/phase5-replacement.md), [red-team audit](docs/phase5-red-team.md), and [submission checklist](docs/phase5-submission-checklist.md). The public record contains eligible evidence; the two completed movies and original recordings remain in the authorized local project.
+
+## Phase 6 · Storyboard-driven rebuild
+
+The student rejected the Phase 5 visual approach and required the original approved sixteen-panel artwork as the visual source. The separate local `final-v3-storyboard.mp4` directly animates all sixteen original compositions. [Production report](docs/phase6-production-report.md) · [**16-scene original-to-rendered visual gallery**](artifacts/phase6-validation/README.md) · [Storyboard timeline](timeline-storyboard.json) · [Actual validation](artifacts/phase6-validation/verification.json) · [Master licensing assessment](docs/phase6-licensing.md). The original reviewed Hebrew subtitle file [lyrics-v2.srt](lyrics-v2.srt) and the Version B song remain unchanged. The master contains one genuinely visible licensed screen texture; all eight original sources remain preserved and credited, and the eight-used-clips academic condition remains unresolved.
+
+![Animated storyboard detail comparison](artifacts/phase6-validation/animated-detail-comparison.png)

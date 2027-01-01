@@ -1,0 +1,227 @@
+[
+  {
+    "kind": "preserved phase4 original scene",
+    "path": "artifacts/phase4-scenes/S01.png",
+    "sha256": "6b4aeb0614cf4d3eb9afc89a4be1a52c235b80bafd6eb0e37253dc56c7dc2a31"
+  },
+  {
+    "kind": "preserved phase4 original scene",
+    "path": "artifacts/phase4-scenes/S02.png",
+    "sha256": "6a7dd3e2cb82469e4c637c7fdf01ad6ca751731cf9e08daf475ac016eb44f688"
+  },
+  {
+    "kind": "preserved phase4 original scene",
+    "path": "artifacts/phase4-scenes/S03.png",
+    "sha256": "7cd6d95fe9e403e19c81179103b59dac3300976e59b5551c54be064915f9ab69"
+  },
+  {
+    "kind": "preserved phase4 original scene",
+    "path": "artifacts/phase4-scenes/S04.png",
+    "sha256": "28306a4e68817d25db28ac3fc0436f68581ea36ab291f4927761fd1760bf89fa"
+  },
+  {
+    "kind": "preserved phase4 original scene",
+    "path": "artifacts/phase4-scenes/S05.png",
+    "sha256": "9f09ba00c94e2bcbad4976c3ee59276406798cadfe9be5161fb45105741d3e23"
+  },
+  {
+    "kind": "preserved phase4 original scene",
+    "path": "artifacts/phase4-scenes/S06.png",
+    "sha256": "4e79b522e1fa6a96f2f70ed6d634e26a30122ac6ca940ec2b2386283f6365b84"
+  },
+  {
+    "kind": "preserved phase4 original scene",
+    "path": "artifacts/phase4-scenes/S07.png",
+    "sha256": "eecad2bb5e66d81fdb9b59d4ca621c35fc17926206a86ff3ff0d91869229f58f"
+  },
+  {
+    "kind": "preserved phase4 original scene",
+    "path": "artifacts/phase4-scenes/S08.png",
+    "sha256": "06bdbe45f51e42c20e9b8e1041754c5a711a5405e3367695d9402c989c4cb78d"
+  },
+  {
+    "kind": "preserved phase4 original scene",
+    "path": "artifacts/phase4-scenes/S09.png",
+    "sha256": "e61e0b124bdbc5e0d1b3b7c3f94e6ffa23412958bd7c22310dd1c3c0ea31fd62"
+  },
+  {
+    "kind": "preserved phase4 original scene",
+    "path": "artifacts/phase4-scenes/S10.png",
+    "sha256": "668bc7c4965cf4e593a813deee6833e66a9b7c07d8ae190654345ad124d2e6c4"
+  },
+  {
+    "kind": "preserved phase4 original scene",
+    "path": "artifacts/phase4-scenes/S11.png",
+    "sha256": "bf9259f9f55394ac57602d353f9402ec223257e5dc02ddac9805881940a595a4"
+  },
+  {
+    "kind": "preserved phase4 original scene",
+    "path": "artifacts/phase4-scenes/S12.png",
+    "sha256": "5ae29ec6e0dd05ef3d236c40b7a36594dbb02420325fa8445e2dd055cb6f2de0"
+  },
+  {
+    "kind": "preserved phase4 original scene",
+    "path": "artifacts/phase4-scenes/S13.png",
+    "sha256": "cd8945bf8db1f4957353a1063d5e9ac2dcedc3fc8f5a33f5dbb9db723ac36f73"
+  },
+  {
+    "kind": "preserved phase4 original scene",
+    "path": "artifacts/phase4-scenes/S14.png",
+    "sha256": "b076fc7e8f2b64ecd0fb767765dc43b2fc9c1befe8c470001a715ae381b96d6f"
+  },
+  {
+    "kind": "preserved phase4 original scene",
+    "path": "artifacts/phase4-scenes/S15.png",
+    "sha256": "2ff5748e7e5c9d9be63bf516c23879754694778688e4d4120a650605a84a03fd"
+  },
+  {
+    "kind": "preserved phase4 original scene",
+    "path": "artifacts/phase4-scenes/S16.png",
+    "sha256": "f1c7611a2bcd5725edc4ba33bb059669af62cc0d6af7b333db0472bd042b330c"
+  },
+  {
+    "kind": "preserved approved source",
+    "path": "clips/stock-01.mp4",
+    "sha256": "c9837daa919ccb3644032f3f7cb5f54831525c9733b028f5adf495f9ffd3a10e"
+  },
+  {
+    "kind": "preserved approved source",
+    "path": "clips/stock-02.mp4",
+    "sha256": "ba83b08c1b7403fbf34cb23e647e18f0c301de1a97e6ab7f503669ca689779e7"
+  },
+  {
+    "kind": "preserved approved source",
+    "path": "clips/stock-03.mp4",
+    "sha256": "030612fc13759db3b8bdd3f058cee90a65bd4eecbcb999bb029bacce5c0399c4"
+  },
+  {
+    "kind": "preserved approved source",
+    "path": "clips/stock-04.mp4",
+    "sha256": "f80c50437b0653bc9fc7c4fe79f39245dde16a88dce5d366e724cea8b373249e"
+  },
+  {
+    "kind": "preserved approved source",
+    "path": "clips/stock-05.mp4",
+    "sha256": "c8ea434fd3ceffbb5fe5b89a8f2bcb6c63edf7d18ec7efab02196d86f04a3783"
+  },
+  {
+    "kind": "preserved approved source",
+    "path": "clips/stock-06.mp4",
+    "sha256": "93c08aa0d5caeeabf2dcd143a0f6cb253761ac8fad24a32a94c6a08897c01fdf"
+  },
+  {
+    "kind": "preserved approved source",
+    "path": "clips/stock-07.mp4",
+    "sha256": "8e502128a16c4caf3e9facee2dd3fc7cbaf320e779606a34435fdc7efec06460"
+  },
+  {
+    "kind": "preserved approved source",
+    "path": "clips/stock-08.mp4",
+    "sha256": "9fef13e1e25bdcc2f70faa607d697ec7530ac75b96ceb729d792be7d2aec3f71"
+  },
+  {
+    "kind": "preserved storyboard panel",
+    "path": "artifacts/phase3-review/panels/panel-01.png",
+    "sha256": "65e7a08eb6383a09f006cbd7cd8b036f5261d185c5e485b9fbb3718be84cf170"
+  },
+  {
+    "kind": "preserved storyboard panel",
+    "path": "artifacts/phase3-review/panels/panel-02.png",
+    "sha256": "a3d69f3dfd66dadd3700a5384a67e13d317bc70b3daf84167661844755758080"
+  },
+  {
+    "kind": "preserved storyboard panel",
+    "path": "artifacts/phase3-review/panels/panel-03.png",
+    "sha256": "3cc5307dfe244b4c16a00519e76716574fce3070052e1a63f9ba987c45e60e83"
+  },
+  {
+    "kind": "preserved storyboard panel",
+    "path": "artifacts/phase3-review/panels/panel-04.png",
+    "sha256": "f09910e700842da7e16e230a592d2cf4d27af8f7b4056ba6df37c274fc53349d"
+  },
+  {
+    "kind": "preserved storyboard panel",
+    "path": "artifacts/phase3-review/panels/panel-05.png",
+    "sha256": "6a8cd421cfab6f59c62dd50bfcf08d78dcbba3bbc1845eb1b2903982abed7e2d"
+  },
+  {
+    "kind": "preserved storyboard panel",
+    "path": "artifacts/phase3-review/panels/panel-06.png",
+    "sha256": "051f14e898269473500d7166a0fa6b99e9e9aac54b0d0d1f97a1a182910ac45c"
+  },
+  {
+    "kind": "preserved storyboard panel",
+    "path": "artifacts/phase3-review/panels/panel-07.png",
+    "sha256": "4e5c577bfd37b155ee6f9099c6c36c0c49608fd44b4ebb60cc808222074fee27"
+  },
+  {
+    "kind": "preserved storyboard panel",
+    "path": "artifacts/phase3-review/panels/panel-08.png",
+    "sha256": "81f2a090eb88e04dbadb423b9493875c2c08738fea8de7020ad614ddb66cf016"
+  },
+  {
+    "kind": "preserved storyboard panel",
+    "path": "artifacts/phase3-review/panels/panel-09.png",
+    "sha256": "aaceae098951d59b8252f655122967e6a0c80f4a289ce94afee16a5fe1fdc126"
+  },
+  {
+    "kind": "preserved storyboard panel",
+    "path": "artifacts/phase3-review/panels/panel-10.png",
+    "sha256": "99034dff900fb0e68a4f777b000180bfb012c39abf8d3b40dd98d32a3b8fc836"
+  },
+  {
+    "kind": "preserved storyboard panel",
+    "path": "artifacts/phase3-review/panels/panel-11.png",
+    "sha256": "18f9c9e6415e7f35c9472e051586975cca6b96d4984cccb203ea9b2b3f26d42e"
+  },
+  {
+    "kind": "preserved storyboard panel",
+    "path": "artifacts/phase3-review/panels/panel-12.png",
+    "sha256": "0dc98174907d76a795de437c133bce1f42069342f3510e95e59251acc208b3a3"
+  },
+  {
+    "kind": "preserved storyboard panel",
+    "path": "artifacts/phase3-review/panels/panel-13.png",
+    "sha256": "f2f7b97349d927ffd5ee87b99e15531f021d0510dc065debdc0ad06f6123221b"
+  },
+  {
+    "kind": "preserved storyboard panel",
+    "path": "artifacts/phase3-review/panels/panel-14.png",
+    "sha256": "1b0057af176368d5299824ea62b07c1c114b1d02ad9c6653662e88f79b2ae5be"
+  },
+  {
+    "kind": "preserved storyboard panel",
+    "path": "artifacts/phase3-review/panels/panel-15.png",
+    "sha256": "ffb356bedca7f459ada37fe4b47c075a073b5b2634f05c6a8671bea0700b9d2b"
+  },
+  {
+    "kind": "preserved storyboard panel",
+    "path": "artifacts/phase3-review/panels/panel-16.png",
+    "sha256": "0f4cfab008a551fc4561cb74887a8b144e425f083ec03d3779488f93afedc348"
+  },
+  {
+    "kind": "preserved baseline/reference",
+    "path": "final.mp4",
+    "sha256": "7bedc5f169ce6ba494bb9c150f56f00aa6afaf888500998b57019e9dead106cc"
+  },
+  {
+    "kind": "preserved baseline/reference",
+    "path": "final-v2.mp4",
+    "sha256": "83e55b4aced774135e69079f5ff3d61a6fee7830392f34a35cb378b4df4f0916"
+  },
+  {
+    "kind": "preserved baseline/reference",
+    "path": "song.mp3",
+    "sha256": "91dcc65a90a20adaefecb7453fe929384674003469700df8658060ea5c1fb656"
+  },
+  {
+    "kind": "preserved baseline/reference",
+    "path": "artifacts/phase3-review/storyboard-contact-sheet.png",
+    "sha256": "ef035dc7c3ff6b83237f6ad0780f4a6174a30c08f6ab22f5ad1f0edd30d03118"
+  },
+  {
+    "kind": "preserved baseline/reference",
+    "path": "artifacts/phase3-review/character-reference.png",
+    "sha256": "13f39b6ae8c9013aa59c952882d638e6774717f43bfb55314f327cb9fc94fd17"
+  }
+]

@@ -24,3 +24,7 @@ The full rendered movies are retained locally. No Moodle submission was performe
 ## Verified public release
 
 The [Phase 5 production commit 052e4ee](https://github.com/liatkaf/HW5-Beat-Synced-Video/commit/052e4ee851efb06876b3a8600c9ca9222f2364e1) was pushed as a direct fast-forward of the previous Phase 4 audit commit. GitHub identity `liatkaf` and PUBLIC visibility were verified. The exact 30 staged files passed the content audit: 130 relative links, four PNG metadata/CRC checks and no restricted paths or private/credential patterns. Anonymous repository access returned HTTP 200 and ten exact artifact Git blob hashes matched the committed versions. [Actual public verification](../artifacts/phase5-validation/public-verification.json). Livnat’s branch remained at `09d869980fc87bf6a06438191c8b444d4edd3afa`. The original storyboard and character artwork remain present from the earlier approved releases. No movie, source recording, raw stock or lecturer-owned file was published.
+
+## Phase 6 continuation (student rejection)
+
+The student explicitly rejected the Phase 5 visual approach due to insufficient storyboard fidelity. The historical film, metrics and source files remain intact; the [Phase 6 storyboard-driven rebuild](phase6-production-report.md) is the new master. Prior numerical validation does not imply student creative approval.

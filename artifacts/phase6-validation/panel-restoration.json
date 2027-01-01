@@ -1,0 +1,418 @@
+[
+  {
+    "panel": "panel-01.png",
+    "individual_native": [
+      418,
+      235
+    ],
+    "recovered_native": [
+      405,
+      223
+    ],
+    "sheet_bounds": [
+      8,
+      8,
+      413,
+      231
+    ],
+    "badge_repair": [
+      0,
+      0,
+      46,
+      29
+    ],
+    "sha256": "65e7a08eb6383a09f006cbd7cd8b036f5261d185c5e485b9fbb3718be84cf170",
+    "scene_id": "S01",
+    "frames": 170
+  },
+  {
+    "panel": "panel-02.png",
+    "individual_native": [
+      418,
+      235
+    ],
+    "recovered_native": [
+      406,
+      223
+    ],
+    "sheet_bounds": [
+      425,
+      8,
+      831,
+      231
+    ],
+    "badge_repair": [
+      0,
+      0,
+      46,
+      29
+    ],
+    "sha256": "a3d69f3dfd66dadd3700a5384a67e13d317bc70b3daf84167661844755758080",
+    "scene_id": "S02",
+    "frames": 76
+  },
+  {
+    "panel": "panel-03.png",
+    "individual_native": [
+      418,
+      235
+    ],
+    "recovered_native": [
+      407,
+      223
+    ],
+    "sheet_bounds": [
+      842,
+      8,
+      1249,
+      231
+    ],
+    "badge_repair": [
+      0,
+      0,
+      46,
+      29
+    ],
+    "sha256": "3cc5307dfe244b4c16a00519e76716574fce3070052e1a63f9ba987c45e60e83",
+    "scene_id": "S03",
+    "frames": 108
+  },
+  {
+    "panel": "panel-04.png",
+    "individual_native": [
+      418,
+      235
+    ],
+    "recovered_native": [
+      405,
+      223
+    ],
+    "sheet_bounds": [
+      1260,
+      8,
+      1665,
+      231
+    ],
+    "badge_repair": [
+      0,
+      0,
+      46,
+      29
+    ],
+    "sha256": "f09910e700842da7e16e230a592d2cf4d27af8f7b4056ba6df37c274fc53349d",
+    "scene_id": "S04",
+    "frames": 74
+  },
+  {
+    "panel": "panel-05.png",
+    "individual_native": [
+      418,
+      236
+    ],
+    "recovered_native": [
+      405,
+      222
+    ],
+    "sheet_bounds": [
+      8,
+      243,
+      413,
+      465
+    ],
+    "badge_repair": [
+      0,
+      0,
+      46,
+      29
+    ],
+    "sha256": "6a8cd421cfab6f59c62dd50bfcf08d78dcbba3bbc1845eb1b2903982abed7e2d",
+    "scene_id": "S05",
+    "frames": 58
+  },
+  {
+    "panel": "panel-06.png",
+    "individual_native": [
+      418,
+      236
+    ],
+    "recovered_native": [
+      406,
+      222
+    ],
+    "sheet_bounds": [
+      425,
+      243,
+      831,
+      465
+    ],
+    "badge_repair": [
+      0,
+      0,
+      46,
+      29
+    ],
+    "sha256": "051f14e898269473500d7166a0fa6b99e9e9aac54b0d0d1f97a1a182910ac45c",
+    "scene_id": "S06",
+    "frames": 64
+  },
+  {
+    "panel": "panel-07.png",
+    "individual_native": [
+      418,
+      236
+    ],
+    "recovered_native": [
+      407,
+      222
+    ],
+    "sheet_bounds": [
+      842,
+      243,
+      1249,
+      465
+    ],
+    "badge_repair": [
+      0,
+      0,
+      46,
+      29
+    ],
+    "sha256": "4e5c577bfd37b155ee6f9099c6c36c0c49608fd44b4ebb60cc808222074fee27",
+    "scene_id": "S07",
+    "frames": 61
+  },
+  {
+    "panel": "panel-08.png",
+    "individual_native": [
+      418,
+      236
+    ],
+    "recovered_native": [
+      405,
+      222
+    ],
+    "sheet_bounds": [
+      1260,
+      243,
+      1665,
+      465
+    ],
+    "badge_repair": [
+      0,
+      0,
+      46,
+      29
+    ],
+    "sha256": "81f2a090eb88e04dbadb423b9493875c2c08738fea8de7020ad614ddb66cf016",
+    "scene_id": "S08",
+    "frames": 60
+  },
+  {
+    "panel": "panel-09.png",
+    "individual_native": [
+      418,
+      235
+    ],
+    "recovered_native": [
+      405,
+      207
+    ],
+    "sheet_bounds": [
+      8,
+      477,
+      413,
+      684
+    ],
+    "badge_repair": [
+      0,
+      0,
+      46,
+      29
+    ],
+    "sha256": "aaceae098951d59b8252f655122967e6a0c80f4a289ce94afee16a5fe1fdc126",
+    "scene_id": "S09",
+    "frames": 61
+  },
+  {
+    "panel": "panel-10.png",
+    "individual_native": [
+      418,
+      235
+    ],
+    "recovered_native": [
+      406,
+      207
+    ],
+    "sheet_bounds": [
+      425,
+      477,
+      831,
+      684
+    ],
+    "badge_repair": [
+      0,
+      0,
+      46,
+      29
+    ],
+    "sha256": "99034dff900fb0e68a4f777b000180bfb012c39abf8d3b40dd98d32a3b8fc836",
+    "scene_id": "S10",
+    "frames": 75
+  },
+  {
+    "panel": "panel-11.png",
+    "individual_native": [
+      418,
+      235
+    ],
+    "recovered_native": [
+      407,
+      207
+    ],
+    "sheet_bounds": [
+      842,
+      477,
+      1249,
+      684
+    ],
+    "badge_repair": [
+      0,
+      0,
+      46,
+      29
+    ],
+    "sha256": "18f9c9e6415e7f35c9472e051586975cca6b96d4984cccb203ea9b2b3f26d42e",
+    "scene_id": "S11",
+    "frames": 61
+  },
+  {
+    "panel": "panel-12.png",
+    "individual_native": [
+      418,
+      235
+    ],
+    "recovered_native": [
+      405,
+      207
+    ],
+    "sheet_bounds": [
+      1260,
+      477,
+      1665,
+      684
+    ],
+    "badge_repair": [
+      0,
+      0,
+      46,
+      29
+    ],
+    "sha256": "0dc98174907d76a795de437c133bce1f42069342f3510e95e59251acc208b3a3",
+    "scene_id": "S12",
+    "frames": 45
+  },
+  {
+    "panel": "panel-13.png",
+    "individual_native": [
+      418,
+      235
+    ],
+    "recovered_native": [
+      405,
+      235
+    ],
+    "sheet_bounds": [
+      8,
+      697,
+      413,
+      932
+    ],
+    "badge_repair": [
+      0,
+      0,
+      46,
+      29
+    ],
+    "sha256": "f2f7b97349d927ffd5ee87b99e15531f021d0510dc065debdc0ad06f6123221b",
+    "scene_id": "S13",
+    "frames": 31
+  },
+  {
+    "panel": "panel-14.png",
+    "individual_native": [
+      418,
+      235
+    ],
+    "recovered_native": [
+      406,
+      235
+    ],
+    "sheet_bounds": [
+      425,
+      697,
+      831,
+      932
+    ],
+    "badge_repair": [
+      0,
+      0,
+      46,
+      29
+    ],
+    "sha256": "1b0057af176368d5299824ea62b07c1c114b1d02ad9c6653662e88f79b2ae5be",
+    "scene_id": "S14",
+    "frames": 45
+  },
+  {
+    "panel": "panel-15.png",
+    "individual_native": [
+      418,
+      235
+    ],
+    "recovered_native": [
+      407,
+      235
+    ],
+    "sheet_bounds": [
+      842,
+      697,
+      1249,
+      932
+    ],
+    "badge_repair": [
+      0,
+      0,
+      46,
+      29
+    ],
+    "sha256": "ffb356bedca7f459ada37fe4b47c075a073b5b2634f05c6a8671bea0700b9d2b",
+    "scene_id": "S15",
+    "frames": 103
+  },
+  {
+    "panel": "panel-16.png",
+    "individual_native": [
+      418,
+      235
+    ],
+    "recovered_native": [
+      405,
+      235
+    ],
+    "sheet_bounds": [
+      1260,
+      697,
+      1665,
+      932
+    ],
+    "badge_repair": [
+      0,
+      0,
+      46,
+      29
+    ],
+    "sha256": "0f4cfab008a551fc4561cb74887a8b144e425f083ec03d3779488f93afedc348",
+    "scene_id": "S16",
+    "frames": 181
+  }
+]
