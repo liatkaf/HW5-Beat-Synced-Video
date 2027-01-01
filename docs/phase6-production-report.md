@@ -43,3 +43,7 @@ The [isolated alternative](../artifacts/phase6-validation/timeline-alternative.j
 ## Handoff
 
 Open the local `work/phase6-review.html` in Chrome to view the storyboard master, all 16 side-by-side original and rendered comparisons, animated detail and Hebrew subtitle evidence, source limitations, actual validations and alternate comparison. The original Phase 4/5 outputs are preserved and linked in the local review. The complete movie, audio, raw sources, and local-only media remain private. No Moodle submission has been made. The students' final screening and lecturer confirmation of the licensed-clip requirement remain pending.
+
+## Verified public release
+
+The [Phase 6 storyboard production commit a952c3a](https://github.com/liatkaf/HW5-Beat-Synced-Video/commit/a952c3a3d8bafa23525fc54e9dd772589749566d) was pushed as a fast-forward from the Phase 5 audit commit. The exact 51 staged files passed the content audit: 193 repository-relative links, 23 PNG CRC and metadata checks, and no restricted paths or private credential patterns. Authenticated GitHub identity liatkaf and PUBLIC visibility were verified. Independent anonymous repository access returned HTTP 200, and all 16 rendered comparison images plus 11 key artifacts were retrieved with exact committed Git blob SHA matches. The [actual anonymous verification record](../artifacts/phase6-validation/public-verification.json) records all 27 matches. Livnat’s independent greenlivnat-patch-1 branch remained at `09d869980fc87bf6a06438191c8b444d4edd3afa`. No full film or audio was published.

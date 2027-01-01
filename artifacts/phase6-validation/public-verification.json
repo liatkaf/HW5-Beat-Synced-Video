@@ -1,0 +1,145 @@
+﻿{
+    "commit":  "a952c3a3d8bafa23525fc54e9dd772589749566d",
+    "pngs":  23,
+    "files":  [
+                  {
+                      "path":  "README.md",
+                      "blob":  "10fb47a8a92718e896b067537007d7f7b2b78776",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "docs/phase6-production-report.md",
+                      "blob":  "2e7d7bddb5a521b7e48ba2b3c64696d0e787c8cd",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "docs/phase6-licensing.md",
+                      "blob":  "e6641db3f0a336d3270cac9a2855693c8d85a794",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase6-validation/README.md",
+                      "blob":  "5affda586a0ba05e18696758b54f180ccdbb859f",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "timeline-storyboard.json",
+                      "blob":  "3342f3f3abeb1324242b1bc5978af1c11087a52e",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "sources-storyboard.csv",
+                      "blob":  "753a664893add2bd924a12c7c824dae403116611",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase6-validation/verification.json",
+                      "blob":  "64ea3f37ca749c07a1df8ef629329227a322d6b3",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase6-validation/animated-detail-comparison.png",
+                      "blob":  "f70977fec93c98112e5e454422e8b589a24c8d35",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase6-validation/replacement-slot-hashes.json",
+                      "blob":  "b1ba62a89d1cdba373b4de5a0aa6005b9675c43d",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase6-validation/browser-playback.txt",
+                      "blob":  "c9b3e080b78ab70dfa485fcb109c71283e0b8caf",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "PROMPTS.md",
+                      "blob":  "542c3d76f10b71585a86f759c1f13a9d7ec32df9",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase6-validation/S01.png",
+                      "blob":  "d86a5b6b413fb4f2f88dc9997cccc7b7a28bb77d",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase6-validation/S02.png",
+                      "blob":  "444cf9053e2e16287b80f22f97ae0ec67cdd0205",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase6-validation/S03.png",
+                      "blob":  "60dc495c55d4cd5c3ed13988f3892bf7173a82ab",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase6-validation/S04.png",
+                      "blob":  "ba750735a506797c7c86a8ced2d82f6361ec6429",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase6-validation/S05.png",
+                      "blob":  "6b4a24a73801e729d7a22860f36a8e44b10da318",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase6-validation/S06.png",
+                      "blob":  "bc045317ebba979fa2ec196fb1989fab7286cb2b",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase6-validation/S07.png",
+                      "blob":  "1636753b95de4cc3b50bbb36ebe023457cc960c8",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase6-validation/S08.png",
+                      "blob":  "d10ad2459576faa2291085041e490725ebc1ea4e",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase6-validation/S09.png",
+                      "blob":  "02c10beefd47140d1f7bafc11fe22f83bb82fa3d",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase6-validation/S10.png",
+                      "blob":  "f55e8a5bc823327d43d6a8ad8857762d94ca6f31",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase6-validation/S11.png",
+                      "blob":  "c85712b1d1afaa96990e1f7fec7c9d8b0fab6a83",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase6-validation/S12.png",
+                      "blob":  "09c4f70c8de28d95ef19bcf366672a12f26c822e",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase6-validation/S13.png",
+                      "blob":  "9fcba4003253dad0637ba3a9eb3314595776ddb8",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase6-validation/S14.png",
+                      "blob":  "1077a324a399ab0b82d45b98db4ac01d881084ca",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase6-validation/S15.png",
+                      "blob":  "719182bbc2aa443bb25c0b21b7f98c0e4f571dd0",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase6-validation/S16.png",
+                      "blob":  "44804da3a786ed6663cb997804186fece449e373",
+                      "http":  "200"
+                  }
+              ],
+    "staged_files":  51,
+    "relative_links":  193,
+    "repository_http":  "200",
+    "livnat_branch":  "09d869980fc87bf6a06438191c8b444d4edd3afa"
+}
