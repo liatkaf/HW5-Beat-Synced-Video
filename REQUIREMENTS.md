@@ -12,23 +12,23 @@ Sources: lecturer slides practice stages (S1–S13), theory, unchanged check_pro
 | 7 | S4 | ≥2 versions one controlled variable; download selected only | music-experiment.md | compare prompts and decision | Two versions local (selected-only download deviation); intended main variable requested BPM 108 to 120, plus Liat-confirmed spelling correction. Strict single-variable criterion is not met; exact style prompts unavailable; B approved |
 | 8 | S5 | Actual BPM 60–200, beat timestamps, one-line summary | beats.json / script | audio analysis and checker | Both candidates measured (107.9581/119.0876 BPM); selected B production beats.json verified with 80 supported timestamps. Unsupported positions omitted, review needed before cuts |
 | 9 | S5 | Waveform, intro coverage, click audition, half/double tempo | artifacts/beats.png / corrections | ear check | Production waveform and click track generated; 80 sample placements verified, eight supported opening beats within five seconds; unsupported gaps and human listening pending |
-| 10 | S6 | Shot list per section, type, English search, calculate count, vary neighbors | shotlist.json | human review | Pending |
-| 11 | S6–7 | Human approval before acquiring; rejected proposal | approval log / README | approval timestamp | Pending |
-| 12 | S7 | ≥8 distinct licensed clips, only needed seconds | clips/ and sources.csv | count and license review | Pending |
+| 10 | S6 | Shot list per section, type, English search, calculate count, vary neighbors | shotlist.json | human review | 16 shots creatively approved with continuity corrections; lyric/section timing provisional |
+| 11 | S6–7 | Human approval before acquiring; rejected proposal | docs/phase3-approval.md / media-candidates.md | approval timestamp | Creative gate approved; revised eight source pages awaiting acquisition approval; no acquisition |
+| 12 | S7 | ≥8 distinct licensed clips, only needed seconds | clips/ and sources.csv | count and license review | Eight reverified distinct stock video candidates; source approval and composite qualification pending, zero acquired; still scene assets excluded from count |
 | 13 | S7 | Complete clip,url,creator,license,approved_by | sources.csv | checker and row/file equality | Pending |
-| 14 | S8 | JSON timeline starter format, why, rough render and timeline image | timeline.json, rough.mp4, artifacts/timeline.png | validate and render | Pending |
-| 15 | S8 | Common dimensions/fps, mute original audio | normalized clips | ffprobe | Pending |
-| 16 | S8/12 | Beat cuts ≤2 frames; checker ≤1.5; gap ≤0.5 frame | cut report | absolute times and visual review | Pending |
-| 17 | S8 | Faster chorus, duration within 2 frames | timeline and output | probe and pace | Pending |
-| 18 | Theory cuts | Intentional match or motion cut | timeline why | visual review | Pending |
-| 19 | S9 | Special transition at section change, unchanged length | JSON, render evidence | duration and downstream cuts | Pending |
-| 20 | S9 | Overlay beat entry/exit, avoid faces/subtitle area | artifacts/layers.png | visual and timing check | Pending |
-| 21 | S10 | Each sung line synchronized; readable Hebrew, punctuation, three SRT excerpts | lyrics.srt | listen, silent review, ≥4 cues, order/bounds | Pending |
-| 22 | S11 | Title entrance ≤1 beat, hold twice readable, exit, 3 frames | title frames | visual timing | Pending |
-| 23 | S12 | One-command JSON render and original check_project.py | script / checker output | run both | Pending |
+| 14 | S8 | JSON timeline starter format, why, rough render and timeline image | timeline-proposal.json; later timeline.json, rough.mp4, artifacts/timeline.png | validate and render | Proposal schema and frame checks complete, final media/timeline pending |
+| 15 | S8 | Common dimensions/fps, mute original audio | normalized clips | ffprobe | Frame-normalization and audio-map code prepared; actual FFprobe pending |
+| 16 | S8/12 | Beat cuts ≤2 frames; checker ≤1.5; gap ≤0.5 frame | proposal QA / final cut report | absolute times and visual review | Proposal 15/15 cuts within 0.5 frame, zero gaps; rendered sync pending |
+| 17 | S8 | Faster chorus, duration within 2 frames | proposal and output | probe and pace | Proposed verse 3.367 s vs chorus 1.900 s; duration diff 12.333 ms; actual sung sections/render pending |
+| 18 | Theory cuts | Intentional match or motion cut | visual-direction.md | visual review | Proposed matched laptop/window geometry at S05–S06 |
+| 19 | S9 | Special transition at section change, unchanged length | timeline-proposal.json, later render evidence | duration and downstream cuts | Proposed frame-local amber-to-navy transition; rendering pending |
+| 20 | S9 | Overlay beat entry/exit, avoid faces/subtitle area | visual-direction.md / later layers.png | visual and timing check | Five-block fictional depletion/refill and split-screen filter code prepared; actual rendering pending |
+| 21 | S10 | Each sung line synchronized; readable Hebrew, punctuation, three SRT excerpts | lyrics.srt | listen, silent review, ≥4 cues, order/bounds | Listening UI and reviewed-timing SRT importer prepared; actual sung timing pending |
+| 22 | S11 | Title entrance ≤1 beat, hold twice readable, exit, 3 frames | timeline-proposal.json / later title frames | visual timing | Proposed 14-frame entrance on supported beat, hold and exit defined |
+| 23 | S12 | One-command JSON render and original check_project.py | script / checker output | run both | Initial renderer and PowerShell entry point prepared, 27 tests passed; actual render unavailable and checker incomplete |
 | 24 | S12 | Replace one clip only through JSON, tokens/requests, before/after | diff, frames, log | same cuts and code | Pending |
 | 25 | Checker | Final MP4 30–60 s, audio/video, duration diff <0.15 s, <95 MB | probe logs | apply stricter 2-frame test | Pending |
-| 26 | S13 | README ten sections, no TODO, ≥3 linked images, 3 student lessons | README and artifacts | checker and reader | Structure done |
+| 26 | S13 | README ten sections, no TODO, ≥3 linked images, 3 student lessons | README and artifacts | checker and reader | Structure done, three existing authentic pictures linked; final lessons and render evidence pending |
 | 27 | S13 | Git code/data/report, exclude original clips/secrets and lecturer materials; public per latest student instruction | repo audit | staged list, visibility | Phases 1, 2A and Phase 2B comparison published; restricted MP3 and lecturer materials stay local |
 | 28 | Part B/S13; student clarification 2026-12-30 | Slides describe individual classroom exercise; Homework 5 paired per student; one shared LIATLVNT project and public repository; 20 s screening and hardest lesson per slides | collaboration record / shared report | student clarification recorded; screening pending; Moodle not independently inspected | Paired format confirmed by student; screening pending |
 | 29 | Part B | Every prompt and outcome, token or request counts | PROMPTS.md, ai-usage.md | audit | Phase 1 complete; future logs pending |

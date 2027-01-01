@@ -1,0 +1,22 @@
+{
+  "check": "proposal only",
+  "frame_count": 1273,
+  "song_duration_seconds": 42.421,
+  "planned_video_duration_seconds": 42.433333333,
+  "duration_difference_ms": 12.3333,
+  "interior_cuts": 15,
+  "max_cut_error_ms": 16.6667,
+  "max_cut_error_frames": 0.5,
+  "checker_limit_ms": 50.0,
+  "internal_limit_ms": 33.333333333333336,
+  "unsupported_positions_used": 0,
+  "distinct_planned_clips": 16,
+  "acquired_clips": 0,
+  "mean_slot_seconds": {
+    "Verse": 3.3667,
+    "Chorus": 1.9,
+    "Outro": 4.25
+  },
+  "vocal_alignment_verified": false,
+  "status": "PASS numerical proposal checks; media, actual sung timing and approval pending"
+}

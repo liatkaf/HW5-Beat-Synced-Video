@@ -1,4 +1,4 @@
-﻿# Original starter rules retained
+# Original starter rules retained
 clips/*
 !clips/.gitkeep
 practice/
@@ -66,3 +66,6 @@ node_modules/
 
 # Empty lecturer sources template stays local until populated with approved project credits
 /sources.csv
+
+# Keep original local Phase 3 planning workspace private; curated approved copies are in artifacts/phase3-review
+/artifacts/phase3-planning/

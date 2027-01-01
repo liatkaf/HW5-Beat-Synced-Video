@@ -1,0 +1,696 @@
+{
+  "fps": 30,
+  "size": "1920x1080",
+  "song": "song.mp3",
+  "proposal_only": true,
+  "approval_status": "pending",
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "song_duration_seconds": 42.421,
+  "frame_count": 1273,
+  "title": {
+    "english": "JUST ONE MORE PROMPT",
+    "hebrew": "לבנת וליאת נגד הטוקנים",
+    "entrance_start_frame": 22,
+    "hold_start_frame": 36,
+    "exit_start_frame": 155,
+    "exit_end_frame": 170,
+    "entrance_beat": 0.718,
+    "duration_neutral": true
+  },
+  "transition": {
+    "at_scene": "S06",
+    "name": "amber_flash_to_navy",
+    "visible_frames": 6,
+    "center_frame": 505,
+    "method": "frame-local tint/wipe over existing frames; no overlap, no added frames"
+  },
+  "token_meter": {
+    "fictional": true,
+    "blocks": 5,
+    "safe_area": "upper right, outside subtitle band",
+    "keyframes": [
+      {
+        "frame": 0,
+        "level": 5
+      },
+      {
+        "frame": 415,
+        "level": 4
+      },
+      {
+        "frame": 622,
+        "level": 3
+      },
+      {
+        "frame": 747,
+        "level": 2
+      },
+      {
+        "frame": 868,
+        "level": 1
+      },
+      {
+        "frame": 1018,
+        "level": 0
+      },
+      {
+        "frame": 1153,
+        "level": 1
+      }
+    ]
+  },
+  "subtitles": {
+    "file": "lyrics.srt",
+    "status": "pending actual sung timings; do not create estimated SRT",
+    "direction": "RTL",
+    "font": "Noto Sans Hebrew or verified Arial fallback",
+    "safe_area": "bottom 12 percent, away from faces and meter"
+  },
+  "render_policy": {
+    "editing_clock": "absolute frame positions",
+    "base_clip_replacement": "edit slot.clip and clip_in only for ordinary shots; split panel paths are independently replaceable",
+    "audio": "map song once; mute every visual track",
+    "render_status": "not implemented in Phase 3"
+  },
+  "slots": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.166666667,
+      "start_frame": 0,
+      "end_frame": 125,
+      "duration_frames": 125,
+      "duration_seconds": 4.166666667,
+      "start_beat_index": null,
+      "end_beat_index": 7,
+      "start_beat_seconds": null,
+      "end_beat_seconds": 4.17,
+      "clip": "clips/AN01.mp4",
+      "clip_in": 0.0,
+      "transition": "cut",
+      "why": "Optimism",
+      "scene_id": "S01",
+      "muted_source_audio": true,
+      "section_proposed": "Verse",
+      "lyric_line": 1,
+      "layers": [
+        {
+          "type": "planned_graphical_overlay",
+          "description": "title",
+          "start_frame": 0,
+          "end_frame": 125,
+          "duration_neutral": true
+        },
+        {
+          "type": "optional_framed_stock_insert",
+          "candidate_id": "stock-01",
+          "start_frame": 0,
+          "end_frame": 125,
+          "mute": true,
+          "approval_status": "pending"
+        }
+      ],
+      "source_status": "not acquired"
+    },
+    {
+      "id": 2,
+      "start": 4.166666667,
+      "end": 7.733333333,
+      "start_frame": 125,
+      "end_frame": 232,
+      "duration_frames": 107,
+      "duration_seconds": 3.566666667,
+      "start_beat_index": 7,
+      "end_beat_index": 13,
+      "start_beat_seconds": 4.17,
+      "end_beat_seconds": 7.726,
+      "clip": "clips/AN02.mp4",
+      "clip_in": 0.0,
+      "transition": "cut",
+      "why": "Escalating workload",
+      "scene_id": "S02",
+      "muted_source_audio": true,
+      "section_proposed": "Verse",
+      "lyric_line": 2,
+      "layers": [
+        {
+          "type": "planned_graphical_overlay",
+          "description": "task cards; title exit",
+          "start_frame": 125,
+          "end_frame": 232,
+          "duration_neutral": true
+        },
+        {
+          "type": "optional_framed_stock_insert",
+          "candidate_id": "stock-02",
+          "start_frame": 125,
+          "end_frame": 232,
+          "mute": true,
+          "approval_status": "pending"
+        }
+      ],
+      "source_status": "not acquired"
+    },
+    {
+      "id": 3,
+      "start": 7.733333333,
+      "end": 10.8,
+      "start_frame": 232,
+      "end_frame": 324,
+      "duration_frames": 92,
+      "duration_seconds": 3.066666667,
+      "start_beat_index": 13,
+      "end_beat_index": 19,
+      "start_beat_seconds": 7.726,
+      "end_beat_seconds": 10.786,
+      "clip": "clips/AN03.mp4",
+      "clip_in": 0.0,
+      "transition": "cut",
+      "why": "Personal comic reaction",
+      "scene_id": "S03",
+      "muted_source_audio": true,
+      "section_proposed": "Verse",
+      "lyric_line": 3,
+      "layers": [],
+      "source_status": "not acquired"
+    },
+    {
+      "id": 4,
+      "start": 10.8,
+      "end": 13.833333333,
+      "start_frame": 324,
+      "end_frame": 415,
+      "duration_frames": 91,
+      "duration_seconds": 3.033333333,
+      "start_beat_index": 19,
+      "end_beat_index": 25,
+      "start_beat_seconds": 10.786,
+      "end_beat_seconds": 13.82,
+      "clip": "clips/AN04.mp4",
+      "clip_in": 0.0,
+      "transition": "cut",
+      "why": "Absurd AI failure",
+      "scene_id": "S04",
+      "muted_source_audio": true,
+      "section_proposed": "Verse",
+      "lyric_line": 4,
+      "layers": [
+        {
+          "type": "planned_graphical_overlay",
+          "description": "error card",
+          "start_frame": 324,
+          "end_frame": 415,
+          "duration_neutral": true
+        },
+        {
+          "type": "optional_framed_stock_insert",
+          "candidate_id": "stock-03",
+          "start_frame": 324,
+          "end_frame": 415,
+          "mute": true,
+          "approval_status": "pending"
+        }
+      ],
+      "source_status": "not acquired"
+    },
+    {
+      "id": 5,
+      "start": 13.833333333,
+      "end": 16.833333333,
+      "start_frame": 415,
+      "end_frame": 505,
+      "duration_frames": 90,
+      "duration_seconds": 3.0,
+      "start_beat_index": 25,
+      "end_beat_index": 31,
+      "start_beat_seconds": 13.82,
+      "end_beat_seconds": 16.84,
+      "clip": "clips/AN05.mp4",
+      "clip_in": 0.0,
+      "transition": "cut",
+      "why": "Build to chorus",
+      "scene_id": "S05",
+      "muted_source_audio": true,
+      "section_proposed": "Verse",
+      "lyric_line": 4,
+      "layers": [
+        {
+          "type": "planned_graphical_overlay",
+          "description": "token meter 4/5",
+          "start_frame": 415,
+          "end_frame": 505,
+          "duration_neutral": true
+        },
+        {
+          "type": "optional_framed_stock_insert",
+          "candidate_id": "stock-04",
+          "start_frame": 415,
+          "end_frame": 505,
+          "mute": true,
+          "approval_status": "pending"
+        }
+      ],
+      "source_status": "not acquired"
+    },
+    {
+      "id": 6,
+      "start": 16.833333333,
+      "end": 18.866666667,
+      "start_frame": 505,
+      "end_frame": 566,
+      "duration_frames": 61,
+      "duration_seconds": 2.033333333,
+      "start_beat_index": 31,
+      "end_beat_index": 35,
+      "start_beat_seconds": 16.84,
+      "end_beat_seconds": 18.876,
+      "clip": "clips/AN06.mp4",
+      "clip_in": 0.0,
+      "transition": "amber_flash_to_navy",
+      "why": "Contrast",
+      "scene_id": "S06",
+      "muted_source_audio": true,
+      "section_proposed": "Chorus",
+      "lyric_line": 5,
+      "layers": [
+        {
+          "type": "split_screen",
+          "start_frame": 505,
+          "end_frame": 566,
+          "sources": [
+            {
+              "clip": "clips/AN06-L.mp4",
+              "clip_in": 0.0,
+              "role": "Liat",
+              "mute": true
+            },
+            {
+              "clip": "clips/AN06-R.mp4",
+              "clip_in": 0.0,
+              "role": "Livnat",
+              "mute": true
+            }
+          ],
+          "layout": "side_by_side",
+          "divider_color": "#20283E",
+          "source_status": "not created"
+        },
+        {
+          "type": "planned_graphical_overlay",
+          "description": "split screen; token meter 4/5",
+          "start_frame": 505,
+          "end_frame": 566,
+          "duration_neutral": true
+        }
+      ],
+      "source_status": "not acquired"
+    },
+    {
+      "id": 7,
+      "start": 18.866666667,
+      "end": 20.733333333,
+      "start_frame": 566,
+      "end_frame": 622,
+      "duration_frames": 56,
+      "duration_seconds": 1.866666667,
+      "start_beat_index": 35,
+      "end_beat_index": 39,
+      "start_beat_seconds": 18.876,
+      "end_beat_seconds": 20.744,
+      "clip": "clips/AN07.mp4",
+      "clip_in": 0.0,
+      "transition": "cut",
+      "why": "Parallel effort",
+      "scene_id": "S07",
+      "muted_source_audio": true,
+      "section_proposed": "Chorus",
+      "lyric_line": 5,
+      "layers": [
+        {
+          "type": "planned_graphical_overlay",
+          "description": "paired windows",
+          "start_frame": 566,
+          "end_frame": 622,
+          "duration_neutral": true
+        },
+        {
+          "type": "optional_framed_stock_insert",
+          "candidate_id": "stock-05",
+          "start_frame": 566,
+          "end_frame": 622,
+          "mute": true,
+          "approval_status": "pending"
+        }
+      ],
+      "source_status": "not acquired"
+    },
+    {
+      "id": 8,
+      "start": 20.733333333,
+      "end": 22.9,
+      "start_frame": 622,
+      "end_frame": 687,
+      "duration_frames": 65,
+      "duration_seconds": 2.166666667,
+      "start_beat_index": 39,
+      "end_beat_index": 43,
+      "start_beat_seconds": 20.744,
+      "end_beat_seconds": 22.898,
+      "clip": "clips/AN08.mp4",
+      "clip_in": 0.0,
+      "transition": "cut",
+      "why": "Shared persistence",
+      "scene_id": "S08",
+      "muted_source_audio": true,
+      "section_proposed": "Chorus",
+      "lyric_line": 6,
+      "layers": [
+        {
+          "type": "planned_graphical_overlay",
+          "description": "token meter 3/5",
+          "start_frame": 622,
+          "end_frame": 687,
+          "duration_neutral": true
+        }
+      ],
+      "source_status": "not acquired"
+    },
+    {
+      "id": 9,
+      "start": 22.9,
+      "end": 24.9,
+      "start_frame": 687,
+      "end_frame": 747,
+      "duration_frames": 60,
+      "duration_seconds": 2.0,
+      "start_beat_index": 43,
+      "end_beat_index": 47,
+      "start_beat_seconds": 22.898,
+      "end_beat_seconds": 24.912,
+      "clip": "clips/AN09.mp4",
+      "clip_in": 0.0,
+      "transition": "cut",
+      "why": "Momentary victory",
+      "scene_id": "S09",
+      "muted_source_audio": true,
+      "section_proposed": "Chorus",
+      "lyric_line": 6,
+      "layers": [
+        {
+          "type": "planned_graphical_overlay",
+          "description": "fictional check card",
+          "start_frame": 687,
+          "end_frame": 747,
+          "duration_neutral": true
+        }
+      ],
+      "source_status": "not acquired"
+    },
+    {
+      "id": 10,
+      "start": 24.9,
+      "end": 26.9,
+      "start_frame": 747,
+      "end_frame": 807,
+      "duration_frames": 60,
+      "duration_seconds": 2.0,
+      "start_beat_index": 47,
+      "end_beat_index": 51,
+      "start_beat_seconds": 24.912,
+      "end_beat_seconds": 26.896,
+      "clip": "clips/AN10.mp4",
+      "clip_in": 0.0,
+      "transition": "cut",
+      "why": "Visual chaos",
+      "scene_id": "S10",
+      "muted_source_audio": true,
+      "section_proposed": "Chorus",
+      "lyric_line": 7,
+      "layers": [
+        {
+          "type": "planned_graphical_overlay",
+          "description": "prompt windows; token meter 2/5",
+          "start_frame": 747,
+          "end_frame": 807,
+          "duration_neutral": true
+        },
+        {
+          "type": "optional_framed_stock_insert",
+          "candidate_id": "stock-06",
+          "start_frame": 747,
+          "end_frame": 807,
+          "mute": true,
+          "approval_status": "pending"
+        }
+      ],
+      "source_status": "not acquired"
+    },
+    {
+      "id": 11,
+      "start": 26.9,
+      "end": 28.933333333,
+      "start_frame": 807,
+      "end_frame": 868,
+      "duration_frames": 61,
+      "duration_seconds": 2.033333333,
+      "start_beat_index": 51,
+      "end_beat_index": 55,
+      "start_beat_seconds": 26.896,
+      "end_beat_seconds": 28.94,
+      "clip": "clips/AN11.mp4",
+      "clip_in": 0.0,
+      "transition": "cut",
+      "why": "Visual metaphor",
+      "scene_id": "S11",
+      "muted_source_audio": true,
+      "section_proposed": "Chorus",
+      "lyric_line": 7,
+      "layers": [
+        {
+          "type": "planned_graphical_overlay",
+          "description": "prompt cards",
+          "start_frame": 807,
+          "end_frame": 868,
+          "duration_neutral": true
+        }
+      ],
+      "source_status": "not acquired"
+    },
+    {
+      "id": 12,
+      "start": 28.933333333,
+      "end": 30.933333333,
+      "start_frame": 868,
+      "end_frame": 928,
+      "duration_frames": 60,
+      "duration_seconds": 2.0,
+      "start_beat_index": 55,
+      "end_beat_index": 59,
+      "start_beat_seconds": 28.94,
+      "end_beat_seconds": 30.944,
+      "clip": "clips/AN12.mp4",
+      "clip_in": 0.0,
+      "transition": "cut",
+      "why": "Technology refuses",
+      "scene_id": "S12",
+      "muted_source_audio": true,
+      "section_proposed": "Chorus",
+      "lyric_line": 8,
+      "layers": [
+        {
+          "type": "planned_graphical_overlay",
+          "description": "fictional error; token meter 1/5",
+          "start_frame": 868,
+          "end_frame": 928,
+          "duration_neutral": true
+        },
+        {
+          "type": "optional_framed_stock_insert",
+          "candidate_id": "stock-07",
+          "start_frame": 868,
+          "end_frame": 928,
+          "mute": true,
+          "approval_status": "pending"
+        }
+      ],
+      "source_status": "not acquired"
+    },
+    {
+      "id": 13,
+      "start": 30.933333333,
+      "end": 32.966666667,
+      "start_frame": 928,
+      "end_frame": 989,
+      "duration_frames": 61,
+      "duration_seconds": 2.033333333,
+      "start_beat_index": 59,
+      "end_beat_index": 63,
+      "start_beat_seconds": 30.944,
+      "end_beat_seconds": 32.95,
+      "clip": "clips/AN13.mp4",
+      "clip_in": 0.0,
+      "transition": "cut",
+      "why": "Comic contrast",
+      "scene_id": "S13",
+      "muted_source_audio": true,
+      "section_proposed": "Chorus",
+      "lyric_line": 8,
+      "layers": [
+        {
+          "type": "split_screen",
+          "start_frame": 928,
+          "end_frame": 989,
+          "sources": [
+            {
+              "clip": "clips/AN13-L.mp4",
+              "clip_in": 0.0,
+              "role": "Liat",
+              "mute": true
+            },
+            {
+              "clip": "clips/AN13-R.mp4",
+              "clip_in": 0.0,
+              "role": "Livnat",
+              "mute": true
+            }
+          ],
+          "layout": "side_by_side",
+          "divider_color": "#20283E",
+          "source_status": "not created"
+        },
+        {
+          "type": "planned_graphical_overlay",
+          "description": "split screen",
+          "start_frame": 928,
+          "end_frame": 989,
+          "duration_neutral": true
+        }
+      ],
+      "source_status": "not acquired"
+    },
+    {
+      "id": 14,
+      "start": 32.966666667,
+      "end": 33.933333333,
+      "start_frame": 989,
+      "end_frame": 1018,
+      "duration_frames": 29,
+      "duration_seconds": 0.966666667,
+      "start_beat_index": 63,
+      "end_beat_index": 65,
+      "start_beat_seconds": 32.95,
+      "end_beat_seconds": 33.936,
+      "clip": "clips/AN14.mp4",
+      "clip_in": 0.0,
+      "transition": "cut",
+      "why": "Rhythmic punchline",
+      "scene_id": "S14",
+      "muted_source_audio": true,
+      "section_proposed": "Chorus",
+      "lyric_line": 8,
+      "layers": [
+        {
+          "type": "planned_graphical_overlay",
+          "description": "token meter 1/5",
+          "start_frame": 989,
+          "end_frame": 1018,
+          "duration_neutral": true
+        }
+      ],
+      "source_status": "not acquired"
+    },
+    {
+      "id": 15,
+      "start": 33.933333333,
+      "end": 38.433333333,
+      "start_frame": 1018,
+      "end_frame": 1153,
+      "duration_frames": 135,
+      "duration_seconds": 4.5,
+      "start_beat_index": 65,
+      "end_beat_index": 74,
+      "start_beat_seconds": 33.936,
+      "end_beat_seconds": 38.446,
+      "clip": "clips/AN15.mp4",
+      "clip_in": 0.0,
+      "transition": "cut",
+      "why": "Climax",
+      "scene_id": "S15",
+      "muted_source_audio": true,
+      "section_proposed": "Outro",
+      "lyric_line": 9,
+      "layers": [
+        {
+          "type": "planned_graphical_overlay",
+          "description": "deadline; token meter 0/5",
+          "start_frame": 1018,
+          "end_frame": 1153,
+          "duration_neutral": true
+        },
+        {
+          "type": "optional_framed_stock_insert",
+          "candidate_id": "stock-08",
+          "start_frame": 1018,
+          "end_frame": 1153,
+          "mute": true,
+          "approval_status": "pending"
+        }
+      ],
+      "source_status": "not acquired"
+    },
+    {
+      "id": 16,
+      "start": 38.433333333,
+      "end": 42.433333333,
+      "start_frame": 1153,
+      "end_frame": 1273,
+      "duration_frames": 120,
+      "duration_seconds": 4.0,
+      "start_beat_index": 74,
+      "end_beat_index": null,
+      "start_beat_seconds": 38.446,
+      "end_beat_seconds": null,
+      "clip": "clips/AN16.mp4",
+      "clip_in": 0.0,
+      "transition": "cut",
+      "why": "Affectionate hopeful payoff",
+      "scene_id": "S16",
+      "muted_source_audio": true,
+      "section_proposed": "Outro",
+      "lyric_line": 10,
+      "layers": [
+        {
+          "type": "planned_graphical_overlay",
+          "description": "fictional token 1/5; end hold",
+          "start_frame": 1153,
+          "end_frame": 1273,
+          "duration_neutral": true
+        }
+      ],
+      "source_status": "not acquired"
+    }
+  ],
+  "validation": {
+    "check": "proposal only",
+    "frame_count": 1273,
+    "song_duration_seconds": 42.421,
+    "planned_video_duration_seconds": 42.433333333,
+    "duration_difference_ms": 12.3333,
+    "interior_cuts": 15,
+    "max_cut_error_ms": 16.6667,
+    "max_cut_error_frames": 0.5,
+    "checker_limit_ms": 50.0,
+    "internal_limit_ms": 33.333333333333336,
+    "unsupported_positions_used": 0,
+    "distinct_planned_clips": 16,
+    "acquired_clips": 0,
+    "mean_slot_seconds": {
+      "Verse": 3.3667,
+      "Chorus": 1.9,
+      "Outro": 4.25
+    },
+    "vocal_alignment_verified": false,
+    "status": "PASS numerical proposal checks; media, actual sung timing and approval pending"
+  }
+}

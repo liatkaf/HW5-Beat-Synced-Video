@@ -1,0 +1,6 @@
+OK    BPM is 119.0876
+OK    15 of 15 cuts sit on a beat
+OK    every slot starts where the previous one ends
+OK    the cutting pace changes during the film
+OK    at least one slot uses a transition that is not a cut
+5 of 5 original check_sync checks passed on isolated timeline proposal. Full project checker not run.

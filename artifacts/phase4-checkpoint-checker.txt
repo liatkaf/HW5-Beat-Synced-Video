@@ -1,0 +1,8 @@
+FIX   timeline.json does not exist yet
+FIX   final.mp4 does not exist yet
+FIX   lyrics.srt does not exist yet
+FIX   sources.csv: 0 of 0 rows are complete
+OK    README.md has 0 TODO marks left
+OK    README.md shows 3 pictures (3 needed), 0 missing
+
+2 of 6 checks passed. Fix the FIX lines.

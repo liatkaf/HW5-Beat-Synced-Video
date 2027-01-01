@@ -1,0 +1,33 @@
+{
+  "method": "50 ms RMS before/after estimated positions; not evidence of musical beat identity",
+  "positions": [
+    {
+      "estimated_position_seconds": 0.160309,
+      "rms_pre_50ms": 0.012643,
+      "rms_post_50ms": 0.017889,
+      "nearest_supported_beat_seconds": 0.718,
+      "status": "unsupported; excluded from all proposal cuts; requires listening if ever used"
+    },
+    {
+      "estimated_position_seconds": 41.961823,
+      "rms_pre_50ms": 0.039625,
+      "rms_post_50ms": 0.040247,
+      "nearest_supported_beat_seconds": 41.386,
+      "status": "unsupported; excluded from all proposal cuts; requires listening if ever used"
+    },
+    {
+      "estimated_position_seconds": 2.17484,
+      "rms_pre_50ms": 0.008121,
+      "rms_post_50ms": 0.022657,
+      "nearest_supported_beat_seconds": 2.622,
+      "status": "unsupported; excluded from all proposal cuts; requires listening if ever used"
+    },
+    {
+      "estimated_position_seconds": 6.203902,
+      "rms_pre_50ms": 0.052628,
+      "rms_post_50ms": 0.022964,
+      "nearest_supported_beat_seconds": 6.67,
+      "status": "unsupported; excluded from all proposal cuts; requires listening if ever used"
+    }
+  ]
+}

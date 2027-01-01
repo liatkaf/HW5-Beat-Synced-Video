@@ -1057,3 +1057,945 @@ Provide a concise completion report containing:
 Complete Phase 2B and stop.
 
 Do not begin storyboard construction, media acquisition or video rendering until the next phase is authorized.
+
+## Phase 3 request (2027-01-01)
+
+# HW5 – Phase 3: Creative Direction, Character Design, Storyboard and Beat-Synchronized Timeline
+
+## 1. Role and project context
+
+Act as our autonomous Creative Director, Animation Designer, Storyboard Artist, Video Production Engineer and Quality Assurance Lead.
+
+This is Homework 5 in the Generative AI and Technology Management course at Bar-Ilan University, taught by Dr. Yoram Segal.
+
+Project title:
+
+**JUST ONE MORE PROMPT – לבנת וליאת נגד הטוקנים**
+
+Students: Liat and Livnat.
+
+Group identifier: LIATLVNT.
+
+Project directory:
+[local project directory]
+
+Public GitHub repository:
+https://github.com/liatkaf/HW5-Beat-Synced-Video
+
+Phase 1 and Phase 2 have been completed.
+
+Liat is responsible for creative direction, technical development, visual production, video editing, animation, validation and documentation using ChatGPT and Codex.
+
+Livnat contributed the original lyrics and first song version, and assists with media research, licensing documentation and independent creative review.
+
+Do not wait for Livnat before completing tasks that can be performed independently.
+
+## 2. Verified production foundation
+
+Phase 2B was completed and published at commit:
+
+aa353d1118b3b49a716de947c434739bf5533fe6
+
+The local main branch has been synchronized with the remote repository.
+
+The approved production song is Version B, created by Liat using Suno.
+
+Verified production measurements:
+
+- Requested BPM: 120.
+- Measured BPM: 119.0876.
+- Song duration: 42.421 seconds.
+- Supported beats: 80.
+- Supported beat coverage: 95.24%.
+- Maximum frame quantization error: 16.67 ms.
+- Production audio: song.mp3.
+- Production beat data: beats.json.
+- Final verified Hebrew lyrics: lyrics.txt.
+
+Preserve all existing music, analysis results, source files, documentation and Git history.
+
+Do not regenerate or modify the approved song.
+
+## 3. Lecturer compliance
+
+Review the original lecture materials, starter kit, timeline.example.json, sources.csv, beats.example.json and check_project.py.
+
+The final project must comply with the lecturer's actual requirements, including:
+
+- A 30–60 second video.
+- The original song as the leading track.
+- At least eight qualifying distinct video clips.
+- Complete source, creator, license and approval documentation.
+- Beat-synchronized cuts.
+- Faster visual pacing during the chorus.
+- At least one special transition.
+- At least one visual overlay.
+- Synchronized Hebrew subtitles.
+- An animated opening title.
+- A JSON-driven editing pipeline.
+- Reproducibility through one command.
+- A later demonstration of replacing one clip through JSON only.
+
+Respect the stricter 1.5-frame synchronization tolerance identified in the original lecturer checker.
+
+Our internal target is a maximum deviation of one frame.
+
+Do not modify or bypass the lecturer's validation scripts.
+
+## 4. Creative concept
+
+Create an original, humorous and cinematic animated music video about two university students navigating their Generative AI course.
+
+The narrative should be based on our actual selected Hebrew song, describing:
+
+- Wednesday classes at 15:00.
+- Discovering new AI applications.
+- Long and complicated assignments.
+- AI hallucinations.
+- Endless prompts.
+- Technical errors.
+- Frustration and exhaustion.
+- Running out of tokens.
+- Approaching deadlines.
+- The determination to keep trying.
+
+The comedy should be exaggerated, relatable, self-deprecating and respectful.
+
+The film must tell a coherent story rather than simply display random clips synchronized to music.
+
+Use the actual sung lyrics as the narrative foundation.
+
+## 5. Mandatory unified visual style
+
+The entire video must look like one coherent animated short film created by the same animation team.
+
+Creative direction:
+
+**Cinematic 3D Comedy**
+
+Use:
+
+- Original stylized 3D animated characters.
+- Rounded, slightly exaggerated facial features.
+- Large, expressive eyes.
+- Strong comedic facial expressions.
+- Soft matte materials.
+- Cinematic lighting.
+- Consistent rendering quality.
+- Carefully composed camera angles.
+- A modern university study environment.
+- A playful, professional visual identity.
+
+The style should balance humor, cinematic storytelling and visual sophistication.
+
+Do not mix unrelated primary visual styles such as:
+
+- Photorealistic scenes.
+- Flat vector illustrations.
+- Anime.
+- Unrelated cartoon aesthetics.
+- Inconsistent character designs.
+
+Do not imitate a specific animation studio, recognizable copyrighted character or existing film.
+
+Do not recreate visually indistinguishable proprietary AI software interfaces. Build original fictional interfaces instead.
+
+## 6. Mandatory character design
+
+Create two original stylized animated characters representing Liat and Livnat.
+
+### Liat
+
+- Young adult female university student.
+- Light-colored hair.
+- Blue eyes.
+- No head covering.
+- Expressive and exaggerated comedic facial reactions.
+- Suggested outfit: a modern casual purple top.
+- Comedic personality: visibly frustrated, dramatic reactions, occasionally holding her head in disbelief.
+
+### Livnat
+
+- Young adult female university student.
+- Blonde hair.
+- Green eyes.
+- Religious Jewish woman wearing a partial fabric head covering.
+- Her blonde hair must remain visible.
+- Respectful, modest and modern university attire.
+- Suggested outfit: a cream-colored top.
+- Comedic personality: initially composed, determined and typing rapidly as the situation escalates.
+
+The physical characteristics provided for each character are mandatory.
+
+The suggested outfits and comedic personalities are provisional creative decisions and should be presented for approval.
+
+### Character consistency
+
+Maintain the same:
+
+- Facial features.
+- Eye colors.
+- Hair colors and hairstyles.
+- Body proportions.
+- Clothing.
+- Head covering.
+- Animation style.
+
+The two characters must remain recognizable throughout every scene, even without name captions.
+
+Livnat's partial head covering must remain consistent.
+
+Do not use personal reference photographs unless separately provided and approved.
+
+Create one professional side-by-side character reference sheet showing both characters.
+
+Include a limited set of consistent expressions:
+
+- Excitement.
+- Confusion.
+- Frustration.
+- Exhaustion.
+- Determination.
+
+All future visuals must follow this reference sheet.
+
+## 7. Unified color palette and environment
+
+Use the following approved visual color direction:
+
+- Deep navy: #20283E.
+- Warm cream: #E5DAC9.
+- Warm amber: #E4AE62.
+- Muted purple: #8274B8.
+- Red accents: #DD6268.
+
+Use these colors consistently in the characters' clothing, study environment, lighting, subtitles, animations and fictional computer interfaces.
+
+Maintain recurring visual environments:
+
+- University classroom.
+- Study desks.
+- Laptops.
+- Fictional AI interfaces.
+- Notebooks and coffee cups.
+- Academic assignment materials.
+
+Use a coherent art direction when changing camera angles or moving between environments.
+
+Avoid introducing unrelated visual worlds.
+
+## 8. Visual progression and emotional storytelling
+
+Develop the film using a clear emotional progression.
+
+### Opening – enthusiasm
+
+The students arrive at class motivated and enthusiastic.
+
+Use:
+
+- Warm amber lighting.
+- Cheerful expressions.
+- A clean study environment.
+- Calm and playful camera movement.
+
+### Development – confusion
+
+New applications, assignments and prompts begin to accumulate.
+
+Use:
+
+- Increasing visual complexity.
+- Fictional AI windows.
+- Confused facial expressions.
+- A gradual shift toward cooler lighting.
+
+### Chorus – technological chaos
+
+The situation becomes increasingly absurd.
+
+Use:
+
+- Faster beat-synchronized cuts.
+- Split-screen reactions.
+- Animated error messages.
+- Floating prompt windows.
+- Reducing token meter.
+- Exaggerated comedic movement.
+
+### Climax – deadline pressure
+
+Show increasing frustration and exhaustion.
+
+Use:
+
+- Red accents.
+- A fictional deadline countdown.
+- Rapid typing.
+- Dramatic facial expressions.
+- A controlled increase in visual intensity.
+
+### Ending – one more prompt
+
+Create a humorous visual payoff that reflects the actual final lyric.
+
+Return to a warmer emotional tone where appropriate.
+
+The ending should be memorable rather than simply fading to black without narrative resolution.
+
+## 9. Required distinctive creative features
+
+### A. Animated opening title
+
+Title:
+
+JUST ONE MORE PROMPT
+
+Subtitle:
+
+לבנת וליאת נגד הטוקנים
+
+Design a cinematic title animation with:
+
+- Beat-synchronized entrance.
+- Readable hold.
+- Defined exit animation.
+
+The entrance should last no longer than one musical beat.
+
+### B. Split screen
+
+Show Liat and Livnat reacting differently to the same fictional technological problem.
+
+For example:
+
+- Liat dramatically holds her head in disbelief.
+- Livnat continues typing with exaggerated concentration.
+
+Use the same characters, lighting and interface design.
+
+### C. Animated token meter
+
+Create a recurring fictional token meter.
+
+The meter should gradually decrease as the narrative progresses.
+
+Use coordinated animation, color changes and character reactions.
+
+The meter must be a fictional storytelling element and must not be presented as actual measured AI token usage.
+
+### D. Fictional AI errors
+
+Design original, funny computer error messages that support the lyrics.
+
+Avoid copying real proprietary interfaces.
+
+### E. Special transition
+
+Create a meaningful transition from optimism to technological chaos.
+
+Choose a visual transition that fits the unified design language and musical structure.
+
+Ensure the transition does not change the overall duration or introduce synchronization drift.
+
+### F. Chorus acceleration
+
+Use shorter visual segments and faster cuts during the chorus.
+
+The acceleration must be based on actual musical structure and supported beat timestamps.
+
+### G. Hebrew subtitles
+
+Create a consistent Hebrew subtitle design with:
+
+- Correct right-to-left presentation.
+- Legible Hebrew font.
+- Correct punctuation.
+- Sufficient contrast.
+- Accurate timing according to the sung lyrics.
+
+Subtitles must not cover important character expressions or the token meter.
+
+### H. Closing visual payoff
+
+Design a humorous final scene connected to the students' last attempt to finish the assignment.
+
+## 10. Production timing verification
+
+Inspect song.mp3, beats.json, the production analysis report and the actual final lyrics.
+
+Determine the actual sung timing of:
+
+- Verse.
+- Chorus.
+- Ending.
+- Individual lyric lines.
+
+Use local audio analysis and transcription capabilities where available.
+
+Review the four unsupported beat positions.
+
+Whenever possible, avoid assigning cuts to unsupported beats.
+
+If an unsupported position must be used, establish supporting evidence or obtain appropriate human verification.
+
+Do not represent estimated or interpolated positions as confirmed measurements.
+
+Prepare a concise human listening-validation procedure for any remaining uncertain timings.
+
+Do not invent actual listening observations.
+
+## 11. Detailed storyboard
+
+Create a complete beat-synchronized storyboard for the 42.421-second selected song.
+
+Plan at least eight qualifying distinct video clips, with a coherent narrative progression.
+
+Use a suitable mix of:
+
+- Establishing shots.
+- Medium shots.
+- Close-ups.
+- Reaction shots.
+- Detail shots.
+- Split-screen compositions.
+- Purposeful visual inserts.
+
+For every planned shot, document:
+
+- Scene ID.
+- Associated lyric line.
+- Start time.
+- End time.
+- Duration.
+- Start and end frame.
+- Relevant beat indices.
+- Visual description.
+- Characters.
+- Camera composition.
+- Character expressions.
+- Emotional purpose.
+- Animation.
+- Overlay or transition.
+- Proposed media source.
+- Licensing status.
+- Timing confidence.
+
+Use longer visual segments during the verse and faster visual cuts during the chorus.
+
+Evaluate the complete sequence for visual consistency.
+
+Do not construct the storyboard as a random assortment of unrelated footage.
+
+## 12. Media research and licensing
+
+Research suitable visual media candidates.
+
+Prioritize assets that can be integrated into the approved cinematic 3D comedy art direction.
+
+Where permitted, use original animated visual content, authorized generated assets, student-created footage or properly licensed stock footage.
+
+Review the lecturer's actual permitted source categories.
+
+Do not assume that AI-generated assets automatically qualify toward the required minimum of eight licensed video clips.
+
+Do not count static images as qualifying video clips.
+
+For every proposed clip record:
+
+- Unique clip ID.
+- Source URL or actual original creation provenance.
+- Creator.
+- License or documented usage permission.
+- Relevant restrictions.
+- Associated storyboard scene.
+- Required source duration.
+- Proposed use.
+- Approval status.
+
+If external licensed footage has a different visual appearance, integrate it intentionally through:
+
+- Fictional computer screen compositions.
+- Consistent color grading.
+- Purposeful visual inserts.
+- Unified graphical framing.
+
+Maintain the primary animated visual language.
+
+Do not download or acquire external clips before the required human shot-list and source approval.
+
+Do not fabricate media links, authorship, licenses or approvals.
+
+## 13. Technical timeline architecture
+
+Prepare a proposed timeline compatible with the lecturer's original timeline.example.json schema.
+
+Use timeline.json as the single source of truth for the subsequent video editing pipeline.
+
+Recommended production specifications:
+
+- Resolution: 1920 × 1080.
+- Aspect ratio: 16:9.
+- Frame rate: 30 fps.
+- Video codec: H.264.
+- Audio codec: AAC.
+- Output container: MP4.
+
+Verify compatibility with the original lecturer checker.
+
+The timeline must support:
+
+- Absolute timestamps and frame positions.
+- Beat-aligned cuts.
+- Accurate duration.
+- Muted source video audio.
+- Special transitions.
+- Multiple visual layers.
+- Split-screen.
+- Animated title.
+- Token meter.
+- Hebrew subtitles.
+- Replacing individual clips without modifying rendering code.
+
+Calculate timing from the original audio reference rather than accumulating rounded segment durations.
+
+Do not render the final video during Phase 3.
+
+## 14. Deliverables before the approval checkpoint
+
+Prepare:
+
+- brief.md
+- character-design.md
+- visual-direction.md
+- storyboard.md
+- shotlist.json
+- media-candidates.md
+- timeline-proposal.json
+
+Also create genuine visual planning artifacts:
+
+- A unified visual reference board.
+- A side-by-side character reference sheet.
+- A storyboard contact sheet.
+- A preliminary timeline visualization.
+
+Use available authorized image-generation or visual-production capabilities when appropriate.
+
+If the environment cannot produce genuine visual reference images, report the limitation and provide a complete, consistent visual specification. Do not present unrelated stock images as completed character designs or claim that professional animation assets exist when they do not.
+
+Update:
+
+- README.md
+- TASKS.md
+- REQUIREMENTS.md
+- PROMPTS.md
+- ai-usage.md
+- COLLABORATION.md
+
+Preserve all previous work.
+
+## 15. Human approval checkpoint
+
+Present one consolidated approval package containing:
+
+1. Character reference sheet.
+2. Unified visual style.
+3. Complete proposed storyboard.
+4. Proposed shot list.
+5. Media candidates and licensing information.
+6. Proposed timing and synchronization.
+7. Any outstanding listening or lyric-timing checks.
+
+Pause before acquiring external footage or producing final scenes.
+
+Request approval only for the necessary creative and lecturer-mandated decisions.
+
+After receiving approval, continue the same Phase 3 plan:
+
+- Acquire only approved and authorized media.
+- Complete sources.csv.
+- Verify at least eight qualifying distinct clips.
+- Verify actual clip durations and integrity.
+- Finalize timeline.json.
+- Generate timeline.png.
+- Validate planned beat synchronization.
+- Prepare the project for Phase 4.
+
+Do not fabricate human approval.
+
+## 16. GitHub and security
+
+The repository is public.
+
+Preserve existing Git history and Livnat's contributions.
+
+Do not overwrite her independent branch.
+
+Do not upload:
+
+- Restricted source MP3 files.
+- Lecturer-provided practice media.
+- Original downloaded video clips.
+- Unauthorized generated media.
+- Personal photographs.
+- Credentials or API keys.
+- Unrelated private information.
+
+Audit all eligible files before publication.
+
+Publish only approved documentation, permitted visual evidence, source metadata and code.
+
+Verify actual publication results.
+
+## 17. Autonomous execution
+
+Perform all feasible creative and technical tasks independently.
+
+Do not delegate routine work to the student.
+
+Make reasonable design decisions within the approved creative direction.
+
+Do not ask unnecessary questions.
+
+Run relevant validations and preserve accurate evidence.
+
+If the Codex sandbox blocks an essential local operation, prepare a safe and validated PowerShell 5.1 script.
+
+Avoid unnecessary token consumption and repeated operations.
+
+Maintain a clear distinction between completed work, proposed work and blocked work.
+
+## 18. Final report
+
+Provide:
+
+1. Creative direction summary.
+2. Character reference sheet.
+3. Visual reference board.
+4. Detailed storyboard.
+5. Shot list.
+6. Media candidates and licensing assessment.
+7. Preliminary timeline.
+8. Beat synchronization analysis.
+9. Pending human approvals.
+10. Files created or modified.
+11. GitHub status.
+12. Remaining limitations.
+13. Readiness for Phase 4.
+
+Stop at the consolidated human approval checkpoint.
+
+Do not begin final video rendering or Phase 4 without authorization.
+
+## Phase 3 image generation prompts (2027-01-01)
+
+Built-in ImageGen. Three requests; the latter two used the actual character sheet as the sole visual reference. The generated planning assets are local pending approval. No personal photographs or source clips were used.
+
+### Character reference sheet
+
+Use case: stylized-concept. Create a PROFESSIONAL CHARACTER MODEL SHEET for an ORIGINAL cinematic stylized 3D comedy animated short. Landscape, clean creamy #E5DAC9 design board with deep navy #20283E type, crisp editorial layout. Two distinct young adult female university student characters, same cohesive soft matte rendered 3D style, rounded slightly exaggerated features and large expressive eyes. LEFT labeled LIAT: light golden-blonde/light-colored loose shoulder-length hair, striking BLUE eyes, NO head covering, modern muted purple #8274B8 long-sleeved casual top, navy trousers, expressive dramatic personality. RIGHT labeled LIVNAT: blonde hair visibly peeking out at sides and front, striking GREEN eyes, respectful partial fabric head covering in warm cream and amber, not a fully enclosing hijab, modest modern cream long-sleeved top, navy skirt or trousers, composed determined personality. Both young adult students with distinct recognizable faces, similar stylized proportions, no real-world likeness or brand. Top row: side-by-side full-body standing model views with simple neutral expressions, large clear eye colors; under each, five smaller consistent face busts labelled EXCITED, CONFUSED, FRUSTRATED, EXHAUSTED, DETERMINED. Each expression uses identical face, hair, clothes and Livnat's same head covering. Clean studio soft cinematic light. Warm amber #E4AE62, muted purple, cream, navy, tiny red #DD6268. Original visual design, no imitation of any animation studio or character, no personal photos. Professional animation reference, not a final movie scene. Strong readability and consistent identity. Do not add extraneous characters.
+
+### Visual reference board
+
+Use case: stylized-concept. Using supplied character model sheet as strict identity reference, create a coherent original cinematic 3D comedy ART DIRECTION reference board, landscape. Four polished concept frames of the same modern university study world: sunny amber classroom with Liat (light golden hair, blue eyes, no covering, purple top) and Livnat (blonde hair visible, green eyes, same partial cream amber fabric head covering, cream top, navy skirt); clean pair of study desks with laptops, notebooks and coffee; cool navy late-day chaotic version of the same desks, original fictional floating computer windows and a small red token meter; warm closing desk scene where both characters resolve together to keep trying. Show restrained design elements in a neat bottom strip: original fictional AI interface card 'PROMPT LAB', error 'THINKING... STILL', token meter with five blocks, palette exact #20283E #E5DAC9 #E4AE62 #8274B8 #DD6268. Original stylized 3D characters, expressive eyes, rounded features, soft matte materials, sophisticated cinematic lighting, same costumes and head covering as reference. No identifiable proprietary app, no other animation studio imitation, no personal photos. This is concept planning, not finished video footage. Professional legible editorial board, 4 landscape vignettes and palette.
+
+### Storyboard contact sheet
+
+Use case: illustration-story. Use supplied exact character model sheet as identity reference. Generate a professional 16-panel storyboard contact sheet for the original cinematic 3D comedy music video, 4 columns by 4 rows, exactly 16 clearly separated wide panels numbered 01 through 16 in reading order using tiny consistent labels. Same stylized original 3D characters and same university classroom/study desks throughout: Liat light blonde hair and BLUE eyes, no covering, purple top; Livnat blonde hair visible, GREEN eyes, cream top and same cream/amber partial fabric head covering and navy skirt. Palette deep navy, warm cream, amber, muted purple, red accents, soft matte materials. 01 warm classroom arrival clock at 3; 02 assignment stack grows; 03 Liat whispers in disbelief; 04 absurd fictional AI window emits nonsensical objects; 05 both stunned frozen in cool light; 06 split-screen Liat holds head while Livnat types calmly; 07 two desks with matching screens; 08 both pour effort into work; 09 polished document glows; 10 fictional prompt windows flood desk; 11 coffee cup island amidst floating prompt cards; 12 screen flickers with invented red warning; 13 both react split-screen; 14 close detail frozen cursor and red token meter; 15 deadline countdown, rapid typing; 16 warmly lit mutual hopeful look and one last prompt with coin-like token. Each panel different camera framing, coherent narrative order, original interface without brand logos. No long text apart from panel numbers, no copyrighted characters or personal photos. Planning thumbnails, no final scene assets, clean contact-sheet layout.
+## 2027-01-01 — Phase 3 approval and Phase 4 production request
+
+PROCEED WITH PHASE 3 APPROVAL AND PHASE 4 PRODUCTION
+
+Project: LIATLVNT
+Repository: liatkaf/HW5-Beat-Synced-Video
+Working directory: [local project root ? workstation path redacted]
+
+I approve the existing character designs, Cinematic 3D
+Comedy visual identity, color palette, creative concept
+and 16-shot storyboard, subject to the corrections below.
+
+Continue from the existing Phase 3 checkpoint.
+Do not restart earlier phases or regenerate approved music.
+
+1. VISUAL CONSISTENCY
+
+Preserve the approved character reference sheet.
+
+Liat:
+- Light blonde wavy hair.
+- Blue eyes.
+- Purple top.
+- No head covering.
+- Expressive comedic reactions.
+
+Livnat:
+- Blonde hair.
+- Green eyes.
+- Consistent partial fabric head covering.
+- Modest cream outfit and navy skirt.
+- Focused and determined personality.
+
+Keep both characters recognizable in every scene.
+Preserve the recurring university environment.
+
+Maintain the approved cinematic 3D visual language.
+Do not introduce unrelated illustration styles.
+
+2. PRODUCTION VISUALS
+
+The storyboard panels are low-resolution planning
+references, not production-ready assets.
+
+Produce clean, high-resolution scene assets with
+meaningful motion wherever supported by the available tools.
+
+Use the approved character reference as the identity anchor.
+Avoid facial drift, changing eye colors, inconsistent
+head coverings, distorted hands and generated gibberish.
+
+Do not simply upscale the storyboard crops or create
+a static slideshow and describe it as 3D animation.
+
+If genuine character animation is unavailable, use
+high-quality original scene assets with layered motion,
+camera movement, animated interfaces and compositing.
+
+Clearly document the actual production method.
+
+3. MEDIA AND LICENSING
+
+Preserve the lecturer's minimum requirement of eight
+distinct qualifying video clips.
+
+Verify each candidate's actual media type, creator,
+license, duration and suitability.
+
+Specifically investigate stock-01, whose URL uses
+a /photo/ path despite the reported video metadata.
+
+Replace unsuitable candidates with matching licensed
+video sources.
+
+Do not count still images, storyboard panels, uncreated
+assets or duplicate clips as distinct qualifying footage.
+
+Do not assume AI-generated animation or small screen
+inserts qualify unless this interpretation is confirmed.
+
+Present one consolidated licensing approval checkpoint
+for the actual source pages before acquisition.
+Never invent human approvals.
+
+After approval, acquire only the needed footage and
+complete sources.csv accurately.
+
+Integrate stock footage into the cinematic visual world.
+Prefer meaningful fictional screen compositions over
+unrelated photorealistic interruptions.
+
+4. AUDIO AND TIMELINE
+
+Preserve the approved original Version B song.
+
+Baseline:
+- Duration: 42.421 seconds
+- Measured BPM: 119.0876
+- Supported beats: 80
+- Target: 1920x1080, 30 FPS
+
+Establish the real sung lyric and section boundaries
+using available local audio-analysis or transcription tools.
+
+Use the actual supplied audio and approved lyrics.
+Do not invent timestamps.
+
+If automated alignment cannot be verified, prepare
+one efficient human listening review rather than
+requiring manual editing.
+
+Finalize timeline.json based on verified timing.
+
+Keep interior cuts within one frame of supported beats.
+Maintain faster cutting during the actual chorus.
+Avoid all unsupported beat positions.
+
+5. CREATIVE CORRECTIONS
+
+Preserve the humorous AI hallucination sequence,
+assignment mountain, split-screen reactions,
+prompt flood and deadline sequence.
+
+Implement exactly five fictional token-meter blocks.
+Maintain a consistent depletion sequence and final
+symbolic one-token refill.
+
+Use warmer lighting at the beginning, cooler
+navy/purple lighting during escalating frustration,
+restrained red warnings and a warm humorous ending.
+
+Use fictional AI interfaces, not real proprietary
+interface replicas.
+
+6. FFMPEG EDITING
+
+Create a reproducible, one-command editing pipeline.
+
+Produce rough.mp4 first and verify timing.
+
+Then implement:
+- Beat-synchronized special transition.
+- Overlay with beat-aligned entrance and exit.
+- Accurate Hebrew subtitles using lyrics.srt.
+- Animated bilingual opening title:
+
+JUST ONE MORE PROMPT
+לבנת וליאת נגד הטוקנים
+
+- Controlled camera and object motion.
+- The final humorous Enter-key payoff.
+
+Mute all source footage audio.
+The approved song must remain the sole leading track.
+
+Produce a complete first-cut final.mp4.
+
+7. VALIDATION AND HANDOFF
+
+Preserve the lecturer's original validation scripts.
+
+Run available automated tests, FFprobe inspection
+and the original check_project.py.
+
+Capture genuine visual evidence of the rendered
+video, subtitles, title animation and layers.
+
+Update TASKS.md, PROMPTS.md, README.md, timeline
+documentation and AI usage records with actual results.
+
+Create a persistent production checkpoint so work can
+resume safely if the Codex quota is exhausted.
+
+Do not fabricate footage, licenses, tests, evidence
+or human review.
+
+Execute autonomously wherever possible.
+Do not ask unnecessary implementation questions.
+Pause only for genuinely required human approvals.
+
+Do not publish unapproved media or submit to Moodle.
+
+End with a concise production report, actual remaining
+blockers and the command to open the completed video.
+
+## 2027-01-01 ? Permanent development documentation and release policy
+
+ADDITIONAL PERMANENT DOCUMENTATION REQUIREMENT
+
+The public GitHub repository must demonstrate the entire
+creative, analytical and technical development process,
+not merely the final video.
+
+Preserve and publish all approved, publication-safe
+project documentation and original visual planning assets,
+including the complete Phase 3 review package.
+
+Include character designs, visual reference boards,
+all 16 storyboard panels, a portable review page,
+timeline visualizations, alternative concepts,
+decision rationales, creative feedback, technical
+experiments, prompts, validation evidence and lessons learned.
+
+Organize these materials logically and provide an indexed,
+visually engaging README with working relative links.
+
+Preserve project history through meaningful Git commits.
+Document both students' actual contributions accurately.
+
+At every completed phase, audit and publish all eligible
+new deliverables without waiting until the final submission.
+
+Exclude credentials, personal information, restricted
+lecturer materials, downloaded raw stock footage and
+any media without established public publication rights.
+
+Verify successful publication and public accessibility.
+Never claim that unpublished files are available on GitHub.
+
+Apply this requirement throughout all remaining phases.
+
+## Supplement ? Phase 3 review page request
+
+Present the existing Phase 3 approval package for review.
+
+Create a single local HTML review page containing:
+
+1. The actual Liat and Livnat character reference sheet.
+2. The actual unified visual reference board.
+3. All 16 storyboard panels with their descriptions.
+4. The preliminary timeline visualization.
+5. All eight proposed stock-video source links,
+   licenses and planned scene assignments.
+6. Remaining lyric-timing and listening checks.
+
+Use the existing generated assets.
+Do not regenerate them.
+
+Open the review page in my browser or provide
+the exact PowerShell command to open it.
+
+Do not download media, render the final film,
+publish files or continue beyond the approval checkpoint.
+
+## Supplement ? Phase 3 portable review export request
+
+Export the existing Phase 3 creative review package for
+external review in ChatGPT.
+
+Source:
+[local project root ? workstation path redacted]\artifacts\phase3-planning\review.html
+
+Perform the following autonomously:
+
+1. Extract all original visual assets referenced in the review page.
+2. Include both character designs.
+3. Include the unified visual reference board.
+4. Include all 16 individual storyboard panels.
+5. Include the complete storyboard contact sheet.
+6. Include the timeline visualization.
+7. Include the shot list and media candidates with their
+   source URLs and licenses.
+8. Capture full-page and section screenshots of the review
+   page, using Playwright if available.
+9. Preserve original image resolution and quality.
+10. Package all these materials into a single ZIP file:
+
+[local project root ? workstation path redacted]\Phase3-Review.zip
+
+Verify that the ZIP contains all requested available materials
+and that the files open correctly.
+
+Do not regenerate images, modify existing assets, download
+new footage, publish to GitHub, or start Phase 4.
+Exclude audio files, credentials and unrelated project files.
+
+Open the ZIP file's containing folder when finished.
+
+Execute autonomously without asking questions.
+Report any missing items at the end.
+
+## Supplement ? Phase 4 initial ImageGen production scene prompts
+
+The three requests referenced the approved character reference and unified visual board, in that order. The still images remain local and are not included in this release. They are original production scene frames, not animated footage.
+
+### S03
+
+Create ONE brand-new high-resolution widescreen 16:9 landscape cinematic 3D animation scene frame for shot S03 in the original student musical comedy JUST ONE MORE PROMPT. Use the first image only as the exact character identity and wardrobe anchor and the second as the classroom material, lighting and visual-style anchor; do not copy its layout, collage, type, logos or overlay elements. In a modern university study classroom, close medium shot Liat foreground left-center in purple sweater, light blonde wavy shoulder-length hair, clear bright blue eyes, gold hoop earrings, no head covering, expression of comic disbelief, eyebrows lifted and one hand resting naturally by temple. Livnat sits at the neighboring desk in soft focus to the right, green eyes, cream modest sweater, coordinated warm amber partial fabric head covering with blonde hair visible, navy skirt. Both have exactly the same original stylized rounded facial identity and proportions as first sheet. Liat leans toward an unbranded navy laptop as if quietly whispering; notebooks, warm cream coffee cup, wooden desk, warm afternoon amber light from classroom window with muted navy/purple accents. Realistic soft matte stylized 3D cinematic rendering and careful lighting, flattering and respectful exaggerated expression. Strong composition with safe bottom subtitle space and top-right clear overlay space, subtle depth of field; no written words, no logos, no watermarks, no panel borders, no token meter or screen text baked in. Anatomically plausible hands, preserve approved hair and eye colors. Single clean production scene, no image collage. This is a newly composed shot, not a crop or upscale of storyboard. 1920x1080 or highest available native widescreen resolution.
+
+### S08
+
+Create one original single widescreen 16:9 landscape production scene for shot S08 in JUST ONE MORE PROMPT, using first reference sheet as precise character identity/wardrobe anchor, second for the same recurring university room and cinematic stylized 3D matte style. Liat: light blonde wavy shoulder-length hair, blue eyes, purple top, gold hoops, no head covering, navy pants. Livnat: blonde visible hair, green eyes, partial amber fabric head covering with same scarf shape as approved sheet, cream modest sweater, navy skirt. Match rounded faces, body proportions and hair. Overhead angled wide desk two-shot in cool navy/purple evening lighting with a warm amber desk lamp. Liat and Livnat work together furiously, neatly arranged notebook, coffee cups, laptops, scattered cream paper cards, pencils, both determined, Liat expressive, Livnat composed. Space above desk for animated task cards in postproduction. Preserve clear faces and hands with plausible anatomy. No text, no token meter, no interface art baked in. Original rendered single frame, not a panel or collage, full available native widescreen resolution, professional lighting composition, smooth matte materials, clean negative space, no generated typography or watermarks, no branded UI. New composition, not crop or upscale of planning sheet.
+
+### S16
+
+Create one original single widescreen 16:9 landscape production scene for shot S16 in JUST ONE MORE PROMPT, using first reference sheet as precise character identity/wardrobe anchor, second for the same recurring university room and cinematic stylized 3D matte style. Liat: light blonde wavy shoulder-length hair, blue eyes, purple top, gold hoops, no head covering, navy pants. Livnat: blonde visible hair, green eyes, partial amber fabric head covering with same scarf shape as approved sheet, cream modest sweater, navy skirt. Match rounded faces, body proportions and hair. Warm final payoff. A medium close two-shot of Liat on the left and Livnat on the right sitting at adjacent university desks leaned together, smiling with affection and renewed determination. Both hands visible naturally, one finger each near the Enter key on a single centered unbranded navy laptop in the foreground, like a collaborative last attempt, natural anatomically plausible hands. Leave top right empty for animated icon and bottom clear for subtitles. Warm golden sunset and cream highlights, muted purple and navy recurring notebooks, coffee cups and windows. Joyful comic resolution, no text or meter. Original rendered single frame, not a panel or collage, full available native widescreen resolution, professional lighting composition, smooth matte materials, clean negative space, no generated typography or watermarks, no branded UI. New composition, not crop or upscale of planning sheet.
