@@ -1,0 +1,98 @@
+﻿[
+    {
+        "slot":  1,
+        "production_sha256":  "560323b7cdc5e3f48cfcba8fe03ccff493e8878e1449ae93e0845d897ff43524",
+        "alternative_sha256":  "560323b7cdc5e3f48cfcba8fe03ccff493e8878e1449ae93e0845d897ff43524",
+        "identical":  true
+    },
+    {
+        "slot":  2,
+        "production_sha256":  "051d35dafde7f07120b988998dc70c5856f84fcfa5527c4ef640ba8c73cd603e",
+        "alternative_sha256":  "051d35dafde7f07120b988998dc70c5856f84fcfa5527c4ef640ba8c73cd603e",
+        "identical":  true
+    },
+    {
+        "slot":  3,
+        "production_sha256":  "5777a25c455e5a43a6d9c1d68b7eb0c8e1c52cfb2d60e3789b6495d81df00ca9",
+        "alternative_sha256":  "9a3492ff06c66daa7157488898eeeeb5ad5c393cbb26ec6c6d1e40e10eed2a21",
+        "identical":  false
+    },
+    {
+        "slot":  4,
+        "production_sha256":  "1b35d616b0cab0add15108c6eec896f9eb0bbfde3c6f7dbedbd22d7074922769",
+        "alternative_sha256":  "1b35d616b0cab0add15108c6eec896f9eb0bbfde3c6f7dbedbd22d7074922769",
+        "identical":  true
+    },
+    {
+        "slot":  5,
+        "production_sha256":  "ca43c0316340997174fd520848b465ae39a0d9c40cbdf207f1f2ff4f612179c1",
+        "alternative_sha256":  "ca43c0316340997174fd520848b465ae39a0d9c40cbdf207f1f2ff4f612179c1",
+        "identical":  true
+    },
+    {
+        "slot":  6,
+        "production_sha256":  "c5c6791645b474f6134e9a39e3c50217097df676cf86d348760d0d7b5f9701f0",
+        "alternative_sha256":  "c5c6791645b474f6134e9a39e3c50217097df676cf86d348760d0d7b5f9701f0",
+        "identical":  true
+    },
+    {
+        "slot":  7,
+        "production_sha256":  "66d4268e7fbc09d9488c3e635b8539292d160c8dbad720301163658a74a23af1",
+        "alternative_sha256":  "66d4268e7fbc09d9488c3e635b8539292d160c8dbad720301163658a74a23af1",
+        "identical":  true
+    },
+    {
+        "slot":  8,
+        "production_sha256":  "0973539f2cb203ee79f6a65db3c9f1df3300c3520aefa31375da486113eea2c2",
+        "alternative_sha256":  "0973539f2cb203ee79f6a65db3c9f1df3300c3520aefa31375da486113eea2c2",
+        "identical":  true
+    },
+    {
+        "slot":  9,
+        "production_sha256":  "9103ed1725e198cf4fc706c7481dd5e70ec60b66bb4210ebf6df709185ad8b67",
+        "alternative_sha256":  "9103ed1725e198cf4fc706c7481dd5e70ec60b66bb4210ebf6df709185ad8b67",
+        "identical":  true
+    },
+    {
+        "slot":  10,
+        "production_sha256":  "6c3ba18ab1882aaabc1e38c11c42b779a9b14b9086aea6861ec40ebf615fa327",
+        "alternative_sha256":  "6c3ba18ab1882aaabc1e38c11c42b779a9b14b9086aea6861ec40ebf615fa327",
+        "identical":  true
+    },
+    {
+        "slot":  11,
+        "production_sha256":  "9953550198b173a1247844e020baa79c181c23b51758a5f8c5f98f1c049fbf60",
+        "alternative_sha256":  "9953550198b173a1247844e020baa79c181c23b51758a5f8c5f98f1c049fbf60",
+        "identical":  true
+    },
+    {
+        "slot":  12,
+        "production_sha256":  "da78f26f5b94976251cdcc1780aba86f624d41d9dad926d1426a0bf354bcbfa2",
+        "alternative_sha256":  "da78f26f5b94976251cdcc1780aba86f624d41d9dad926d1426a0bf354bcbfa2",
+        "identical":  true
+    },
+    {
+        "slot":  13,
+        "production_sha256":  "68161f4d292857737a65fd1efcc230aff644bb5e36e4e57e4cd01e8ecd5e1698",
+        "alternative_sha256":  "68161f4d292857737a65fd1efcc230aff644bb5e36e4e57e4cd01e8ecd5e1698",
+        "identical":  true
+    },
+    {
+        "slot":  14,
+        "production_sha256":  "5d001b88d43ec390491466aef042a186168d646e20c27f58150ad7016ad82950",
+        "alternative_sha256":  "5d001b88d43ec390491466aef042a186168d646e20c27f58150ad7016ad82950",
+        "identical":  true
+    },
+    {
+        "slot":  15,
+        "production_sha256":  "b036280d37456ba18666c202884114972066b4e4db18629c92d662e835975f5f",
+        "alternative_sha256":  "b036280d37456ba18666c202884114972066b4e4db18629c92d662e835975f5f",
+        "identical":  true
+    },
+    {
+        "slot":  16,
+        "production_sha256":  "ae85c5b1dfd3d27fa9da38bb05e5d9bf3e568c4c6d1187fab3b58fb4448b49ed",
+        "alternative_sha256":  "ae85c5b1dfd3d27fa9da38bb05e5d9bf3e568c4c6d1187fab3b58fb4448b49ed",
+        "identical":  true
+    }
+]

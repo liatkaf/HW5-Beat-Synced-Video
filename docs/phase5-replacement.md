@@ -10,3 +10,5 @@ Invoke-LiatlvntPython scripts/render_phase5.py --timeline work/timeline-v2-alter
 The actual renderer durations were 268.661 s (production) and 270.078 s (alternative). The experiment used one student Phase 5 instruction and deterministic rendering; exact agent tokens are unavailable. No music or character generation requests were made. Actual before-and-after decoded frames are retained locally, with the alternative raw-stock frame excluded from the public gallery. The production timeline and movie remain separate from the alternate output.
 
 Both actual complete files decoded at 1,273 frames. [Measured outputs and timing evidence](../artifacts/phase5-validation/verification.json) and [isolated alternate timeline](../artifacts/phase5-validation/timeline-alternative.json) record the full-film result.
+
+A further byte-by-byte hash comparison of the 16 normalized shot files showed that all 15 untouched shots are byte-identical; only slot 3 differs. [Actual per-slot hashes](../artifacts/phase5-validation/replacement-slot-hashes.json).

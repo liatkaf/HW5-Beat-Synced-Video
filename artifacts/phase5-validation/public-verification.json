@@ -1,0 +1,60 @@
+﻿{
+    "commit":  "052e4ee851efb06876b3a8600c9ca9222f2364e1",
+    "pngs":  4,
+    "files":  [
+                  {
+                      "path":  "README.md",
+                      "blob":  "8f3fae3df6f6363f1bc69fc32a4adcf1ba1e99b8",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "docs/phase5-production-report.md",
+                      "blob":  "abf3a46bcff22cf3fcb0466a2f51275dc9609560",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "docs/phase5-red-team.md",
+                      "blob":  "d6a212308173ad674bbadb860c409d5e02d0c091",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "docs/phase5-replacement.md",
+                      "blob":  "1fd55d26fd85c29a6ac631717854d98523970464",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "lyrics-v2.srt",
+                      "blob":  "8e31cb40debc1994b31bda68465b36e0bc22559c",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "timeline-v2.json",
+                      "blob":  "90dcf5d8661e988410ef6996b120cff7d0f2279b",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase5-validation/verification.json",
+                      "blob":  "4dbd5e63b539643558cf039b2152d0a1ef3ea84b",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase5-validation/after-late-S16.png",
+                      "blob":  "bea7707615cdf7363fac9956c775661e6f8e5c60",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase5-validation/browser-playback.txt",
+                      "blob":  "bc66e3f96a685a811e08b6161f51d5ad27889e4f",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "PROMPTS.md",
+                      "blob":  "476dd1ac6ccaf31adbaaae0b08fccc8c1976b5db",
+                      "http":  "200"
+                  }
+              ],
+    "staged_files":  30,
+    "relative_links":  130,
+    "repository_http":  "200",
+    "livnat_branch":  "09d869980fc87bf6a06438191c8b444d4edd3afa"
+}
