@@ -1,0 +1,57 @@
+﻿{
+    "files":  [
+                  {
+                      "path":  "README.md",
+                      "blob":  "fb248bcd41c324b346972d423b1f449db432867f",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "docs/phase4-production-report.md",
+                      "blob":  "985a89441aa80d9adc8e5aedd9ae1b37aff4959b",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "docs/phase4-release-audit.md",
+                      "blob":  "5b4bf835e421a42eea0c77cf308b322558298ec6",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase4-scenes/S03.png",
+                      "blob":  "5776af87ea9d6475584f7212c8a14fffb965e693",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase4-validation/final-verification.json",
+                      "blob":  "db14fcf8d9b5a44897de68228fbb3487b759411a",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase4-validation/rendered-S16.png",
+                      "blob":  "a0c3273ff719f2578064063ed50b8a744bd2599f",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase4-validation/check-project.txt",
+                      "blob":  "45b92353205fa35a0f6c69a6b29507eae4d0c3df",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "artifacts/phase4-validation/timeline.png",
+                      "blob":  "d71ba72d865c3d88c2837e6e5f41fb01d4fa035c",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "sources.csv",
+                      "blob":  "5a029b25fdf15eaebad3aa270a1b099db48e63cb",
+                      "http":  "200"
+                  },
+                  {
+                      "path":  "lyrics.srt",
+                      "blob":  "14e1e5fdc474d5d2be5868dc5091eeb95bcc3909",
+                      "http":  "200"
+                  }
+              ],
+    "repository_http":  "200",
+    "commit":  "ffbe27abcd3e37620d7022f030ca0a782f9aa96d",
+    "livnat_branch":  "09d869980fc87bf6a06438191c8b444d4edd3afa"
+}
