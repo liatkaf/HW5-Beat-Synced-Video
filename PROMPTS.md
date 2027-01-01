@@ -2127,3 +2127,388 @@ Preserve the permanent documentation and public
 GitHub publication requirements defined in AGENTS.md.
 
 Report actual results and remaining blockers.
+
+## Phase 5 student creative direction and display transcript
+
+“The students especially liked the original 16-panel Phase 3 storyboard and want its distinctive creative elements to appear in the final film.” The student required Wednesday at 15:00, growing assignments, whispered reaction, absurd hallucination objects, contrasting reactions and typing, success check, multiplying prompts, coffee cup, system warning, frozen cursor and depleted token display, dramatic countdown and golden shared final-token payoff. The authoritative transcript is preserved verbatim in [lyrics-display.txt](lyrics-display.txt). The principal requirements were retaining all eight actual licensed clips, original audio and assets, preserving baseline cut boundaries, creating final-v2.mp4 separately, rendering the entire alternate film through a single JSON change, independently auditing all requirements, publishing only eligible assets and providing local review, reflection templates and manual submission checklist. The workstation path is excluded from the public representation.
+
+## Phase 5 full student request (verbatim with workstation path redacted)
+
+PHASE 5 — FINAL CREATIVE POLISH AND SUBMISSION READINESS
+
+Project: HW5 — Beat-Synced Video Editing
+Group: LIATLVNT
+Students: Liat and Livnat
+Workspace: [redacted workstation path]
+Repository: https://github.com/liatkaf/HW5-Beat-Synced-Video
+
+Act as a senior animation director, cinematic video
+editor, FFmpeg engineer and independent academic auditor.
+
+Execute autonomously. Do not interrupt the workflow
+with routine questions or approval requests.
+Resolve technical problems independently and report
+remaining blockers at the end.
+
+Read AGENTS.md, the original lecturer materials,
+README.md, REQUIREMENTS.md, TASKS.md, PROMPTS.md,
+the Phase 3 storyboard and the Phase 4 production report.
+
+Resume the existing project without restarting production.
+
+1. PRESERVE EXISTING WORK
+
+- Preserve final.mp4 as the original baseline.
+- Preserve the approved Version B song.
+- Preserve all original artwork, source footage,
+  character references and existing production files.
+- Record the baseline SHA-256 and technical metadata.
+- Preserve Livnat's branch and genuine contributions.
+- Use drive D for production, rendering and caches.
+- Do not delete or modify the original project on C.
+
+2. RESTORE THE ORIGINAL STORYBOARD'S CREATIVE QUALITY
+
+IMPORTANT:
+
+The students especially liked the original 16-panel
+Phase 3 storyboard and want its distinctive creative
+elements to appear in the final film.
+
+Inspect the original storyboard contact sheet and all
+individual panels under artifacts/phase3-review/.
+
+Use the existing original visual assets wherever possible.
+
+The final result should feel like a coherent cinematic
+3D comedy short film, not an animated slideshow.
+
+Maintain the established visual identity:
+
+- Cinematic 3D Comedy.
+- Expressive, exaggerated facial reactions.
+- Warm university classroom atmosphere.
+- Purple accents for Liat.
+- Cream and beige accents for Livnat.
+- Blue and purple technology-related lighting.
+- Red lighting for error and deadline moments.
+- Warm golden lighting for the final humorous payoff.
+
+Maintain character consistency:
+
+Liat:
+- Light blonde hair.
+- Blue eyes.
+- Purple clothing.
+- Expressive, humorous reactions.
+
+Livnat:
+- Blonde hair.
+- Green eyes.
+- Religious woman with partial head covering.
+- Cream or beige clothing.
+
+3. REINTEGRATE THE APPROVED STORYBOARD ELEMENTS
+
+Restore or improve the following visual moments:
+
+Scene 01:
+Make Wednesday at 15:00 clearly visible.
+
+Scene 02:
+Animate growing stacks of assignments and papers
+in synchronization with musical beats.
+
+Scene 03:
+Use an expressive cinematic close-up of Liat
+whispering to Livnat.
+
+Scene 04:
+Show the AI model hallucinating absurd objects
+inside the computer screen, using the original
+storyboard's humorous visual language.
+
+Scenes 05–08:
+Emphasize exaggerated reactions, split-screen
+composition, frantic typing and the contrast
+between both characters.
+
+Scene 09:
+Present a glowing document with a success checkmark,
+creating a brief illusion of success.
+
+Scenes 10–11:
+Animate floating prompts, chat windows and AI interface
+elements multiplying around the characters.
+Preserve the coffee cup and chaotic visual humor.
+
+Scene 12:
+Animate the red system error and warning interface.
+
+Scene 13:
+Restore exaggerated close-up reactions and frustration.
+
+Scene 14:
+Show a frozen computer cursor and a visibly
+depleting token meter.
+
+Scene 15:
+Use a dramatic deadline countdown.
+
+Scene 16:
+Create a memorable ending involving the final token,
+a humorous shared reaction and a golden visual payoff.
+
+Use beat-synchronized animations where appropriate.
+
+Do not regenerate the entire visual package if existing
+approved assets can achieve the desired result.
+
+4. IMPROVE CINEMATIC MOTION
+
+Apply purposeful motion to existing compositions:
+
+- Camera push-ins and pull-outs.
+- Subtle parallax and depth.
+- Animated interface elements.
+- Moving particles and relevant lighting changes.
+- Beat-synchronized scaling.
+- Split-screen transitions.
+- Animated document stacks.
+- Floating prompt cards.
+- Countdown and token-meter animation.
+
+Avoid excessive visual effects and random motion.
+
+Do not misrepresent animated still images as fully
+animated character footage.
+
+5. IMPROVE STOCK VIDEO INTEGRATION
+
+The eight licensed stock videos must remain included.
+
+Replace the repetitive large fixed picture-in-picture
+composition with more varied and meaningful layouts.
+
+Integrate stock footage through:
+
+- Computer screens.
+- Cinematic cutaways.
+- Digital visualizations.
+- Relevant environmental elements.
+- Purposeful transitions between original scenes.
+
+Maintain sufficient visibility and narrative relevance
+for all eight distinct video sources.
+
+Do not remove mandatory footage merely to improve
+the appearance of the film.
+
+Verify compliance with the lecturer's actual clip
+requirements and disclose any uncertainty.
+
+6. CORRECT ALL HEBREW SUBTITLES
+
+The following is the student-approved authoritative
+subtitle transcript.
+
+[Verse]
+
+יום רביעי בשלוש, שוב בינה מלאכותית יוצרת
+
+עוד מטלה באורך הגלות
+
+ליאת לוחשת: זה פשוט לא ייתכן!
+
+המודל שוב הוזה ומתעכב, המוח מתאבן
+
+[Chorus]
+
+לבנת וליאת, כל אחת מול מסך משלה
+
+נותנות נשמה, נותנות את הגרסה הכי בשלה
+
+טובעות בפרומפטים, בלי שום נתיב
+
+והמסך מהבהב, מסרב להגיב
+
+[Outro]
+
+הדדליין סוגר עלינו בלי שום רחמים
+
+דוקטור יורם, רק תוסיף לנו טוקנים!
+
+MANDATORY SUBTITLE REQUIREMENTS:
+
+- Use the exact approved wording above.
+- Do not translate words into English.
+- Do not use PROMPTIM, TOKENIM or DEADLINE
+  in the displayed Hebrew subtitles.
+- Preserve correct Hebrew spelling and punctuation.
+- Preserve correct RTL rendering.
+- Do not display Verse, Chorus or Outro labels.
+- Verify subtitle timings against the actual song
+  wherever reliable audio verification is available.
+- Preserve previously verified sung boundaries unless
+  actual evidence supports a timing correction.
+- If the actual sung words differ from the approved
+  transcript, document the discrepancy.
+- Do not modify or regenerate the approved song.
+- Use readable typography and safe screen margins.
+- Split longer sentences into readable subtitle lines
+  without changing their wording.
+- Avoid covering faces and important visual elements.
+- Inspect every rendered Hebrew subtitle.
+
+Preserve the original Suno lyric records and music
+experiment documentation.
+
+Treat the updated subtitle transcript as a separate
+student-approved display version.
+
+7. PRESERVE TECHNICAL QUALITY
+
+Maintain:
+
+- 1920 x 1080 resolution.
+- 30 FPS.
+- Approximately 42.433 seconds.
+- Expected 1,273 decoded frames.
+- Approved Version B audio.
+- Existing beat-aligned cut boundaries.
+- Maximum beat deviation within the original checker
+  tolerance.
+- Audio/video duration difference within the lecturer's
+  permitted tolerance.
+- All required overlays, title, transitions and subtitles.
+
+Render the improved film as final-v2.mp4.
+
+Do not overwrite the original final.mp4.
+
+8. COMPLETE THE JSON REPLACEMENT EXPERIMENT
+
+Complete the lecturer's required full-film experiment.
+
+- Use an isolated timeline copy.
+- Change only one clip source reference in JSON.
+- Rebuild the entire film using the same single command.
+- Do not modify rendering code for this experiment.
+- Verify that all other cuts and timings remain unchanged.
+- Capture authentic before-and-after evidence.
+- Record actual commands, render times and AI requests.
+- Report actual token consumption only if available.
+- Preserve the approved production timeline separately.
+
+9. COMPLETE RED TEAM VALIDATION
+
+Run all existing automated tests and unchanged
+lecturer validation scripts.
+
+Review every academic requirement independently.
+
+Classify each requirement:
+
+PASS
+PARTIAL
+FAIL
+REQUIRES HUMAN VERIFICATION
+
+Check technical quality, creativity, licensing,
+reproducibility and evidence completeness.
+
+Do not fabricate verification results.
+
+Review representative rendered frames and verify
+actual browser playback.
+
+Provide a justified recommended self-assessment grade
+and identify remaining risks.
+
+10. COMPLETE DOCUMENTATION AND GITHUB PUBLICATION
+
+Update:
+
+README.md
+REQUIREMENTS.md
+TASKS.md
+PROMPTS.md
+ai-usage.md
+COLLABORATION.md
+Production report
+Creative improvement report
+Subtitle correction report
+JSON replacement experiment report
+Final Red Team audit
+Submission checklist
+
+Document the student's exact creative feedback and
+the rationale behind every major improvement.
+
+Publish all eligible and reviewed project materials:
+
+- Original storyboard and individual panels.
+- Character designs.
+- Approved production artwork.
+- Creative decisions and rejected alternatives.
+- Rendering scripts and commands.
+- Timeline and beat analysis.
+- Subtitle transcript and timing files.
+- Authentic before-and-after screenshots.
+- Test results and validation evidence.
+- Complete AI prompt archive.
+- Licensing documentation.
+- Development history and lessons learned.
+
+The lecturer must be able to understand the thought
+process behind the entire project.
+
+Exclude credentials, personal data, restricted footage,
+unauthorized music files, lecturer-owned raw materials
+and temporary files.
+
+Do not publicly publish the completed music video
+unless distribution rights have been verified and
+publication is authorized.
+
+Verify anonymous GitHub access, published file
+integrity and remote commit hashes.
+
+Preserve Livnat's independent branch.
+
+11. FINAL REVIEW AND HANDOFF
+
+Create a portable local HTML review page containing:
+
+- Original final.mp4.
+- Improved final-v2.mp4.
+- Original storyboard.
+- Before-and-after visual comparisons.
+- Final subtitle transcript.
+- Creative improvement summary.
+- Actual validation results.
+- GitHub link.
+- Submission checklist.
+
+Provide a simple PowerShell command to open
+the review page in Google Chrome.
+
+Prepare separate personal reflection templates
+for Liat and Livnat without inventing their opinions.
+
+Finish with:
+
+- Final video path.
+- Review page path.
+- Actual test and checker results.
+- GitHub publication status.
+- Recommended self-assessment grade.
+- Remaining limitations.
+- Exact student actions before submission.
+
+If the sandbox blocks publication, prepare one
+validated PowerShell completion script.
+
+Do not submit to Moodle.
+
+Complete all feasible work in this execution.

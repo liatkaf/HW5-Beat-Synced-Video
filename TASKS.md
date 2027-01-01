@@ -21,3 +21,9 @@ Phase 4 resumed review: 32 tests pass; three original scene frames preserved; ei
 ## Current production resume
 
 [Phase 4 production report](docs/phase4-production-report.md) supersedes earlier transient blockers in this tracker. The previous project and all 16 original images are intact. The completed local film is `final.mp4`; final film distribution and lecturer composite qualification remain separate open items.
+
+## Phase 5 creative polish
+
+The separate improved film and full-film JSON-only replacement experiment have been rendered with the same renderer. The original final, original song, all scene files and prior documentation are preserved. Final technical evidence, audit and student actions are indexed in the [Phase 5 submission checklist](docs/phase5-submission-checklist.md).
+
+Phase 5 technical validation complete: both full renders decoded, 33/33 tests, 15/15 original lecturer checks, Chrome playback passed, full replacement verified. Final human screening, personal reflections, composite qualification and release rights remain due.

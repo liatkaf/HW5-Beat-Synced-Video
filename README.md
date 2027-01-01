@@ -47,3 +47,7 @@ Run `powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\complete-phas
 ![READY terminal validation](artifacts/env-ready.png) Obtain the lecturer starter kit separately; original lecturer files stay local. Phase 1 was published at commit 2c0aaff.
 ## 10. Lessons learned
 [Development decisions](docs/development-decisions.md) preserve observed lessons. Phase 4 demonstrated the importance of checking actual mixed-language rendered text, preserving reviewed SRT text while applying RTL display controls, and separating simultaneous moving cards. The students’ final personal reflection sentences and screening remain due.
+
+## Phase 5 · Creative polish and submission readiness
+
+The separate local `final-v2.mp4` preserves the Phase 4 baseline and the approved song. Explore [Phase 5 production report](docs/phase5-production-report.md), [creative improvements](docs/phase5-creative-improvement.md), [corrected Hebrew display transcript](lyrics-display.txt), [subtitle timing](lyrics-v2.srt), [polished timeline](timeline-v2.json), [full-film replacement experiment](docs/phase5-replacement.md), [red-team audit](docs/phase5-red-team.md), and [submission checklist](docs/phase5-submission-checklist.md). The public record contains eligible evidence; the two completed movies and original recordings remain in the authorized local project.

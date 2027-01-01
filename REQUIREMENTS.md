@@ -23,10 +23,10 @@ Sources: lecturer slides practice stages (S1–S13), theory, unchanged check_pro
 | 18 | Theory cuts | Intentional match or motion cut | visual-direction.md | visual review | Camera geometry and split-screen composition implemented; final shot-by-shot screening pending |
 | 19 | S9 | Special transition at section change, unchanged length | timeline-proposal.json, later render evidence | duration and downstream cuts | Six-frame frame-local amber-to-navy transition at frame 486, full frame count unchanged |
 | 20 | S9 | Overlay beat entry/exit, avoid faces/subtitle area | visual-direction.md / later layers.png | visual and timing check | Five-block display, moving UI cards and split screens rendered; simultaneous cards staggered after actual frame review |
-| 21 | S10 | Each sung line synchronized; readable Hebrew, punctuation, three SRT excerpts | lyrics.srt | listen, silent review, ≥4 cues, order/bounds | 10 confirmed cue timestamps imported; SRT ordered and valid; mixed Hebrew-English RTL corrected and inspected |
+| 21 | S10 | Each sung line synchronized; readable Hebrew, punctuation, three SRT excerpts | lyrics.srt | listen, silent review, ≥4 cues, order/bounds | 10 confirmed cue boundaries preserved; new exact all-Hebrew captions separately rendered and visually checked |
 | 22 | S11 | Title entrance ≤1 beat, hold twice readable, exit, 3 frames | timeline-proposal.json / later title frames | visual timing | Corrected bilingual opening title; 14-frame entrance, 119-frame hold, 15-frame exit, decoded frames captured locally |
 | 23 | S12 | One-command JSON render and original check_project.py | script / checker output | run both | Existing one-command entry point executed, rerun successful on preserved outputs; 33 tests plus 15/15 lecturer checks |
-| 24 | S12 | Replace one clip only through JSON, tokens/requests, before/after | diff, frames, log | same cuts and code | JSON-only isolated-slot replacement passed, 108 frames before/after with same cut timing; full alternate film not rendered |
+| 24 | S12 | Replace one clip only through JSON, tokens/requests, before/after | diff, frames, log | same cuts and code | Phase 5 full-film replacement passed, one source field changed; both 1,273-frame outputs verified |
 | 25 | Checker | Final MP4 30–60 s, audio/video, duration diff <0.15 s, <95 MB | probe logs | apply stricter 2-frame test | Final 42.433 s, 27.218 MB; full A/V decoding passed; 33.333 ms difference |
 | 26 | S13 | README ten sections, no TODO, ≥3 linked images, 3 student lessons | README and artifacts | checker and reader | README ten sections and images checked; 15/15 lecturer checker; student personal reflection pending |
 | 27 | S13 | Git code/data/report, exclude original clips/secrets and lecturer materials; public per latest student instruction | repo audit | staged list, visibility | Phases 1–3 published; eligible Phase 4 files published at ffbe27a and anonymously verified; restricted media stays local |
@@ -35,3 +35,7 @@ Sources: lecturer slides practice stages (S1–S13), theory, unchanged check_pro
 | 30 | Project additions | 45–55 s target, split screen, fictional meter, bilingual title | PRD / diagram | creative handoff and render | Planned |
 
 Phase 4 superseding evidence: [actual production report](docs/phase4-production-report.md), [verification](artifacts/phase4-validation/final-verification.json), [reviewed lyrics](artifacts/phase4-validation/lyric-timing-reviewed.json), and [checker](artifacts/phase4-validation/check-project.txt).
+
+## Phase 5 independent requirement classifications
+
+[Final Red Team audit](docs/phase5-red-team.md) classifies all 30 requirements with genuine evidence and residual limitations.

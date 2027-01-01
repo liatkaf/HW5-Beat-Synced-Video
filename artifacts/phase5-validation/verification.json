@@ -1,0 +1,60 @@
+{
+  "final.mp4": {
+    "sha256": "7bedc5f169ce6ba494bb9c150f56f00aa6afaf888500998b57019e9dead106cc",
+    "bytes": 27217918,
+    "decoded_frames": 1273,
+    "max_timestamp_error_seconds": 3.3333333604446125e-07,
+    "video_duration": 42.433333,
+    "audio_duration": 42.4,
+    "audio_video_difference_ms": 33.33299999999895,
+    "audio_correlation": 0.9991905642506487,
+    "audio_samples": 2035200,
+    "full_decode": true
+  },
+  "final-v2.mp4": {
+    "sha256": "83e55b4aced774135e69079f5ff3d61a6fee7830392f34a35cb378b4df4f0916",
+    "bytes": 26094903,
+    "decoded_frames": 1273,
+    "max_timestamp_error_seconds": 3.3333333604446125e-07,
+    "video_duration": 42.433333,
+    "audio_duration": 42.4,
+    "audio_video_difference_ms": 33.33299999999895,
+    "audio_correlation": 0.9991905642506487,
+    "audio_samples": 2035200,
+    "full_decode": true
+  },
+  "work/final-v2-alternative.mp4": {
+    "sha256": "987a7efae57b076c5d322462b05dac84f6c629b1c20bd716a3c0774029542220",
+    "bytes": 30902169,
+    "decoded_frames": 1273,
+    "max_timestamp_error_seconds": 3.3333333604446125e-07,
+    "video_duration": 42.433333,
+    "audio_duration": 42.4,
+    "audio_video_difference_ms": 33.33299999999895,
+    "audio_correlation": 0.9991905642506487,
+    "audio_samples": 2035200,
+    "full_decode": true
+  },
+  "checker_exit": 0,
+  "environment_exit": 0,
+  "tests_exit": 0,
+  "render_runs": [
+    {
+      "output": "final-v2.mp4",
+      "sha256": "83e55b4aced774135e69079f5ff3d61a6fee7830392f34a35cb378b4df4f0916",
+      "seconds": 268.6609789
+    },
+    {
+      "output": "final-v2-alternative.mp4",
+      "sha256": "987a7efae57b076c5d322462b05dac84f6c629b1c20bd716a3c0774029542220",
+      "seconds": 270.0784328
+    }
+  ],
+  "changed_json_field": "slots[2].clip",
+  "replacement_source": "clips/stock-03.mp4",
+  "all_other_timeline_fields_equal": true,
+  "unchanged_cut_boundaries": true,
+  "max_beat_deviation_frames": 0.5000000000000782,
+  "stock_sources": 8,
+  "render_code_sha256": "260d11619b55536fdd83f0e8328cdb1c5903df268593fea532c536d3a5e4292d"
+}

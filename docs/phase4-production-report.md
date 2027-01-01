@@ -52,3 +52,7 @@ The [alternative timeline](../artifacts/phase4-validation/timeline-alternative.j
 ## Remaining qualification and release items
 
 The lecturer's interpretation of eight stock clips embedded as substantial visual composites remains unconfirmed. Final screening and the students' own reflections and independent review are still due. The local film, raw footage, song recordings, complete local frame gallery and lecturer materials are retained in the authorized workspace. Public film distribution requires the separate release/rights review under the permanent policy. No Moodle submission has been made.
+
+## Phase 5 continuation
+
+The original `final.mp4` remains the verified baseline. See [creative polish report](phase5-creative-improvement.md), [subtitle correction](phase5-subtitles.md), [replacement experiment](phase5-replacement.md), [red team](phase5-red-team.md) and [submission checklist](phase5-submission-checklist.md) for the separate improved cut.
