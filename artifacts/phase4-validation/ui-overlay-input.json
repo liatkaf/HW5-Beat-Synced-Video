@@ -1,0 +1,131 @@
+{
+  "status": "proposed, review actual scene composition before including in final timeline",
+  "ui_overlays": [
+    {
+      "scene_id": "S02",
+      "text": "NEW ASSIGNMENT",
+      "start_fraction": 0.15,
+      "end_fraction": 0.72,
+      "from_position": [
+        60,
+        340
+      ],
+      "to_position": [
+        125,
+        365
+      ]
+    },
+    {
+      "scene_id": "S02",
+      "text": "REQUIRED FILES",
+      "start_fraction": 0.35,
+      "end_fraction": 0.95,
+      "from_position": [
+        65,
+        430
+      ],
+      "to_position": [
+        145,
+        455
+      ]
+    },
+    {
+      "scene_id": "S04",
+      "text": "THINKING... STILL",
+      "start_fraction": 0.1,
+      "end_fraction": 0.94,
+      "from_position": [
+        80,
+        350
+      ],
+      "to_position": [
+        120,
+        350
+      ]
+    },
+    {
+      "scene_id": "S06",
+      "text": "REPLY NOT READY",
+      "start_fraction": 0.15,
+      "end_fraction": 0.9,
+      "from_position": [
+        60,
+        400
+      ],
+      "to_position": [
+        110,
+        400
+      ]
+    },
+    {
+      "scene_id": "S10",
+      "text": "PROMPT LAB / NEW TASK",
+      "start_fraction": 0.08,
+      "end_fraction": 0.65,
+      "from_position": [
+        60,
+        360
+      ],
+      "to_position": [
+        200,
+        380
+      ]
+    },
+    {
+      "scene_id": "S10",
+      "text": "TRY AGAIN",
+      "start_fraction": 0.32,
+      "end_fraction": 0.9,
+      "from_position": [
+        180,
+        450
+      ],
+      "to_position": [
+        260,
+        480
+      ]
+    },
+    {
+      "scene_id": "S12",
+      "text": "REPLY NOT READY",
+      "start_fraction": 0.1,
+      "end_fraction": 0.88,
+      "from_position": [
+        80,
+        390
+      ],
+      "to_position": [
+        120,
+        390
+      ]
+    },
+    {
+      "scene_id": "S15",
+      "text": "DEADLINE APPROACHING",
+      "start_fraction": 0.12,
+      "end_fraction": 0.92,
+      "from_position": [
+        60,
+        345
+      ],
+      "to_position": [
+        130,
+        345
+      ]
+    },
+    {
+      "scene_id": "S16",
+      "text": "ONE MORE PROMPT",
+      "start_fraction": 0.22,
+      "end_fraction": 0.93,
+      "from_position": [
+        80,
+        470
+      ],
+      "to_position": [
+        120,
+        470
+      ]
+    }
+  ]
+}

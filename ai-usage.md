@@ -20,4 +20,9 @@
 | 2027-01-01 | Liat/Codex | Phase 3 approval / Phase 4 preparation | recorded creative approval, verified eight source pages and two substitutions, listening UI, initial renderer and timing import, 27 passing tests | 1 | unavailable |
 | 2027-01-01 | Liat/Codex/ImageGen | Original production scene frames | S03, S08, S16 generated from approved identity and style references, saved locally | 3 image requests | unavailable |
 | 2027-01-01 | Liat/Codex | Permanent development documentation and public review release preparation | curated original approved planning assets and lossless panel exports, indexed README, policy and provenance audit | 1 | unavailable |
+| 2027-01-01 | Liat/Codex | Phase 4 drive migration, production and validated first cut | Recovered all original production assets and student-reviewed lyric boundaries, acquired and verified eight stock videos, rendered actual rough and corrected final, executed 33 tests and the 15-check lecturer checker | 1 | unavailable |
+| 2027-01-01 | Liat/Codex | Phase 4 resume and review | eight revised source pages checked, local acoustic navigation analysis, listening UI, existing FFmpeg resolver, overlay preparation, 32 passing tests and portable review ZIP | 1 | unavailable |
 Exact Suno prompts, request counts, Claude logs and actual tokens pending handoff. Record each future request, purpose, outcome and actual tokens where available. Local deterministic processing avoids repeated AI requests.
+
+
+No new music or production images were generated during this resumed execution. Original production image prompts are preserved in [production-image-prompts.json](artifacts/phase4-validation/production-image-prompts.json).

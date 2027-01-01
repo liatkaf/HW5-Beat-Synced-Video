@@ -22,3 +22,9 @@
 - Preserving a planning sheet and originating new higher-resolution production scenes supports visual continuity without misrepresenting static artwork as actual animation.
 
 These are documented project observations; the lecturer's final three student-authored reflection sentences are still due. No unrecorded Livnat feedback, human listening or alternative visual assets are invented.
+
+## Phase 4 observed production lessons
+
+- A byte-identical migrated asset can still be an incomplete file: FFprobe detected the second preview’s missing MP4 container metadata. The prior verified preview and its hashes supported recovery.
+- A correctly written Hebrew SRT can render mixed Latin/Hebrew segments in the wrong visual order. Inspecting actual frames led to explicit RTL embedding in a derived render file while preserving the original human-reviewed SRT.
+- Actual rendered UI cards exposed positional collisions. Staggering simultaneous card rows fixed the overlap without changing the timeline or soundtrack.

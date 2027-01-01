@@ -4,7 +4,11 @@
 param([switch]$ValidateOnly)
 $ErrorActionPreference = 'Stop'
 Set-Location -LiteralPath (Split-Path -Parent $PSScriptRoot)
-foreach ($name in @('uv','ffmpeg','ffprobe')) {
+. (Join-Path $PSScriptRoot 'configure-phase4-storage.ps1')
+Configure-LiatlvntStorage
+. (Join-Path $PSScriptRoot 'resolve-ffmpeg.ps1')
+Resolve-LiatlvntFfmpeg
+foreach ($name in @('ffmpeg','ffprobe')) {
     if (-not (Get-Command $name -ErrorAction SilentlyContinue)) {
         throw "$name is unavailable in this terminal. Use the READY Windows PowerShell environment."
     }
@@ -15,11 +19,11 @@ foreach ($name in @('timeline.json','lyrics.srt','sources.csv','song.mp3')) {
     }
 }
 if ($ValidateOnly) {
-    & uv run scripts/render_video.py --validate-only
+    Invoke-LiatlvntPython scripts/render_video.py --validate-only
     if ($LASTEXITCODE -ne 0) { throw 'Production preflight failed.' }
     return
 }
-& uv run scripts/render_video.py
+Invoke-LiatlvntPython scripts/render_video.py
 if ($LASTEXITCODE -ne 0) { throw 'Render failed; retain existing work and inspect diagnostics.' }
 # Genuine evidence is extracted from the newly verified actual output.
 $timeline = Get-Content -LiteralPath timeline.json -Encoding UTF8 -Raw | ConvertFrom-Json
@@ -43,6 +47,6 @@ foreach ($item in $frames) {
 }
 & ffprobe -v error -show_format -show_streams -of json final.mp4 | Set-Content -Encoding UTF8 (Join-Path $evidence 'ffprobe.json')
 if ($LASTEXITCODE -ne 0) { throw 'FFprobe failed.' }
-& uv run check_project.py | Tee-Object -FilePath (Join-Path $evidence 'check-project.txt')
+Invoke-LiatlvntPython check_project.py | Tee-Object -FilePath (Join-Path $evidence 'check-project.txt')
 if ($LASTEXITCODE -ne 0) { throw 'Lecturer checker found unfinished requirements. Review genuine results.' }
 Write-Host "Verified production evidence: $evidence"

@@ -2,6 +2,7 @@
 import copy
 import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -74,6 +75,18 @@ class RenderTests(unittest.TestCase):
         value = copy.deepcopy(self.proposal)
         value.update(proposal_only=False, approval_status="approved")
         return value
+
+    def test_rtl_render_copy_preserves_text_and_timestamps(self):
+        original = "1\n00:00:00,000 --> 00:00:02,000\nLIVNAT וליאת\n"
+        with tempfile.TemporaryDirectory() as directory:
+            source = Path(directory) / "lyrics.srt"
+            target = Path(directory) / "lyrics-rtl.srt"
+            source.write_text(original, encoding="utf-8")
+            render.write_rtl_subtitles(source, target)
+            rendered = target.read_text(encoding="utf-8")
+            self.assertEqual(rendered.splitlines()[2], "\u202bLIVNAT וליאת\u202c")
+            self.assertEqual(rendered.replace("\u202b", "").replace("\u202c", ""), original)
+            self.assertEqual(source.read_text(encoding="utf-8"), original)
 
     def test_existing_proposal_frame_math(self):
         render.validate_timing(self.fixture(), self.beats)

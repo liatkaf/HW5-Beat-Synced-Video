@@ -1,0 +1,162 @@
+[
+  {
+    "scene": "S01",
+    "file": "artifacts/phase4-scenes/S01.png",
+    "sha256": "6b4aeb0614cf4d3eb9afc89a4be1a52c235b80bafd6eb0e37253dc56c7dc2a31",
+    "native_width": 1672,
+    "native_height": 941,
+    "origin": "ImageGen original production scene from approved character and visual references",
+    "prior_student_visual_approval": false,
+    "qualifying_video": false
+  },
+  {
+    "scene": "S02",
+    "file": "artifacts/phase4-scenes/S02.png",
+    "sha256": "6a7dd3e2cb82469e4c637c7fdf01ad6ca751731cf9e08daf475ac016eb44f688",
+    "native_width": 1672,
+    "native_height": 941,
+    "origin": "ImageGen original production scene from approved character and visual references",
+    "prior_student_visual_approval": false,
+    "qualifying_video": false
+  },
+  {
+    "scene": "S03",
+    "file": "artifacts/phase4-scenes/S03.png",
+    "sha256": "7cd6d95fe9e403e19c81179103b59dac3300976e59b5551c54be064915f9ab69",
+    "native_width": 1672,
+    "native_height": 941,
+    "origin": "ImageGen original production scene from approved character and visual references",
+    "prior_student_visual_approval": true,
+    "qualifying_video": false
+  },
+  {
+    "scene": "S04",
+    "file": "artifacts/phase4-scenes/S04.png",
+    "sha256": "28306a4e68817d25db28ac3fc0436f68581ea36ab291f4927761fd1760bf89fa",
+    "native_width": 1672,
+    "native_height": 941,
+    "origin": "ImageGen original production scene from approved character and visual references",
+    "prior_student_visual_approval": false,
+    "qualifying_video": false
+  },
+  {
+    "scene": "S05",
+    "file": "artifacts/phase4-scenes/S05.png",
+    "sha256": "9f09ba00c94e2bcbad4976c3ee59276406798cadfe9be5161fb45105741d3e23",
+    "native_width": 1672,
+    "native_height": 941,
+    "origin": "ImageGen original production scene from approved character and visual references",
+    "prior_student_visual_approval": false,
+    "qualifying_video": false
+  },
+  {
+    "scene": "S06",
+    "file": "artifacts/phase4-scenes/S06.png",
+    "sha256": "4e79b522e1fa6a96f2f70ed6d634e26a30122ac6ca940ec2b2386283f6365b84",
+    "native_width": 1672,
+    "native_height": 941,
+    "origin": "ImageGen original production scene from approved character and visual references",
+    "prior_student_visual_approval": false,
+    "qualifying_video": false
+  },
+  {
+    "scene": "S07",
+    "file": "artifacts/phase4-scenes/S07.png",
+    "sha256": "eecad2bb5e66d81fdb9b59d4ca621c35fc17926206a86ff3ff0d91869229f58f",
+    "native_width": 1672,
+    "native_height": 941,
+    "origin": "ImageGen original production scene from approved character and visual references",
+    "prior_student_visual_approval": false,
+    "qualifying_video": false
+  },
+  {
+    "scene": "S08",
+    "file": "artifacts/phase4-scenes/S08.png",
+    "sha256": "06bdbe45f51e42c20e9b8e1041754c5a711a5405e3367695d9402c989c4cb78d",
+    "native_width": 1672,
+    "native_height": 941,
+    "origin": "ImageGen original production scene from approved character and visual references",
+    "prior_student_visual_approval": true,
+    "qualifying_video": false
+  },
+  {
+    "scene": "S09",
+    "file": "artifacts/phase4-scenes/S09.png",
+    "sha256": "e61e0b124bdbc5e0d1b3b7c3f94e6ffa23412958bd7c22310dd1c3c0ea31fd62",
+    "native_width": 1672,
+    "native_height": 941,
+    "origin": "ImageGen original production scene from approved character and visual references",
+    "prior_student_visual_approval": false,
+    "qualifying_video": false
+  },
+  {
+    "scene": "S10",
+    "file": "artifacts/phase4-scenes/S10.png",
+    "sha256": "668bc7c4965cf4e593a813deee6833e66a9b7c07d8ae190654345ad124d2e6c4",
+    "native_width": 1672,
+    "native_height": 941,
+    "origin": "ImageGen original production scene from approved character and visual references",
+    "prior_student_visual_approval": false,
+    "qualifying_video": false
+  },
+  {
+    "scene": "S11",
+    "file": "artifacts/phase4-scenes/S11.png",
+    "sha256": "bf9259f9f55394ac57602d353f9402ec223257e5dc02ddac9805881940a595a4",
+    "native_width": 1672,
+    "native_height": 941,
+    "origin": "ImageGen original production scene from approved character and visual references",
+    "prior_student_visual_approval": false,
+    "qualifying_video": false
+  },
+  {
+    "scene": "S12",
+    "file": "artifacts/phase4-scenes/S12.png",
+    "sha256": "5ae29ec6e0dd05ef3d236c40b7a36594dbb02420325fa8445e2dd055cb6f2de0",
+    "native_width": 1672,
+    "native_height": 941,
+    "origin": "ImageGen original production scene from approved character and visual references",
+    "prior_student_visual_approval": false,
+    "qualifying_video": false
+  },
+  {
+    "scene": "S13",
+    "file": "artifacts/phase4-scenes/S13.png",
+    "sha256": "cd8945bf8db1f4957353a1063d5e9ac2dcedc3fc8f5a33f5dbb9db723ac36f73",
+    "native_width": 1672,
+    "native_height": 941,
+    "origin": "ImageGen original production scene from approved character and visual references",
+    "prior_student_visual_approval": false,
+    "qualifying_video": false
+  },
+  {
+    "scene": "S14",
+    "file": "artifacts/phase4-scenes/S14.png",
+    "sha256": "b076fc7e8f2b64ecd0fb767765dc43b2fc9c1befe8c470001a715ae381b96d6f",
+    "native_width": 1672,
+    "native_height": 941,
+    "origin": "ImageGen original production scene from approved character and visual references",
+    "prior_student_visual_approval": false,
+    "qualifying_video": false
+  },
+  {
+    "scene": "S15",
+    "file": "artifacts/phase4-scenes/S15.png",
+    "sha256": "2ff5748e7e5c9d9be63bf516c23879754694778688e4d4120a650605a84a03fd",
+    "native_width": 1672,
+    "native_height": 941,
+    "origin": "ImageGen original production scene from approved character and visual references",
+    "prior_student_visual_approval": false,
+    "qualifying_video": false
+  },
+  {
+    "scene": "S16",
+    "file": "artifacts/phase4-scenes/S16.png",
+    "sha256": "f1c7611a2bcd5725edc4ba33bb059669af62cc0d6af7b333db0472bd042b330c",
+    "native_width": 1672,
+    "native_height": 941,
+    "origin": "ImageGen original production scene from approved character and visual references",
+    "prior_student_visual_approval": true,
+    "qualifying_video": false
+  }
+]

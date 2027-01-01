@@ -1999,3 +1999,131 @@ Create one original single widescreen 16:9 landscape production scene for shot S
 ### S16
 
 Create one original single widescreen 16:9 landscape production scene for shot S16 in JUST ONE MORE PROMPT, using first reference sheet as precise character identity/wardrobe anchor, second for the same recurring university room and cinematic stylized 3D matte style. Liat: light blonde wavy shoulder-length hair, blue eyes, purple top, gold hoops, no head covering, navy pants. Livnat: blonde visible hair, green eyes, partial amber fabric head covering with same scarf shape as approved sheet, cream modest sweater, navy skirt. Match rounded faces, body proportions and hair. Warm final payoff. A medium close two-shot of Liat on the left and Livnat on the right sitting at adjacent university desks leaned together, smiling with affection and renewed determination. Both hands visible naturally, one finger each near the Enter key on a single centered unbranded navy laptop in the foreground, like a collaborative last attempt, natural anatomically plausible hands. Leave top right empty for animated icon and bottom clear for subtitles. Warm golden sunset and cream highlights, muted purple and navy recurring notebooks, coffee cups and windows. Joyful comic resolution, no text or meter. Original rendered single frame, not a panel or collage, full available native widescreen resolution, professional lighting composition, smooth matte materials, clean negative space, no generated typography or watermarks, no branded UI. New composition, not crop or upscale of planning sheet.
+
+## 2027-01-01 ? Phase 4 resumed review and alignment attempt
+
+Continue Phase 4 from the saved production checkpoint.
+
+1. Prepare a concise approval table containing all eight
+   revised video candidates, including preview images,
+   direct source links, creators, licenses, durations
+   and planned scene assignments.
+
+2. Clearly identify the two replaced candidates and
+   explain why they were replaced.
+
+3. Create Phase4-Review.zip containing:
+   - All three new production scene assets.
+   - Updated media candidates and license documentation.
+   - Updated storyboard, if modified.
+   - Current production checkpoint.
+   - Actual validation results.
+
+4. Attempt automated Hebrew lyric alignment using the
+   supplied local song and the approved lyrics.
+
+   Use available local transcription and audio-analysis
+   tools. Do not invent sung timestamps.
+
+   Prepare a prefilled interactive listening review
+   so the student only needs to confirm or correct
+   the detected timestamps.
+
+5. Resolve FFmpeg accessibility using the existing
+   Windows installation. Do not reinstall unnecessarily.
+
+6. Publish all previously approved and publication-safe
+   Phase 3 planning materials to the public repository,
+   including the character references, full storyboard,
+   visual reference board, portable review page,
+   timeline proposal, decision records and prompt history.
+
+   Preserve meaningful Git history and verify remote
+   publication. Exclude restricted source media and
+   unapproved assets.
+
+7. Continue all independent production and technical
+   tasks that do not require pending source approval.
+
+Do not acquire footage before the required human approval.
+Do not fabricate license approvals or listening results.
+
+Execute autonomously and consolidate the remaining
+approval requirements into one checkpoint.
+
+Open the folder containing Phase4-Review.zip when finished.
+
+## 2027-01-01 — Phase 4 drive migration and completion request
+
+RESUME EXISTING LIATLVNT PROJECT — DO NOT START OVER
+
+Project: JUST ONE MORE PROMPT
+Group: LIATLVNT
+Students: Liat and Livnat
+Repository: https://github.com/liatkaf/HW5-Beat-Synced-Video
+
+New working directory:
+[redacted new workstation path]
+
+Previous working directory:
+[redacted previous workstation path]
+
+The entire existing project was copied to drive D
+because drive C ran out of disk space.
+
+This is a continuation of Phase 4, not a new project.
+
+Read AGENTS.md, README.md, PRD.md, TASKS.md,
+REQUIREMENTS.md, PROMPTS.md, COLLABORATION.md,
+the latest production checkpoint and existing scripts.
+
+Recover the full project context from these files.
+
+LAST VERIFIED STATUS:
+- Phases 1–3 completed and published.
+- All eight revised Pexels sources approved by Liat.
+- Original Version B song approved and preserved.
+- All 16 original production scenes completed.
+- A playable scene-only rough preview exists.
+- Resolution: 1920x1080.
+- Frame rate: 30 FPS.
+- Frame count: 1273.
+- Duration: 42.433 seconds.
+- Maximum beat-cut deviation: 0.5 frame.
+- Audio/video duration difference: 1.33 ms.
+
+REMAINING WORK:
+- Resolve FFmpeg accessibility.
+- Acquire and integrate eight approved stock videos.
+- Verify actual Hebrew lyric timing.
+- Complete subtitles and title correction.
+- Render the complete music video.
+- Execute all validation checks.
+- Publish eligible production materials to GitHub.
+
+FIRST:
+Verify that the copied project is complete.
+Check Git status, original file hashes, existing assets
+and available disk space.
+
+Update paths that reference the old location.
+Configure all heavy rendering, cache, temporary and
+intermediate files to use drive D.
+
+Resume using the existing:
+scripts\complete-phase4.ps1
+
+Preserve all completed work.
+Do not regenerate approved assets unnecessarily.
+Do not delete the original project on drive C.
+
+Continue autonomously from the latest checkpoint.
+Do not fabricate approvals, timings or test results.
+
+The next major deliverable must be a playable
+completed music video, not another planning document.
+
+Preserve the permanent documentation and public
+GitHub publication requirements defined in AGENTS.md.
+
+Report actual results and remaining blockers.

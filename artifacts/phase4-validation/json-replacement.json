@@ -1,0 +1,17 @@
+{
+  "scope": "isolated slot render from alternative JSON; final film untouched",
+  "changed_json_fields": [
+    "slots[2].clip"
+  ],
+  "before_clip": "work/phase4-scenes/S03.png",
+  "after_clip": "clips/stock-03.mp4",
+  "original_timeline_preserved": true,
+  "render_code_sha256": "9185e6e6f03867296e9ae84ba71ad0998d5e49f9934ed19afd4bf715c24aaa43",
+  "before_frames": 108,
+  "after_frames": 108,
+  "before_video_sha256": "5777a25c455e5a43a6d9c1d68b7eb0c8e1c52cfb2d60e3789b6495d81df00ca9",
+  "after_video_sha256": "9a3492ff06c66daa7157488898eeeeb5ad5c393cbb26ec6c6d1e40e10eed2a21",
+  "before_decoded_image_sha256": "76eb366dd04ece18e1d20428dc403e8cbb4892b6f2675c8813e522413c1d390d",
+  "after_decoded_image_sha256": "8e9374cf70bf1110b1b01ce802dc75c5ba4a40bbcac74533eb7697e30d94a786",
+  "original_final_sha256": "7bedc5f169ce6ba494bb9c150f56f00aa6afaf888500998b57019e9dead106cc"
+}

@@ -1,0 +1,91 @@
+{
+  "song_sha256": "91dcc65a90a20adaefecb7453fe929384674003469700df8658060ea5c1fb656",
+  "source": "human playback boundary review with unverified acoustic cue assistance",
+  "reviewer": "Liat",
+  "date": "2027-01-01T13:32:42.830Z",
+  "review_complete": true,
+  "click_track_reviewed": true,
+  "observations": "",
+  "lines": [
+    {
+      "line": 1,
+      "section": "Verse",
+      "text": "יום רביעי בשלוש, שוב בינה מלאכותית יוצרת",
+      "start": 0,
+      "end": 5,
+      "confirmed": true
+    },
+    {
+      "line": 2,
+      "section": "Verse",
+      "text": "עוד MATALA באורך הגלות",
+      "start": 5.5,
+      "end": 7.5,
+      "confirmed": true
+    },
+    {
+      "line": 3,
+      "section": "Verse",
+      "text": "ליאת לוחשת: זה פשוט לא ייתכן!",
+      "start": 8.136,
+      "end": 11.046,
+      "confirmed": true
+    },
+    {
+      "line": 4,
+      "section": "Verse",
+      "text": "המודל שוב הוזה ומתעכב, המוח מתאבן",
+      "start": 12,
+      "end": 16,
+      "confirmed": true
+    },
+    {
+      "line": 5,
+      "section": "Chorus",
+      "text": "LIVNAT וליאת, כל אחת מול מסך משלה",
+      "start": 16.5,
+      "end": 20,
+      "confirmed": true
+    },
+    {
+      "line": 6,
+      "section": "Chorus",
+      "text": "נותנות נשמה, נותנות את הגרסה הכי בשלה",
+      "start": 20.5,
+      "end": 24.5,
+      "confirmed": true
+    },
+    {
+      "line": 7,
+      "section": "Chorus",
+      "text": "טובעות ב-PROMPTIM, בלי שום נתיב",
+      "start": 24.5,
+      "end": 28,
+      "confirmed": true
+    },
+    {
+      "line": 8,
+      "section": "Chorus",
+      "text": "והמסך מהבהב, מסרב להגיב",
+      "start": 29,
+      "end": 33,
+      "confirmed": true
+    },
+    {
+      "line": 9,
+      "section": "Outro",
+      "text": "ה-DED LINE סוגר עלינו בלי שום רחמים",
+      "start": 33,
+      "end": 36.2,
+      "confirmed": true
+    },
+    {
+      "line": 10,
+      "section": "Outro",
+      "text": "דוקטור יורם, רק תוסיף לנו TOKENIM!",
+      "start": 36.5,
+      "end": 42,
+      "confirmed": true
+    }
+  ]
+}

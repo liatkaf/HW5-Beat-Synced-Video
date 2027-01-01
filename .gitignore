@@ -64,8 +64,13 @@ node_modules/
 *.keystore
 *.kdbx
 
-# Empty lecturer sources template stays local until populated with approved project credits
-/sources.csv
+# Populated project credits are tracked. Raw footage remains ignored.
 
 # Keep original local Phase 3 planning workspace private; curated approved copies are in artifacts/phase3-review
 /artifacts/phase3-planning/
+
+# Individually approved production frames are eligible; the remaining originals stay local.
+/artifacts/phase4-scenes/S*.png
+!/artifacts/phase4-scenes/S03.png
+!/artifacts/phase4-scenes/S08.png
+!/artifacts/phase4-scenes/S16.png

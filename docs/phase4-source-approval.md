@@ -20,3 +20,7 @@ Approve the eight revised named source pages for local acquisition and use. If a
 The planned stock footage must be visible as meaningful, substantial fictional screen compositions, integrated into the same animation world. The project will separately document all eight actual distinct footage files and their use in the final film. The lecturer's interpretation of AI-assisted motion and stock clips used in composites has not been independently confirmed. Please confirm any guidance from the lecturer about whether substantial screen compositions qualify. If unavailable, keep the qualification question open and use each stock clip as a clearly visible substantial shot composition; secure lecturer confirmation before claiming full compliance.
 
 The exact eight approved source files will be checked by FFprobe and full decoding after acquisition. The media count is currently zero.
+
+## Actual acquisition outcome (2027-01-01)
+
+All eight source pages were explicitly approved by Liat in the [student approval record](phase4-student-approval.md). All eight official downloads were subsequently acquired, fully decoded, and used in the film. The verified [credits](../sources.csv) and [file metadata and SHA-256 evidence](../artifacts/phase4-validation/acquired-sources.json) supersede the historical pending entries above. Lecturer composite qualification remains unconfirmed.
