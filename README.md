@@ -13,7 +13,7 @@ Phases 1 and 2A completed and published. Phase 2B production handoff is complete
 | 2B ? Audio experiment | [A/B comparison](music-experiment.md) ? [Final supported beat data](beats.json) ? [Lyrics and section structure](artifacts/lyrics-structure.json) |
 | 3 ? Creative development | [**Complete visual review gallery**](artifacts/phase3-review/README.md) ? [Portable HTML review](artifacts/phase3-review/review.html) ? [Storyboard](storyboard.md) ? [Creative decisions](docs/development-decisions.md) ? [Approval and remaining timing checks](docs/phase3-approval.md) |
 | 4 ? Production preparation | [Revised licensing checkpoint](docs/phase4-source-approval.md) ? [Production status and resume instructions](docs/phase4-production-checkpoint.md) ? [27-test log](artifacts/phase4-preparation-tests.txt) |
-| Collaboration and development practice | [Student contributions](COLLABORATION.md) ? [Task tracker](TASKS.md) ? [Prompt archive](PROMPTS.md) ? [AI usage](ai-usage.md) ? [Permanent publication policy](docs/publication-policy.md) |
+| Collaboration and development practice | [Student contributions](COLLABORATION.md) ? [Task tracker](TASKS.md) ? [Prompt archive](PROMPTS.md) ? [AI usage](ai-usage.md) ? [Permanent publication policy](docs/publication-policy.md) ? [Verified Phase 3 release audit](docs/phase3-release-audit.md) |
 
 ![Approved Liat and Livnat character reference sheet](artifacts/phase3-review/character-reference.png)
 

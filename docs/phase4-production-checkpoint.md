@@ -22,3 +22,5 @@
 Local Git main at aa353d1; prior uncommitted Phase 3 files retained. No Git mutations during this phase.
 
 Normal PowerShell 5.1 entry point is `powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\render-phase4.ps1` from the project directory once the inputs are approved and complete. Its syntax was validated with the Windows PowerShell parser. It preflights tools/input files, renders and checks the actual outputs, then captures real frame PNGs and runs the unchanged lecturer checker. The current checker run is a readiness diagnostic only; missing final timeline, SRT, complete sources and film are expected blockers.
+
+Subsequent development-record release: the approved Phase 3 planning package and eligible preparation documentation/code were published at commit 4df3860. [Release audit](phase3-release-audit.md) records actual verification and the pending normal-PowerShell local synchronization. Source acquisition and listening gates remain open.

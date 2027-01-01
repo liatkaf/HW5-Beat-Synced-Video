@@ -14,4 +14,4 @@ Phase 3 creative approval recorded; source approval remains separately pending. 
 
 ## Permanent publication requirement
 
-Every completed phase must include a security and rights audit, indexed README links, meaningful Git commits, public-access verification and accurate contribution records. See [publication policy](docs/publication-policy.md). Phase 3 approved planning review curated for release; continued acquisition, timing and production gates separately pending.
+Every completed phase must include a security and rights audit, indexed README links, meaningful Git commits, public-access verification and accurate contribution records. See [publication policy](docs/publication-policy.md). Phase 3 approved planning review published at 4df3860; [release verification and network limitation](docs/phase3-release-audit.md). Continued acquisition, timing and production gates separately pending.
