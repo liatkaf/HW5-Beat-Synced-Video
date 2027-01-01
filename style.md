@@ -2,7 +2,7 @@
 
 Project JUST ONE MORE PROMPT — לבנת וליאת נגד הטוקנים (LIATLVNT).
 
-Livnat authored the original Hebrew lyrics and created Version A in Suno. Liat created Version B using Reuse Prompt. Liat reports the musical style was retained and the intentionally changed parameter was the requested tempo (108 BPM in A, 120 BPM in B). Both original MP3s contain Suno provenance tags and 10 lyrics lines with verse, chorus and outro. An embedded one-character difference (`PROMTIM` in A and `PROMPTIM` in B) requires confirmation of the edit and prompt record.
+Livnat authored the original Hebrew lyrics and created Version A in Suno. Liat created Version B using Reuse Prompt. Liat reports the musical style was retained and the intentionally changed parameter was the requested tempo (108 BPM in A, 120 BPM in B). Both original MP3s contain Suno provenance tags and 10 lyrics lines with verse, chorus and outro. Liat personally and manually corrected `PROMTIM` in A to `PROMPTIM` before generating B, preserving the original meaning. The embedded lyrics corroborate this one-character correction. It is an additional input difference alongside the main requested BPM change.
 
 | Style component | Documented evidence |
 |---|---|
@@ -12,4 +12,4 @@ Livnat authored the original Hebrew lyrics and created Version A in Suno. Liat c
 | Vocal style | Hebrew lyrics with mixed English terms; exact vocal prompt and audible pronunciation pending listening. |
 | Tempo | Requested A 108 BPM, B 120 BPM; measured A 107.9581 BPM, B 119.0876 BPM. |
 
-The requested BPM is a prompt variable, the actual BPM is measured from decoded audio, and no other intentionally changed musical style parameter has been reported. Exact Suno prompt text and the manually edited lyric evidence still need to be supplied or documented as unavailable. No final song has been selected. The technical comparison, compliance checks and listening checklist are in [music-experiment.md](music-experiment.md).
+The requested BPM is a prompt variable and the actual BPM is measured from decoded audio. The spelling correction means this is a tempo-centered experiment with an additional lyric difference, rather than a perfectly single-variable experiment. Exact Suno style prompt text remains unavailable. Liat approved Version B (119.0876 measured BPM, 42.421 seconds) as the final song based on the technical recommendation. Additional listening findings have not been provided. The technical comparison, compliance checks and listening checklist are in [music-experiment.md](music-experiment.md).

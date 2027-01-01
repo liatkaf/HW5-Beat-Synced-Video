@@ -3,7 +3,8 @@
 param(
     [string]$VersionA = 'work/phase2b/A/review-final/beat-analysis.json',
     [string]$VersionB = 'work/phase2b/B/review-final/beat-analysis.json',
-    [string]$Output = 'artifacts/music-experiment-comparison.png'
+    [string]$Output = 'artifacts/music-experiment-comparison.png',
+    [ValidateSet('Pending','A','B')][string]$ApprovedVersion = 'Pending'
 )
 $ErrorActionPreference = 'Stop'
 Set-Location -LiteralPath (Split-Path -Parent $PSScriptRoot)
@@ -62,7 +63,8 @@ try {
     Bar 770 571 $a.interval_statistics.max_raw_gap_seconds 2 'Version A' ('{0:F3} s' -f $a.interval_statistics.max_raw_gap_seconds) $accentA
     Bar 770 659 $b.interval_statistics.max_raw_gap_seconds 2 'Version B' ('{0:F3} s' -f $b.interval_statistics.max_raw_gap_seconds) $accentB
     Text ('Maximum 30 fps quantization error: A {0:F2} ms, B {1:F2} ms. Candidate grids need gap review.' -f $a.max_frame_quantization_error_ms,$b.max_frame_quantization_error_ms) 44 806 21 $ink
-    Text 'Technical preference: B. Final song approval is pending.' 44 842 23 $accentB $true
+    $selection = if ($ApprovedVersion -eq 'Pending') { 'Technical preference: B. Final song approval is pending.' } else { "Approved production song: Version $ApprovedVersion (student approval)." }
+    Text $selection 44 842 23 $accentB $true
     $absolute = Join-Path (Get-Location) $Output
     [IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($absolute)) | Out-Null
     $bitmap.Save($absolute,[Drawing.Imaging.ImageFormat]::Png)

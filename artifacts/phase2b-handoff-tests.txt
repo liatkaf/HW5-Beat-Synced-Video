@@ -1,0 +1,19 @@
+test_candidate_review_never_invents_consecutive_missing_beats (test_analyze_audio.AnalysisTests.test_candidate_review_never_invents_consecutive_missing_beats) ... ok
+test_click_track_absolute_sample_positions_and_last_sample (test_analyze_audio.AnalysisTests.test_click_track_absolute_sample_positions_and_last_sample) ... ok
+test_compressed_decoder_contract_and_failure (test_analyze_audio.AnalysisTests.test_compressed_decoder_contract_and_failure) ... ok
+test_delayed_intro_at_another_tempo (test_analyze_audio.AnalysisTests.test_delayed_intro_at_another_tempo) ... ok
+test_detect_known_120_bpm_from_zero (test_analyze_audio.AnalysisTests.test_detect_known_120_bpm_from_zero) ... ok
+test_invalid_audio (test_analyze_audio.AnalysisTests.test_invalid_audio) ... ok
+test_missing_input_and_conflicting_paths (test_analyze_audio.AnalysisTests.test_missing_input_and_conflicting_paths) ... ok
+test_practice_artifacts_cannot_use_production_path (test_analyze_audio.AnalysisTests.test_practice_artifacts_cannot_use_production_path) ... ok
+test_wav_and_cli_outputs (test_analyze_audio.AnalysisTests.test_wav_and_cli_outputs) ... ok
+test_duration_boundaries_and_nonfinite_values (test_analyze_audio.SchemaTests.test_duration_boundaries_and_nonfinite_values) ... ok
+test_empty_array (test_analyze_audio.SchemaTests.test_empty_array) ... ok
+test_non_monotonic_or_duplicate (test_analyze_audio.SchemaTests.test_non_monotonic_or_duplicate) ... ok
+test_reject_invalid_fields (test_analyze_audio.SchemaTests.test_reject_invalid_fields) ... ok
+test_valid_schema_and_opening_zero (test_analyze_audio.SchemaTests.test_valid_schema_and_opening_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.521s
+
+OK

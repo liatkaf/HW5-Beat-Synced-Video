@@ -1,0 +1,48 @@
+{
+  "source": "Version B embedded ID3 USLT lyric text",
+  "source_mp3_sha256": "91dcc65a90a20adaefecb7453fe929384674003469700df8658060ea5c1fb656",
+  "lyrics_file": "lyrics.txt",
+  "original_text_file": "lyrics-original.txt",
+  "original_text_note": "Version A embedded lyric text, not an independently supplied earlier draft",
+  "line_count": 10,
+  "word_counts": [
+    7,
+    4,
+    6,
+    6,
+    7,
+    7,
+    5,
+    4,
+    7,
+    6
+  ],
+  "sections": [
+    {
+      "section": "Verse",
+      "first_lyric_line": 1,
+      "line_count": 4,
+      "last_lyric_line": 4
+    },
+    {
+      "section": "Chorus",
+      "first_lyric_line": 5,
+      "line_count": 4,
+      "last_lyric_line": 8
+    },
+    {
+      "section": "Outro",
+      "first_lyric_line": 9,
+      "line_count": 2,
+      "last_lyric_line": 10
+    }
+  ],
+  "singing_and_section_timing_status": "not verified; no audio section or lyric timestamps assigned",
+  "human_lyric_edit": {
+    "original_word": "PROMTIM",
+    "revised_word": "PROMPTIM",
+    "lyric_line": 7,
+    "student": "Liat",
+    "confirmation": "Student confirmed personally and manually corrected spelling before generating Version B; meaning preserved."
+  }
+}

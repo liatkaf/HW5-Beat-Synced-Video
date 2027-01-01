@@ -939,3 +939,121 @@ Provide:
 10. Readiness for Phase 3.
 
 Do not begin final storyboard construction or video rendering until the production song has been selected.
+
+## Request 12
+
+# HW5 – Phase 2B: Final Song Approval and Production Handoff
+
+Continue the existing project:
+
+JUST ONE MORE PROMPT – לבנת וליאת נגד הטוקנים
+
+Group identifier: LIATLVNT
+
+Repository:
+https://github.com/liatkaf/HW5-Beat-Synced-Video
+
+## 1. Final song approval
+
+I approve Version B, created by Liat, as the final production song.
+
+Verified measurements:
+
+- Requested BPM: 120
+- Measured BPM: 119.0876
+- Duration: 42.421 seconds
+- Detected supported beats: 80
+- Supported beat coverage: 95.24%
+- Maximum frame quantization error: 16.67 ms
+
+Record the genuine human approval of Version B and the technical recommendation supporting this selection.
+
+Do not claim additional listening tests or observations that have not been provided.
+
+## 2. Human lyric modification
+
+I personally and manually corrected the word PROMTIM to PROMPTIM before generating Version B.
+
+This was a spelling correction that preserved the original meaning of the lyric.
+
+Record this as an authentic human lyric modification.
+
+The main experimental variable was the requested BPM, changed from 108 to 120.
+
+Transparently document the spelling correction as an additional difference between the two versions.
+
+Do not describe the experiment as perfectly single-variable controlled.
+
+## 3. Final production artifacts
+
+Complete the production audio preparation:
+
+- Preserve both original recordings unchanged.
+- Prepare an exact local copy of Version B named song.mp3.
+- Generate the final production beats.json.
+- Generate artifacts/beats.png.
+- Generate artifacts/beat-analysis.json.
+- Prepare the production click-track for listening verification.
+- Preserve the verified final lyrics.
+- Identify the actual verse, chorus and ending structure.
+
+Prepare all audio information required for the subsequent storyboard, subtitle synchronization and video timeline.
+
+Do not fabricate unverified lyric or section timestamps.
+
+## 4. Documentation
+
+Update:
+
+- README.md
+- TASKS.md
+- REQUIREMENTS.md
+- PROMPTS.md
+- ai-usage.md
+- COLLABORATION.md
+- style.md
+- music-experiment.md
+
+Document:
+
+- The actual comparison between both song versions.
+- The requested BPM versus measured BPM.
+- The reasoning behind choosing Version B.
+- The confirmed human lyric modification.
+- The controlled experiment and its limitations.
+- Livnat's original songwriting and initial music production.
+- Liat's final music production, selection and technical development.
+
+## 5. Validation and GitHub
+
+- Rerun the relevant automated tests.
+- Verify all production artifacts.
+- Preserve the lecturer's original scripts and existing Git history.
+- Safely synchronize the local repository with remote main.
+- Audit and publish eligible code, documentation and analysis evidence.
+- Do not upload restricted MP3 files or other unauthorized media to the public repository.
+- Preserve Livnat's independent branch and contributions.
+- Verify the published commit and repository synchronization.
+
+If sandbox restrictions prevent execution, create a validated PowerShell script compatible with Windows PowerShell 5.1.
+
+## 6. Autonomous execution
+
+Complete all feasible tasks independently without unnecessary questions.
+
+Do not repeat completed work or invent evidence.
+
+Provide a concise completion report containing:
+
+1. Approved production song.
+2. Verified final measurements.
+3. Human modification documentation.
+4. Generated production artifacts.
+5. Test results.
+6. GitHub status.
+7. Remaining limitations.
+8. Readiness for Phase 3.
+
+Complete Phase 2B and stop.
+
+Do not begin storyboard construction, media acquisition or video rendering until the next phase is authorized.
