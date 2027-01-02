@@ -2,14 +2,14 @@
 
 **Submission version: final-v4-cinematic-louder.mp4**
 
-The student approved this exact film and the improved audio loudness. The public repository contains original artwork and verification evidence. A lecturer-accessible restricted link is pending, because the creation-time Suno plan and explicit film release authorization are not documented.
+[▶ Watch the definitive final music video on Google Drive](https://drive.google.com/file/d/1EUDyIl_F5jmMWUj9nbYL9yBAgQzAKGCq/view?usp=sharing)
 
-## Private lecturer handoff
+The student approved the exact local film and its improved audio loudness. Liat supplied the above Google Drive URL, explicitly requested that it be linked from the public repository for lecturer and AI-agent access, and reported successful playback in an incognito browser window. The thumbnail and viewing link in README now point directly to that URL. Anyone with the link may be able to view it; automated agents' media-analysis capabilities depend on their tools.
 
-The students have a prepared local submission copy of the definitive film and a portable playback page. After confirming the song's applicable terms for educational distribution and the permitted course submission route, upload the exact approved MP4 to the university's permitted restricted course storage or institutional OneDrive/Drive. Share with the lecturer's authorized institutional account using view permission, keep the file name and content unchanged, and test access from the lecturer-authorized account or obtain the lecturer's confirmation. An anonymous test would only be appropriate for an explicitly authorized public release.
+**Verification scope:** anonymous playback is student-reported, not independently re-tested in this documentation update. The local approved MP4 and private playback page remain preserved. No video file was uploaded to GitHub.
 
-Then place the verified restricted URL at the top of README and in the course submission, or provide the MP4 directly through the course's permitted submission mechanism. No stable hosted URL has yet been verified. The local playback check is documented separately.
+## Rights and course access
+
+Liat reports Version B was downloaded from the official Suno website while she held an active Pro subscription. Creation-time subscription status has not been independently established; this record does not constitute a legal determination or lecturer approval. The student has authorized linking the already-shared final film. Retain the applicable license evidence and confirm the course's permitted submission route.
 
 [Final validation](final-validation-report.md) · [Licensing and rights](final-licensing.md) · [Submission checklist](final-submission-checklist.md).
-
-The collaboration branch was rechecked for new permission records. It contains an early Version A selection record but no creation-time subscription evidence for B, final independent approval or authorized viewing URL. The local approved MP4 and private playback page remain prepared. The student must confirm Version B’s applicable rights and provide the actual authorized recipient or verified restricted URL.
