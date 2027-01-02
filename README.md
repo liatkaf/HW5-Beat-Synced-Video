@@ -3,13 +3,13 @@
 
 A cinematic 3D-comedy music video about AI coursework, hallucinations, deadlines, token limits and shared perseverance. The student approved the completed cinematic film and final audio loudness.
 
-[![Final cinematic golden-token payoff](artifacts/phase7b-scenes/S16.png)](docs/final-video-access.md)
+[![Final cinematic golden-token payoff](artifacts/phase7b-scenes/S16.png)](https://drive.google.com/file/d/1EUDyIl_F5jmMWUj9nbYL9yBAgQzAKGCq/view?usp=sharing)
 
-## [Watch the Final Music Video — restricted lecturer access](docs/final-video-access.md)
+## [▶ Watch the Final Music Video](https://drive.google.com/file/d/1EUDyIl_F5jmMWUj9nbYL9yBAgQzAKGCq/view?usp=sharing)
 
 **Definitive approved film:** final-v4-cinematic-louder.mp4 · 42.433 s · 1920 × 1080 · 30 FPS · −13.00 LUFS.
 
-The viewing link above opens the lecturer-access instructions. A private submission copy is prepared locally. An externally accessible video URL requires rights confirmation and student sharing; no public film URL is currently available.
+Click the thumbnail or viewing link to open the approved film in Google Drive. Liat has authorized sharing the link here and reports successful playback in an incognito window without sign-in or an access request. [Viewing access and provenance](docs/final-video-access.md).
 
 [**Eight-source evidence**](artifacts/final-source-evidence/README.md) · [**Visual development comparison**](artifacts/development-comparison/README.md) · [Requirements traceability](docs/final-requirements-traceability.md) · [Livnat’s recovered independent evidence](docs/livnat-contribution-evidence.md) · [Liat reflection draft](docs/reflection-liat.md) · [Livnat reflection template](docs/reflection-livnat.md)
 
