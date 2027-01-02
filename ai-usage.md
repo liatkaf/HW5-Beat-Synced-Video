@@ -39,3 +39,5 @@ One student Phase 6 instruction, deterministic original-pixel restoration and an
 Phase 7A: nine image requests and 365-frame pilot. Phase 7B: eighteen new image requests; nine approved pilot assets copied byte-for-byte. Exact token counts are unavailable. No music generation or paid image-to-video services used. [Prompt record](artifacts/phase7b-scenes/imagegen-prompts.json).
 
 Final handoff: no creative production, new imagery, music generation or complete video rendering. Agent performed deterministic FFmpeg audio measurement/reproduction experiments, exact stream comparison, validation, document organization and release audit. Actual assistant token consumption unavailable.
+
+Academic evidence completion: recovered six historical Claude request outcomes and exact actual A style input; no new imagery, music generation or complete renders. Eight source excerpts and frame captures were deterministically extracted with FFmpeg; visual comparison, timing and branch audit completed. [Livnat evidence](docs/livnat-contribution-evidence.md).

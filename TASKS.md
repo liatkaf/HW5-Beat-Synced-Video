@@ -42,3 +42,5 @@ The student rejected the low-resolution Phase 6 master and approved Phase 7A nat
 Actual Phase 7B master and full alternative rendered and decoded, 15/15 lecturer checks, 33/33 regression tests, READY, Chrome playback and all 16 scene/10 subtitle/8 licensed footage midpoint inspections complete. Fifteen unchanged normalized shot hashes are identical. [Final validation](artifacts/phase7b-validation/verification.json). Final human screening and lecturer clip qualification remain open.
 
 Final handoff: student approved the complete cinematic film and louder audio. Creative production is closed; [final report](docs/final-production-report.md) and [remaining actions](docs/final-submission-checklist.md).
+
+Academic evidence completion: [eight-source gallery](artifacts/final-source-evidence/README.md), [visual development gallery](artifacts/development-comparison/README.md), [current 36-row matrix](docs/final-requirements-traceability.md), [Livnat evidence](docs/livnat-contribution-evidence.md) and [updated final audit](docs/final-red-team.md). [Outstanding checklist](docs/final-submission-checklist.md).

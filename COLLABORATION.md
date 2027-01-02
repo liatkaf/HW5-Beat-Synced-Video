@@ -18,3 +18,5 @@ Phase 6 student feedback explicitly rejected final-v2 for insufficient fidelity 
 Liat approved the Phase 7A high-resolution method and requested the full cinematic rebuild. Livnat’s independent branch and historical lyrical contribution remain preserved. Personal reflections and final student screening remain for the students; no new contribution is attributed to Livnat without evidence.
 
 Final handoff: the student explicitly approved the definitive cinematic movie and the improved loudness. Earlier actual contributions remain credited. No personal reflection or new independent contribution is attributed without evidence. [Liat reflection template](docs/reflection-liat.md) · [Livnat reflection template](docs/reflection-livnat.md).
+
+Academic evidence completion: [Livnat’s genuine historical branch record](docs/livnat-contribution-evidence.md) recovers her five personally rewritten lyric lines, stated rationale, Version A exact style prompt, six Claude requests and earlier creative decisions. All four requested new files are absent at the inspected branch tip. Her branch is preserved. [Liat’s reflection draft](docs/reflection-liat.md) awaits personal approval.

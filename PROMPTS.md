@@ -2901,3 +2901,7 @@ Exact student instructions: [Phase 7A](docs/phase7a-student-request.md) and [Pha
 Final handoff instruction approved the definitive cinematic louder film and requested non-creative technical verification, final documentation, publication of eligible process evidence, and controlled lecturer access. [Final handoff report](docs/final-production-report.md).
 
 [Exact final handoff student instruction](docs/final-student-request.md) (workstation path redacted; verbatim local copy preserved).
+
+Recovered original Version A Suno style input and six historical Claude requests from Livnat’s independent branch. [Exact prompt and authorship evidence](docs/livnat-contribution-evidence.md). Actual B input and exact token totals remain unavailable.
+
+[Exact academic evidence instruction](docs/academic-excellence-student-request.md) (workstation path redacted; local verbatim copy preserved).

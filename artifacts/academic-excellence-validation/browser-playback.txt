@@ -1,0 +1,2 @@
+ACADEMIC PLAYBACK PASS {"duration":42.433333,"currentTime":0.16868,"width":1920,"height":1080,"loadedImages":0,"totalImages":54}
+IMAGE LOAD 54/54

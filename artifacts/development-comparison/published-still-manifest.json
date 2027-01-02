@@ -1,0 +1,250 @@
+[
+  {
+    "file": "artifacts/development-comparison/S04-pilot.png",
+    "sha256": "ffffb1724c56a962234d05bc53ba3103f0aa35a76ed5eee84698dc1342ec8996",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S04-V1.png",
+    "sha256": "612d2a0fd0c17d0c3f1233ccdcd2cfd1497fc1e3257b5987b6dddac5303ad238",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S04-V2.png",
+    "sha256": "70c74cb330fba9f8683b98553e3f10748191f8f57caeda7dc8d21ab8c1e77f8b",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S04-V3.png",
+    "sha256": "bc3d0c0e90b4ec2a8072a2180ace246b405f826415b4fbbf13096f0baedaee2b",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S04-V4.png",
+    "sha256": "1d7086f6495d65d751381daf64c3a2b64da4d3e78d65c4d549dde88f663ce4ca",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S06-pilot.png",
+    "sha256": "972619ec4d2f85a25c47cb36b17126c6218883a87f493a3c8d393d4911766307",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S06-V1.png",
+    "sha256": "8d181a4971d0e8c7a51664ae9b5c5db94b857d1444de11336b5bd418d729c626",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S06-V2.png",
+    "sha256": "9ff2101c14a224784fbdb0bbaf849f7b33c996fb847d1d15b8c85dc1f6f4ec45",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S06-V3.png",
+    "sha256": "a731897b41e14ad49d15f9d707347467f88a6961d7a2976329569a411e2ea752",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S06-V4.png",
+    "sha256": "4cba11a9881e76bcd351a3c3a43a36df079d1fa6b1600ebff6e902803fbf5f67",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S10-V1.png",
+    "sha256": "6e2f4a7acd5d91b1249335a44c53de9057752cb20211271628ac45ff0c9aff6b",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S10-V2.png",
+    "sha256": "ea507de4ae33056d14af4679628836674ef6010f9b74460cf8104c74bbe9482b",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S10-V3.png",
+    "sha256": "56da4ee6bf4c4eba9e5cf699087d1bda1ee647f004deb751f0574dc673518be4",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S10-V4.png",
+    "sha256": "6c61031d60a03637a8794a33b125437610d7afdfae8f715ccce4b88405ebcf0c",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S14-V1.png",
+    "sha256": "4f3ff83828e2514385f3305420fc6a7f6a4e4e535609ae2f5295bafe552fe653",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S14-V2.png",
+    "sha256": "15693110ae1fcea1cf92888118455c8c62b92e7f36d7de66afcc0650912eaac1",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S14-V3.png",
+    "sha256": "2c912e34b9f187039861a80b7a98e6e61ad8e521f9199113f45b10684d66532a",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S14-V4.png",
+    "sha256": "141618af604be02c047eac00f20dee61e5101db05f72df0d1619bf43a2c9f0e6",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S15-V1.png",
+    "sha256": "820734310f7436d19bacfba6ea615610a5995d92a00dda7ec0c3ccd0f4474988",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S15-V2.png",
+    "sha256": "6929d1f0b42cbdc8e9c15979866e19c8e4632cc9587258c9c11d50737c103a6a",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S15-V3.png",
+    "sha256": "0d4d93f4eb5b9f37fc014aab922f883d0eb6c43ab890363d759c041ccdd242b2",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S15-V4.png",
+    "sha256": "907f6de0461fc95e4cff405373e8d18f2ceba2dcc93b795b6f8c797cf4a90a50",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S16-V1.png",
+    "sha256": "032ea70a99eec315ef544d0faae7b4db81db553e9fb8ef72f971e8b32ebfec98",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S16-V2.png",
+    "sha256": "801bf3866523a1767dceb3eb5b10de84c5f8229c3c4a59ce8becd04a51aeb7ba",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S16-V3.png",
+    "sha256": "155bb478f58c828f93fc71e05504b9cd843c52266135614fecea51a21a99507b",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/development-comparison/S16-V4.png",
+    "sha256": "b979e315e1b3f738393ed626961ef4ff37c1947b50c9ad13a23fd0ae789887b5",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/final-source-evidence/S04.png",
+    "sha256": "9c7c71cd036a7143420ec7fa7d67aca293875a923d0908b3f06f07f7296971ff",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/final-source-evidence/S09.png",
+    "sha256": "fe4186695999e38b3d484583a2c2a4de0901468fe0041c047c019c66fca9a81c",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/final-source-evidence/S10.png",
+    "sha256": "de73be867e3e9cd39f97c6801671899d4ce576bc6556c28722a065be1cc8a65a",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/final-source-evidence/S12.png",
+    "sha256": "579f7df2728013d6d75ca7664f74cd4f185ba5db6250574015a6e3f6957838db",
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "file": "artifacts/final-source-evidence/S14.png",
+    "sha256": "f3e6d41403d663f8e37d2aeadf9ac6fea7978a807ff01b64a04f11bede172d0a",
+    "dimensions": [
+      960,
+      540
+    ]
+  }
+]

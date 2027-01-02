@@ -1,0 +1,290 @@
+[
+  {
+    "scene": "S04",
+    "version": "V1",
+    "source_file": "final.mp4",
+    "absolute_frame": 423,
+    "file_frame": 423,
+    "sha256": "47ea3571649e0d746caf6685e77e14b2c147cec1e0c92329b7a486bb0fa4c1c4",
+    "private_frame": "S04-V1.png"
+  },
+  {
+    "scene": "S04",
+    "version": "V2",
+    "source_file": "final-v2.mp4",
+    "absolute_frame": 423,
+    "file_frame": 423,
+    "sha256": "d3a8c9f74c3623962b167fdf4fe5490bc728bb412b2500e84fbd43418ac48de7",
+    "private_frame": "S04-V2.png"
+  },
+  {
+    "scene": "S04",
+    "version": "V3",
+    "source_file": "final-v3-storyboard.mp4",
+    "absolute_frame": 423,
+    "file_frame": 423,
+    "sha256": "2fa7d1a39e1fcf9fd348bfae12cfb5410516e1a1167f973b0fc3abaea06f509a",
+    "private_frame": "S04-V3.png"
+  },
+  {
+    "scene": "S04",
+    "version": "pilot",
+    "source_file": "cinematic-quality-pilot.mp4",
+    "absolute_frame": 423,
+    "file_frame": 177,
+    "sha256": "53f88678ca1fe06ab13df5eb0adcaa372b4280b4ca441fb110d392659be28efe",
+    "private_frame": "S04-pilot.png"
+  },
+  {
+    "scene": "S04",
+    "version": "V4",
+    "source_file": "final-v4-cinematic.mp4",
+    "absolute_frame": 423,
+    "file_frame": 423,
+    "sha256": "a7e44da70674a65df3b6c3deef95c85cbf98e6b8adb52f1ae531d0d26a88b33a",
+    "private_frame": "S04-V4.png"
+  },
+  {
+    "scene": "S04",
+    "version": "louder",
+    "source_file": "final-v4-cinematic-louder.mp4",
+    "absolute_frame": 423,
+    "file_frame": 423,
+    "sha256": "a7e44da70674a65df3b6c3deef95c85cbf98e6b8adb52f1ae531d0d26a88b33a",
+    "private_frame": "S04-louder.png"
+  },
+  {
+    "scene": "S06",
+    "version": "V1",
+    "source_file": "final.mp4",
+    "absolute_frame": 506,
+    "file_frame": 506,
+    "sha256": "cd2c1fe19d13bdbca6bfde51b2aaff07c4a76096bc0e3e68d68607d26d49f698",
+    "private_frame": "S06-V1.png"
+  },
+  {
+    "scene": "S06",
+    "version": "V2",
+    "source_file": "final-v2.mp4",
+    "absolute_frame": 506,
+    "file_frame": 506,
+    "sha256": "8662eb1e3073694df2f31025b840c015c94e183a8e49710db23d121758294e9f",
+    "private_frame": "S06-V2.png"
+  },
+  {
+    "scene": "S06",
+    "version": "V3",
+    "source_file": "final-v3-storyboard.mp4",
+    "absolute_frame": 506,
+    "file_frame": 506,
+    "sha256": "6cd467fd5dbeb747501739f2c7797dd5eb8e48862e2666dd9b0a3d91189edf87",
+    "private_frame": "S06-V3.png"
+  },
+  {
+    "scene": "S06",
+    "version": "pilot",
+    "source_file": "cinematic-quality-pilot.mp4",
+    "absolute_frame": 506,
+    "file_frame": 260,
+    "sha256": "8a55b58e824bb2402e40e75a6dab0388229429a5508485593d2efe882513e286",
+    "private_frame": "S06-pilot.png"
+  },
+  {
+    "scene": "S06",
+    "version": "V4",
+    "source_file": "final-v4-cinematic.mp4",
+    "absolute_frame": 506,
+    "file_frame": 506,
+    "sha256": "d06223339da8a73d834d584183fcdd5ff4e25f9f2412bf4b13706949a2e9a339",
+    "private_frame": "S06-V4.png"
+  },
+  {
+    "scene": "S06",
+    "version": "louder",
+    "source_file": "final-v4-cinematic-louder.mp4",
+    "absolute_frame": 506,
+    "file_frame": 506,
+    "sha256": "d06223339da8a73d834d584183fcdd5ff4e25f9f2412bf4b13706949a2e9a339",
+    "private_frame": "S06-louder.png"
+  },
+  {
+    "scene": "S10",
+    "version": "V1",
+    "source_file": "final.mp4",
+    "absolute_frame": 772,
+    "file_frame": 772,
+    "sha256": "2089b71a710b7c0f20a8839d21660cf60a3bdbb8592ff472f835f96cded3b415",
+    "private_frame": "S10-V1.png"
+  },
+  {
+    "scene": "S10",
+    "version": "V2",
+    "source_file": "final-v2.mp4",
+    "absolute_frame": 772,
+    "file_frame": 772,
+    "sha256": "e111100e0356e5ebd5963cfe746a8838af004d41eb316bc957868fdedd6dabab",
+    "private_frame": "S10-V2.png"
+  },
+  {
+    "scene": "S10",
+    "version": "V3",
+    "source_file": "final-v3-storyboard.mp4",
+    "absolute_frame": 772,
+    "file_frame": 772,
+    "sha256": "62913d69339ea044ce71d1f9d624763bd2bd4f8e1df884a34c5f5c2515846a6b",
+    "private_frame": "S10-V3.png"
+  },
+  {
+    "scene": "S10",
+    "version": "V4",
+    "source_file": "final-v4-cinematic.mp4",
+    "absolute_frame": 772,
+    "file_frame": 772,
+    "sha256": "6c179b09ffbd2f07119bf62ba7985873d8f927bf8e929f65d10a0bb4521f7a9e",
+    "private_frame": "S10-V4.png"
+  },
+  {
+    "scene": "S10",
+    "version": "louder",
+    "source_file": "final-v4-cinematic-louder.mp4",
+    "absolute_frame": 772,
+    "file_frame": 772,
+    "sha256": "6c179b09ffbd2f07119bf62ba7985873d8f927bf8e929f65d10a0bb4521f7a9e",
+    "private_frame": "S10-louder.png"
+  },
+  {
+    "scene": "S14",
+    "version": "V1",
+    "source_file": "final.mp4",
+    "absolute_frame": 964,
+    "file_frame": 964,
+    "sha256": "6094211070462de1aaf838d1da613996fa7a3c99d04834565248207f75697853",
+    "private_frame": "S14-V1.png"
+  },
+  {
+    "scene": "S14",
+    "version": "V2",
+    "source_file": "final-v2.mp4",
+    "absolute_frame": 964,
+    "file_frame": 964,
+    "sha256": "e414c9a1f127380dc623fd7627bfd6747ce6f7f2a4f653292e825168adbe5850",
+    "private_frame": "S14-V2.png"
+  },
+  {
+    "scene": "S14",
+    "version": "V3",
+    "source_file": "final-v3-storyboard.mp4",
+    "absolute_frame": 964,
+    "file_frame": 964,
+    "sha256": "09b7aad091e47e91e15b893b9e1ee22f5e0a2b448fe45083dc0fa94ccd6c1283",
+    "private_frame": "S14-V3.png"
+  },
+  {
+    "scene": "S14",
+    "version": "V4",
+    "source_file": "final-v4-cinematic.mp4",
+    "absolute_frame": 964,
+    "file_frame": 964,
+    "sha256": "d97fa9198ee1cf382d81168e0c9d8aaaec8c808222653360eb09ea56587bc1fc",
+    "private_frame": "S14-V4.png"
+  },
+  {
+    "scene": "S14",
+    "version": "louder",
+    "source_file": "final-v4-cinematic-louder.mp4",
+    "absolute_frame": 964,
+    "file_frame": 964,
+    "sha256": "d97fa9198ee1cf382d81168e0c9d8aaaec8c808222653360eb09ea56587bc1fc",
+    "private_frame": "S14-louder.png"
+  },
+  {
+    "scene": "S15",
+    "version": "V1",
+    "source_file": "final.mp4",
+    "absolute_frame": 1014,
+    "file_frame": 1014,
+    "sha256": "0cc28ba3101b564c32e4bcaf1937a0f24afcdf4334986596b448624a533e1515",
+    "private_frame": "S15-V1.png"
+  },
+  {
+    "scene": "S15",
+    "version": "V2",
+    "source_file": "final-v2.mp4",
+    "absolute_frame": 1014,
+    "file_frame": 1014,
+    "sha256": "a5c793767e7c2851007f85df0cff9544d547105558ac4eaa244213c7b1a129e3",
+    "private_frame": "S15-V2.png"
+  },
+  {
+    "scene": "S15",
+    "version": "V3",
+    "source_file": "final-v3-storyboard.mp4",
+    "absolute_frame": 1014,
+    "file_frame": 1014,
+    "sha256": "767e9188a4a2d864cbec1eb5ea18cb55f0b2571f6f9968aac137d378b17564b9",
+    "private_frame": "S15-V3.png"
+  },
+  {
+    "scene": "S15",
+    "version": "V4",
+    "source_file": "final-v4-cinematic.mp4",
+    "absolute_frame": 1014,
+    "file_frame": 1014,
+    "sha256": "83558e39ac27b0445e4d39fb4280e878791ab9e9a786144f6728e5c4973fb2d1",
+    "private_frame": "S15-V4.png"
+  },
+  {
+    "scene": "S15",
+    "version": "louder",
+    "source_file": "final-v4-cinematic-louder.mp4",
+    "absolute_frame": 1014,
+    "file_frame": 1014,
+    "sha256": "83558e39ac27b0445e4d39fb4280e878791ab9e9a786144f6728e5c4973fb2d1",
+    "private_frame": "S15-louder.png"
+  },
+  {
+    "scene": "S16",
+    "version": "V1",
+    "source_file": "final.mp4",
+    "absolute_frame": 1182,
+    "file_frame": 1182,
+    "sha256": "87ffb9dbaea2478eaebe3ad9997145e23e8562ba92536cd9d5764352fdb96dd9",
+    "private_frame": "S16-V1.png"
+  },
+  {
+    "scene": "S16",
+    "version": "V2",
+    "source_file": "final-v2.mp4",
+    "absolute_frame": 1182,
+    "file_frame": 1182,
+    "sha256": "0252e2453b9dc327f26cc199cd72e5f995b146e9b5283bc20bdf670e290761f0",
+    "private_frame": "S16-V2.png"
+  },
+  {
+    "scene": "S16",
+    "version": "V3",
+    "source_file": "final-v3-storyboard.mp4",
+    "absolute_frame": 1182,
+    "file_frame": 1182,
+    "sha256": "9aea8f2bab82a11ab2f97a7b9a0589bfb159b0e259d9a704441ff0d1f7507253",
+    "private_frame": "S16-V3.png"
+  },
+  {
+    "scene": "S16",
+    "version": "V4",
+    "source_file": "final-v4-cinematic.mp4",
+    "absolute_frame": 1182,
+    "file_frame": 1182,
+    "sha256": "797e3ae3dc2fd2a5f8d25100ee2b355554b28d54dada650e3caf87474dfb9bdd",
+    "private_frame": "S16-V4.png"
+  },
+  {
+    "scene": "S16",
+    "version": "louder",
+    "source_file": "final-v4-cinematic-louder.mp4",
+    "absolute_frame": 1182,
+    "file_frame": 1182,
+    "sha256": "797e3ae3dc2fd2a5f8d25100ee2b355554b28d54dada650e3caf87474dfb9bdd",
+    "private_frame": "S16-louder.png"
+  }
+]

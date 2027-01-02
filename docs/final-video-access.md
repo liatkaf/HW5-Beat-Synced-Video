@@ -11,3 +11,5 @@ The students have a prepared local submission copy of the definitive film and a 
 Then place the verified restricted URL at the top of README and in the course submission, or provide the MP4 directly through the course's permitted submission mechanism. No stable hosted URL has yet been verified. The local playback check is documented separately.
 
 [Final validation](final-validation-report.md) · [Licensing and rights](final-licensing.md) · [Submission checklist](final-submission-checklist.md).
+
+The collaboration branch was rechecked for new permission records. It contains an early Version A selection record but no creation-time subscription evidence for B, final independent approval or authorized viewing URL. The local approved MP4 and private playback page remain prepared. The student must confirm Version B’s applicable rights and provide the actual authorized recipient or verified restricted URL.

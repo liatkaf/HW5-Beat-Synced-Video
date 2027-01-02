@@ -10,3 +10,19 @@
 8. **Final handoff:** The student explicitly approved the cinematic video and improved loudness. The audio-only normalized film is the definitive submission version. The approved song and visual scene boundaries remain intact; all prior versions remain historical local files. [Audio normalization](audio-normalization.md) · [Final validation](final-validation-report.md).
 
 Human judgment established approval gates and rejected two unsatisfactory visuals, resulting in a higher-resolution method and purposeful animation. The final step focused solely on technical verification, documentation and controlled access.
+
+## New academic evidence
+
+[Aligned visual development gallery](../artifacts/development-comparison/README.md) compares the same six narrative scenes and absolute frames across all four complete creative versions, the available five-scene pilot and the definitive louder film. It makes the two rejected methods visible, shows the authentic high-resolution pilot comparison and confirms the final sound-only update leaves every sampled picture exactly identical. [Livnat’s independent early work](livnat-contribution-evidence.md) documents five human lyric edits, a recorded Version A style prompt and six Claude requests. The agent did not invent additional student feedback. The approved production remains unchanged.
+
+## Iteration-by-iteration decision record
+
+| Iteration | Attempt and observed success | Limitation or actual feedback | Next decision |
+|---|---|---|---|
+| Original storyboard | Establish coherent character identity, six key comic motifs and sixteen planned panels; approved by Liat. | Individual panels only 418 × 235/236; suitable as direction, insufficient as full-HD final sources. | First-cut production using original new artwork and stock windows. |
+| V1 | Complete beat-synced film, approved timing and story; measurable 30 CFR and 15 supported scene cuts. | Generic stock-heavy display windows and some storyboard details were underrepresented; student requested restoration of the original distinctive motifs in Phase 5. | Polish with original panel inserts, localized graphic elements and exact Hebrew display. |
+| V2 | More visible storyboard motifs, Hebrew captions and full JSON-only replacement proof. | Student explicitly rejected insufficient faithfulness to the approved storyboard. | Rebuild directly from the original panels to ensure composition fidelity. |
+| V3 | Original storyboard composition strongly recognizable; restored all 16 scenes and animated some original elements. | Student rejected soft low-resolution enlarged imagery, limited animation and cinematic flow. One licensed source actually visible. | Generate individual native reference images and test a short pilot. |
+| Phase 7A | Five native main scenes plus four matched support images, 365-frame pilot with layered acting, separate reveals, actual progress-bar motion and diagonal transition. | Only five scenes, no stock footage; no complete-film claim. Student specifically approved the new visual method. | Reuse the nine approved assets and expand production with eleven new main images and seven additional support images. |
+| V4 | All original motifs, crisp native image detail, eight meaningful source placements, localized acting and full film. | 2.5D image-layer performance remains distinct from articulated 3D animation; composite qualification remains academic. The student approved this film. | Complete approved audio adjustment only. |
+| Definitive louder | −13.00 LUFS, −1.26 dBTP, identical encoded picture, frame timing and effective audio duration. | Public viewing rights and permitted lecturer access still unresolved; student approved loudness and final film. | Preserve approved result and prepare restricted handoff and academic evidence. |

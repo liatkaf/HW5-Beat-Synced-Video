@@ -11,6 +11,8 @@ A cinematic 3D-comedy music video about AI coursework, hallucinations, deadlines
 
 The viewing link above opens the lecturer-access instructions. A private submission copy is prepared locally. An externally accessible video URL requires rights confirmation and student sharing; no public film URL is currently available.
 
+[**Eight-source evidence**](artifacts/final-source-evidence/README.md) · [**Visual development comparison**](artifacts/development-comparison/README.md) · [Requirements traceability](docs/final-requirements-traceability.md) · [Livnat’s recovered independent evidence](docs/livnat-contribution-evidence.md) · [Liat reflection draft](docs/reflection-liat.md) · [Livnat reflection template](docs/reflection-livnat.md)
+
 [Final production](docs/final-production-report.md) · [Validation](docs/final-validation-report.md) · [Academic audit](docs/final-red-team.md) · [Submission checklist](docs/final-submission-checklist.md) · [Development journey](docs/development-journey.md)
 
 ## 1. Concept and leading track
@@ -19,7 +21,7 @@ The Hebrew song leads the story and determines the cuts. The target audience is 
 
 ## 2. Song: lyrics, style and versions
 
-Livnat authored the ten original Hebrew lyric lines and generated Version A in Suno (108 BPM requested). Liat manually corrected PROMTIM to PROMPTIM before generating B with Reuse Prompt (120 BPM requested), preserving meaning. Both recordings contain Verse, Chorus and Outro. Tempo was the intended main variable; the spelling correction was an additional difference. The controlled experiment records both analyzed recordings and the missing exact style prompt. Liat selected B. The [original Hebrew lyrics](lyrics-original.txt), [approved song lyrics](lyrics.txt), [Hebrew display transcript](lyrics-display.txt) and [section structure](artifacts/lyrics-structure.json) are preserved. [Style](style.md) · [A/B experiment](music-experiment.md).
+Livnat authored the ten original Hebrew lyric lines and generated Version A in Suno (108 BPM requested). Liat manually corrected PROMTIM to PROMPTIM before generating B with Reuse Prompt (120 BPM requested), preserving meaning. Both recordings contain Verse, Chorus and Outro. Tempo was the intended main variable; the spelling correction was an additional difference. The controlled experiment records both analyzed recordings and the previously missing exact style prompt. Liat selected B. The recovered historical branch documents Livnat’s exact Version A Suno style prompt, five human lyric edits and their rationale. [Recovered authorship and style evidence](docs/livnat-contribution-evidence.md). The [original Hebrew lyrics](lyrics-original.txt), [approved song lyrics](lyrics.txt), [Hebrew display transcript](lyrics-display.txt) and [section structure](artifacts/lyrics-structure.json) are preserved. [Style](style.md) · [A/B experiment](music-experiment.md).
 
 **Original Hebrew lyrics (Version A, without editorial changes)**
 
@@ -60,7 +62,7 @@ The B beat interval is approximately 0.504 s and a four-beat bar approximately 2
 
 [Character reference and planning gallery](artifacts/phase3-review/README.md) · [Final native artwork](artifacts/phase7b-scenes/README.md) · [All 16 storyboard-to-film comparisons](artifacts/phase7b-validation/README.md) · [Source approval checkpoint](docs/phase4-source-approval.md).
 
-Eight distinct approved Pexels clips appear visibly as three cutaways and five screen compositions. All eight source rows include original clip, URL, creator, license and approver. [Full credits](sources.csv) · [Final licensing assessment and use table](docs/final-licensing.md). Lecturer qualification of the composites and strict trimming remains to be confirmed.
+Eight distinct approved Pexels clips appear visibly as three cutaways and five screen compositions. All eight source rows include original clip, URL, creator, license and approver. [Full credits](sources.csv) · [Final licensing assessment and use table](docs/final-licensing.md). Eight exact-length private source excerpts are prepared (238 frames total, muted); all 16 stock entry/exit boundaries are within 0.5 frame. Lecturer qualification of the composites and the historical full-file acquisition remain to be confirmed.
 
 ## 5. Editing timeline
 
@@ -71,6 +73,14 @@ Eight distinct approved Pexels clips appear visibly as three cutaways and five s
 ## 6. Layers, transitions and text
 
 The final cinematic film includes diagonal split-screen, rising assignment stacks, four hallucinated objects, progress indicators, code cards, a steaming coffee cup, warning and freeze interfaces, token depletion, countdown and golden token payoff. Aligned clean plates, object alpha layers and localized optical-flow acting animate the native images. The bilingual title and all ten approved Hebrew [SRT cues](lyrics-v2.srt) are burned in with subtle outline. Actual decoded shot and subtitle evidence is documented in the [scene gallery](artifacts/phase7b-validation/README.md). Audio-only normalization preserves every encoded visual frame and maintains synchronization.
+
+**Three approved subtitle excerpts** (burned in for consistent Hebrew RTL across players):
+
+| Cue | Timestamp | Exact Hebrew text |
+|---|---|---|
+| 1 | 00:00:00,000–00:00:05,000 | יום רביעי בשלוש, שוב בינה מלאכותית יוצרת |
+| 5 | 00:00:16,500–00:00:20,000 | לבנת וליאת, כל אחת מול מסך משלה |
+| 10 | 00:00:36,500–00:00:42,000 | דוקטור יורם, רק תוסיף לנו טוקנים! |
 
 ![Final screen warning and cinematic layers](artifacts/phase7b-validation/S12.png)
 
@@ -87,7 +97,7 @@ The approved louder film was independently decoded and measured. The video strea
 | Phase 7B | Remaining native scene and acting assets | Full cinematic render and JSON replacement | 18 image requests |
 | Final handoff | Audit, evidence and documentation | Audio-only measurement and reproducibility tests | No new creative generation; exact assistant tokens unavailable |
 
-[Prompt archive](PROMPTS.md) · [AI usage](ai-usage.md) · [Actual student contributions](COLLABORATION.md). Exact Suno style prompts and token totals remain unavailable.
+[Prompt archive](PROMPTS.md) · [AI usage](ai-usage.md) · [Actual student contributions](COLLABORATION.md). Exact Version A style input and six historical Claude requests are recovered; Version B exact style prompt and token totals remain unavailable.
 
 ## 9. Reproduction instructions
 

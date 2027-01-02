@@ -1,0 +1,340 @@
+{
+  "scene_boundary_max_frames": 0.5,
+  "stock_boundary_max_frames": 0.4999999999998863,
+  "stock_boundaries_checked": 16,
+  "average_verse_scene_seconds": 3.24,
+  "average_chorus_scene_seconds": 1.862962962962963,
+  "special_transition": {
+    "scene": "S06",
+    "actual_code_frames": 5,
+    "timeline_described_frames": 6,
+    "start_frame": 486,
+    "duration_neutral": true
+  },
+  "events": [
+    {
+      "scene": "S02",
+      "event": "paper stack growth onset",
+      "absolute_frame": 170,
+      "seconds": 5.666666666666667,
+      "beat_deviation_frames": 0.39999999999997726,
+      "within_1_5_frames": true,
+      "kind": "local motion"
+    },
+    {
+      "scene": "S02",
+      "event": "paper stack growth onset",
+      "absolute_frame": 200,
+      "seconds": 6.666666666666667,
+      "beat_deviation_frames": 0.09999999999999432,
+      "within_1_5_frames": true,
+      "kind": "local motion"
+    },
+    {
+      "scene": "S02",
+      "event": "paper stack growth onset",
+      "absolute_frame": 215,
+      "seconds": 7.166666666666667,
+      "beat_deviation_frames": 0.21999999999999886,
+      "within_1_5_frames": true,
+      "kind": "local motion"
+    },
+    {
+      "scene": "S02",
+      "event": "paper stack opacity fade scheduled start (clipped at scene start)",
+      "absolute_frame": 170,
+      "seconds": 5.666666666666667,
+      "beat_deviation_frames": 0.39999999999997726,
+      "within_1_5_frames": true,
+      "kind": "local motion"
+    },
+    {
+      "scene": "S02",
+      "event": "paper stack opacity fade scheduled start (clipped at scene start)",
+      "absolute_frame": 196,
+      "seconds": 6.533333333333333,
+      "beat_deviation_frames": 4.099999999999994,
+      "within_1_5_frames": false,
+      "kind": "local motion"
+    },
+    {
+      "scene": "S02",
+      "event": "paper stack opacity fade scheduled start (clipped at scene start)",
+      "absolute_frame": 211,
+      "seconds": 7.033333333333333,
+      "beat_deviation_frames": 4.219999999999999,
+      "within_1_5_frames": false,
+      "kind": "local motion"
+    },
+    {
+      "scene": "S02",
+      "event": "arrow/ray reveal",
+      "absolute_frame": 184,
+      "seconds": 6.133333333333334,
+      "beat_deviation_frames": 13.600000000000023,
+      "within_1_5_frames": false,
+      "kind": "local motion"
+    },
+    {
+      "scene": "S02",
+      "event": "arrow/ray reveal",
+      "absolute_frame": 208,
+      "seconds": 6.933333333333334,
+      "beat_deviation_frames": 7.219999999999999,
+      "within_1_5_frames": false,
+      "kind": "local motion"
+    },
+    {
+      "scene": "S02",
+      "event": "arrow/ray reveal",
+      "absolute_frame": 224,
+      "seconds": 7.466666666666667,
+      "beat_deviation_frames": 7.780000000000001,
+      "within_1_5_frames": false,
+      "kind": "local motion"
+    },
+    {
+      "scene": "S04",
+      "event": "hallucinated object reveal",
+      "absolute_frame": 369,
+      "seconds": 12.3,
+      "beat_deviation_frames": 0.12000000000000455,
+      "within_1_5_frames": true,
+      "kind": "local motion"
+    },
+    {
+      "scene": "S04",
+      "event": "hallucinated object reveal",
+      "absolute_frame": 382,
+      "seconds": 12.733333333333333,
+      "beat_deviation_frames": 0.5,
+      "within_1_5_frames": true,
+      "kind": "local motion"
+    },
+    {
+      "scene": "S04",
+      "event": "hallucinated object reveal",
+      "absolute_frame": 399,
+      "seconds": 13.3,
+      "beat_deviation_frames": 0.12000000000000455,
+      "within_1_5_frames": true,
+      "kind": "local motion"
+    },
+    {
+      "scene": "S04",
+      "event": "hallucinated object reveal",
+      "absolute_frame": 415,
+      "seconds": 13.833333333333334,
+      "beat_deviation_frames": 0.39999999999997726,
+      "within_1_5_frames": true,
+      "kind": "local motion"
+    },
+    {
+      "scene": "S09",
+      "event": "digital progress crossfade starts",
+      "absolute_frame": 681,
+      "seconds": 22.7,
+      "beat_deviation_frames": 5.939999999999941,
+      "within_1_5_frames": false,
+      "kind": "local motion"
+    },
+    {
+      "scene": "S09",
+      "event": "digital progress crossfade ends",
+      "absolute_frame": 687,
+      "seconds": 22.9,
+      "beat_deviation_frames": 0.06000000000005912,
+      "within_1_5_frames": true,
+      "kind": "local motion"
+    },
+    {
+      "scene": "S10",
+      "event": "prompt-card reveal starts",
+      "absolute_frame": 747,
+      "seconds": 24.9,
+      "beat_deviation_frames": 0.36000000000001364,
+      "within_1_5_frames": true,
+      "kind": "local motion"
+    },
+    {
+      "scene": "S10",
+      "event": "prompt-card reveal settles",
+      "absolute_frame": 759,
+      "seconds": 25.3,
+      "beat_deviation_frames": 0.05999999999994543,
+      "within_1_5_frames": true,
+      "kind": "local motion"
+    },
+    {
+      "scene": "S15",
+      "event": "countdown seconds update",
+      "absolute_frame": 1019,
+      "seconds": 33.96666666666667,
+      "beat_deviation_frames": 0.9199999999999591,
+      "within_1_5_frames": true,
+      "kind": "local motion; 60 hidden by cutaway"
+    },
+    {
+      "scene": "S15",
+      "event": "countdown seconds update",
+      "absolute_frame": 1049,
+      "seconds": 34.96666666666667,
+      "beat_deviation_frames": 0.8599999999999,
+      "within_1_5_frames": true,
+      "kind": "local motion; 60 hidden by cutaway"
+    },
+    {
+      "scene": "S15",
+      "event": "countdown seconds update",
+      "absolute_frame": 1079,
+      "seconds": 35.96666666666667,
+      "beat_deviation_frames": 0.9200000000000728,
+      "within_1_5_frames": true,
+      "kind": "local motion; 60 hidden by cutaway"
+    },
+    {
+      "scene": "S07",
+      "event": "whole-scene motion starts",
+      "absolute_frame": 550,
+      "seconds": 18.333333333333332,
+      "beat_deviation_frames": 0.5,
+      "within_1_5_frames": true,
+      "kind": "scene boundary"
+    },
+    {
+      "scene": "S07",
+      "event": "whole-scene motion ends",
+      "absolute_frame": 611,
+      "seconds": 20.366666666666667,
+      "beat_deviation_frames": 0.39999999999997726,
+      "within_1_5_frames": true,
+      "kind": "scene boundary"
+    },
+    {
+      "scene": "S11",
+      "event": "whole-scene motion starts",
+      "absolute_frame": 807,
+      "seconds": 26.9,
+      "beat_deviation_frames": 0.12000000000000455,
+      "within_1_5_frames": true,
+      "kind": "scene boundary"
+    },
+    {
+      "scene": "S11",
+      "event": "whole-scene motion ends",
+      "absolute_frame": 868,
+      "seconds": 28.933333333333334,
+      "beat_deviation_frames": 0.20000000000004547,
+      "within_1_5_frames": true,
+      "kind": "scene boundary"
+    },
+    {
+      "scene": "S12",
+      "event": "whole-scene motion starts",
+      "absolute_frame": 868,
+      "seconds": 28.933333333333334,
+      "beat_deviation_frames": 0.20000000000004547,
+      "within_1_5_frames": true,
+      "kind": "scene boundary"
+    },
+    {
+      "scene": "S12",
+      "event": "whole-scene motion ends",
+      "absolute_frame": 913,
+      "seconds": 30.433333333333334,
+      "beat_deviation_frames": 0.2599999999999909,
+      "within_1_5_frames": true,
+      "kind": "scene boundary"
+    },
+    {
+      "scene": "S14",
+      "event": "whole-scene motion starts",
+      "absolute_frame": 944,
+      "seconds": 31.466666666666665,
+      "beat_deviation_frames": 0.4399999999999409,
+      "within_1_5_frames": true,
+      "kind": "scene boundary"
+    },
+    {
+      "scene": "S14",
+      "event": "whole-scene motion ends",
+      "absolute_frame": 989,
+      "seconds": 32.96666666666667,
+      "beat_deviation_frames": 0.4999999999998863,
+      "within_1_5_frames": true,
+      "kind": "scene boundary"
+    },
+    {
+      "scene": "S16",
+      "event": "whole-scene motion starts",
+      "absolute_frame": 1092,
+      "seconds": 36.4,
+      "beat_deviation_frames": 0.2999999999999545,
+      "within_1_5_frames": true,
+      "kind": "scene boundary"
+    },
+    {
+      "scene": "S16",
+      "event": "whole-scene motion ends",
+      "absolute_frame": 1273,
+      "seconds": 42.43333333333333,
+      "beat_deviation_frames": 31.419999999999845,
+      "within_1_5_frames": false,
+      "kind": "scene boundary"
+    },
+    {
+      "scene": "S01",
+      "event": "Wednesday clock label enters at film start",
+      "absolute_frame": 0,
+      "seconds": 0.0,
+      "beat_deviation_frames": 21.54,
+      "within_1_5_frames": false,
+      "kind": "film endpoint"
+    },
+    {
+      "scene": "S01",
+      "event": "Wednesday clock label exits",
+      "absolute_frame": 125,
+      "seconds": 4.166666666666667,
+      "beat_deviation_frames": 0.09999999999999432,
+      "within_1_5_frames": true,
+      "kind": "title overlay"
+    },
+    {
+      "scene": "S01",
+      "event": "entrance_start_frame",
+      "absolute_frame": 22,
+      "seconds": 0.7333333333333333,
+      "beat_deviation_frames": 0.46000000000000085,
+      "within_1_5_frames": true,
+      "kind": "title phase"
+    },
+    {
+      "scene": "S01",
+      "event": "hold_start_frame",
+      "absolute_frame": 36,
+      "seconds": 1.2,
+      "beat_deviation_frames": 0.35999999999999943,
+      "within_1_5_frames": true,
+      "kind": "title phase"
+    },
+    {
+      "scene": "S01",
+      "event": "exit_start_frame",
+      "absolute_frame": 155,
+      "seconds": 5.166666666666667,
+      "beat_deviation_frames": 0.1599999999999966,
+      "within_1_5_frames": true,
+      "kind": "title phase"
+    },
+    {
+      "scene": "S01",
+      "event": "exit_end_frame",
+      "absolute_frame": 170,
+      "seconds": 5.666666666666667,
+      "beat_deviation_frames": 0.39999999999997726,
+      "within_1_5_frames": true,
+      "kind": "title phase"
+    }
+  ]
+}

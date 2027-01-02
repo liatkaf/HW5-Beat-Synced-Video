@@ -1,8 +1,9 @@
 # Outstanding submission actions
 
-- Confirm the educational sharing rights for Version B and the permitted course submission route. Share the definitive approved MP4 with the lecturer through authorized restricted institutional storage or course upload. Verify the recipient's access and update the [viewing access record](final-video-access.md) with the confirmed URL if applicable.
-- Confirm lecturer acceptance of the five screen compositions plus three full-frame cutaways as eight distinct licensed clips and clarify the source-file trimming requirement. [Licensing assessment](final-licensing.md)
-- Liat and Livnat independently complete their personal reflections using the [Liat template](reflection-liat.md) and [Livnat template](reflection-livnat.md). Add any actual missing original Suno prompts, token history or individual contribution evidence if available.
-- Confirm exact paired Homework 5 submission instructions and 20-second screening selection with the lecturer or Moodle. Submit manually through the authorized course route.
+- Confirm Version B creation-time Suno rights for educational sharing and the permitted course route. Provide an institutional recipient or verified restricted URL; test access. [Access instructions](final-video-access.md)
+- Ask lecturer whether five screen compositions and three full-screen cutaways qualify as eight short clips. An eight-file private normalized excerpt set now contains only the seconds used; ask whether original acquisition of full-source copies is acceptable. [Source evidence](final-source-evidence.md)
+- Livnat: submit actual newer Suno documentation, independent licensing and final review, and personal reflection if available. The four named files were absent; historical authored lyric edits and A prompt were recovered. [Branch evidence](livnat-contribution-evidence.md)
+- Liat: personally review/approve or edit the [reflection draft](reflection-liat.md); Livnat complete [her reflection](reflection-livnat.md). Confirm read-aloud practice and screening/peer feedback as applicable, and provide B's actual prompt/settings or token records if available.
+- Verify paired HW5 course requirements and choose the 20-second screening segment. Submit manually using the definitive approved MP4 and public repository link.
 
-Creative production and the student's final approval are complete. Previous film versions are historical evidence. No submission was made to Moodle.
+Creative production is complete. No new creative production or Moodle submission occurred.

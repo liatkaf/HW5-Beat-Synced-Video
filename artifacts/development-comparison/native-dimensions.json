@@ -1,0 +1,230 @@
+{
+  "storyboard_panels": [
+    {
+      "file": "panel-01.png",
+      "native_dimensions": [
+        418,
+        235
+      ]
+    },
+    {
+      "file": "panel-02.png",
+      "native_dimensions": [
+        418,
+        235
+      ]
+    },
+    {
+      "file": "panel-03.png",
+      "native_dimensions": [
+        418,
+        235
+      ]
+    },
+    {
+      "file": "panel-04.png",
+      "native_dimensions": [
+        418,
+        235
+      ]
+    },
+    {
+      "file": "panel-05.png",
+      "native_dimensions": [
+        418,
+        236
+      ]
+    },
+    {
+      "file": "panel-06.png",
+      "native_dimensions": [
+        418,
+        236
+      ]
+    },
+    {
+      "file": "panel-07.png",
+      "native_dimensions": [
+        418,
+        236
+      ]
+    },
+    {
+      "file": "panel-08.png",
+      "native_dimensions": [
+        418,
+        236
+      ]
+    },
+    {
+      "file": "panel-09.png",
+      "native_dimensions": [
+        418,
+        235
+      ]
+    },
+    {
+      "file": "panel-10.png",
+      "native_dimensions": [
+        418,
+        235
+      ]
+    },
+    {
+      "file": "panel-11.png",
+      "native_dimensions": [
+        418,
+        235
+      ]
+    },
+    {
+      "file": "panel-12.png",
+      "native_dimensions": [
+        418,
+        235
+      ]
+    },
+    {
+      "file": "panel-13.png",
+      "native_dimensions": [
+        418,
+        235
+      ]
+    },
+    {
+      "file": "panel-14.png",
+      "native_dimensions": [
+        418,
+        235
+      ]
+    },
+    {
+      "file": "panel-15.png",
+      "native_dimensions": [
+        418,
+        235
+      ]
+    },
+    {
+      "file": "panel-16.png",
+      "native_dimensions": [
+        418,
+        235
+      ]
+    }
+  ],
+  "native_production_assets": [
+    {
+      "file": "S01.png",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "S02.png",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "S03.png",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "S04.png",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "S05.png",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "S06.png",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "S07.png",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "S08.png",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "S09.png",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "S10.png",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "S11.png",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "S12.png",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "S13.png",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "S14.png",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "S15.png",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "S16.png",
+      "native_dimensions": [
+        1672,
+        941
+      ]
+    }
+  ]
+}
