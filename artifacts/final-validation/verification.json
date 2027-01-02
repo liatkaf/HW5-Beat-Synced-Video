@@ -1,0 +1,70 @@
+{
+  "file": "final-v4-cinematic-louder.mp4",
+  "sha256": "deb50e2b62920cacd42149e1c688ace6d3698ffe12897d0f95e33f1477c31c7c",
+  "bytes": 27766643,
+  "preserved_sha256": {
+    "final.mp4": "7bedc5f169ce6ba494bb9c150f56f00aa6afaf888500998b57019e9dead106cc",
+    "final-v2.mp4": "83e55b4aced774135e69079f5ff3d61a6fee7830392f34a35cb378b4df4f0916",
+    "song.mp3": "91dcc65a90a20adaefecb7453fe929384674003469700df8658060ea5c1fb656",
+    "final-v3-storyboard.mp4": "7b5e73757249030c4c0e379e3d3a047fe9b8cf9ae6ee630e6ccc2629d04cb803",
+    "cinematic-quality-pilot.mp4": "12bc5e7795181c2bd741ead003ca2db6c8787a90f17e716b3e181c95e5b56793"
+  },
+  "base_sha256": "d01b1b6aee9168cb816029b04ed29849c0a9611aefd017e6735dc798c6aacac8",
+  "encoded_video_sha256": "0882a6e8181edf08108c89749404cf10c47ca3ded4e4b7f30a73dab514e13bf0",
+  "encoded_video_identical": true,
+  "video_packet_timing_identical": true,
+  "audio_packet_pts_dts_identical": true,
+  "audio_last_packet_duration_ticks": [
+    1024,
+    512
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": "30/1",
+  "decoded_frames": 1273,
+  "max_cfr_timestamp_error_seconds": 3.3333333604446125e-07,
+  "video_duration": 42.433333,
+  "audio_duration": 42.4,
+  "av_difference_ms": 33.33299999999895,
+  "full_decode": true,
+  "audio_sample_count": 2035200,
+  "base_audio_loudness": {
+    "input_i": -16.78,
+    "input_tp": -3.28,
+    "input_lra": 5.7,
+    "input_thresh": -26.83
+  },
+  "final_audio_loudness": {
+    "input_i": -13.0,
+    "input_tp": -1.26,
+    "input_lra": 3.7,
+    "input_thresh": -23.07
+  },
+  "audio_waveform_correlation": 0.9872750560825554,
+  "audio_lag_samples_10_windows": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "max_beat_cut_deviation_frames": 0.5000000000000782,
+  "scene_cuts": 15,
+  "subtitle_cues": 10,
+  "subtitle_pixels_and_all_visuals_identical": true,
+  "distinct_licensed_sources": 8,
+  "qualified_clip_count_lecturer_confirmation_required": true,
+  "replacement_evidence_reused": 15,
+  "checker_exit": 0,
+  "environment_exit": 0,
+  "tests_exit": 0,
+  "browser_playback": "PLAYBACK PASS {\"duration\":42.433333,\"currentTime\":0.12,\"videoWidth\":1920,\"videoHeight\":1080}",
+  "private_package_sha256": "deb50e2b62920cacd42149e1c688ace6d3698ffe12897d0f95e33f1477c31c7c"
+}

@@ -1,72 +1,124 @@
 # JUST ONE MORE PROMPT
-## לבנת וליאת נגד הטוקנים
-LIATLVNT · Liat and Livnat · Bar-Ilan University · Dr. Yoram Segal
+**LIATLVNT · Liat and Livnat · HW5 Beat-Synced Video Editing**
 
-Phase 7B is the latest cinematic production, following student approval of the Phase 7A native high-resolution pilot methodology. The new local film is **final-v4-cinematic.mp4**. [Production report](docs/phase7b-production-report.md) · [16-scene comparison gallery](artifacts/phase7b-validation/README.md) · [Licensing](docs/phase7b-licensing.md) · [Submission checklist](docs/phase7b-submission-checklist.md).
+A cinematic 3D-comedy music video about AI coursework, hallucinations, deadlines, token limits and shared perseverance. The student approved the completed cinematic film and final audio loudness.
 
-## Development record
+[![Final cinematic golden-token payoff](artifacts/phase7b-scenes/S16.png)](docs/final-video-access.md)
 
-| Phase | Explore the work |
-|---|---|
-| 1 ? Environment and design | [READY validation](docs/phase1-report.md) ? [Requirements](REQUIREMENTS.md) ? [PRD](PRD.md) ? [Architecture](diagram.md) |
-| 2A ? Beat analysis | [Practice methodology and tests](docs/phase2a-audio.md) ? [Reusable Python pipeline](scripts/analyze_audio.py) |
-| 2B ? Audio experiment | [A/B comparison](music-experiment.md) ? [Final supported beat data](beats.json) ? [Lyrics and section structure](artifacts/lyrics-structure.json) |
-| 3 ? Creative development | [**Complete visual review gallery**](artifacts/phase3-review/README.md) ? [Portable HTML review](artifacts/phase3-review/review.html) ? [Storyboard](storyboard.md) ? [Creative decisions](docs/development-decisions.md) ? [Approval and remaining timing checks](docs/phase3-approval.md) |
-| 4 · Production | [Completed first-cut report](docs/phase4-production-report.md) · [Approved original scene gallery](artifacts/phase4-scenes/README.md) · [Credits](sources.csv) · [Final timeline](timeline.json) · [Subtitles](lyrics.srt) · [33-test log](artifacts/phase4-validation/tests.txt) · [15/15 checker](artifacts/phase4-validation/check-project.txt) · [Release audit](docs/phase4-release-audit.md) |
-| 5 · Historical polish | [Phase 5 production record — subsequently rejected](docs/phase5-production-report.md) · [Original red-team report](docs/phase5-red-team.md) |
-| 6 · Storyboard master | [**Original-to-rendered 16-scene gallery**](artifacts/phase6-validation/README.md) · [Production report](docs/phase6-production-report.md) · [Timeline](timeline-storyboard.json) · [Actual validation](artifacts/phase6-validation/verification.json) · [Licensing status](docs/phase6-licensing.md) |
-| 7A/7B · Cinematic production | [**16-scene gallery**](artifacts/phase7b-validation/README.md) · [Native assets](artifacts/phase7b-scenes/README.md) · [Cinematic timeline](timeline-cinematic.json) · [Production report](docs/phase7b-production-report.md) |
-| Collaboration and development practice | [Student contributions](COLLABORATION.md) ? [Task tracker](TASKS.md) ? [Prompt archive](PROMPTS.md) ? [AI usage](ai-usage.md) ? [Permanent publication policy](docs/publication-policy.md) ? [Verified Phase 3 release audit](docs/phase3-release-audit.md) |
+## [Watch the Final Music Video — restricted lecturer access](docs/final-video-access.md)
 
-![Approved Liat and Livnat character reference sheet](artifacts/phase3-review/character-reference.png)
+**Definitive approved film:** final-v4-cinematic-louder.mp4 · 42.433 s · 1920 × 1080 · 30 FPS · −13.00 LUFS.
 
-[![Original storyboard contact sheet](artifacts/phase3-review/storyboard-contact-sheet.png)](artifacts/phase3-review/README.md)
+The viewing link above opens the lecturer-access instructions. A private submission copy is prepared locally. An externally accessible video URL requires rights confirmation and student sharing; no public film URL is currently available.
+
+[Final production](docs/final-production-report.md) · [Validation](docs/final-validation-report.md) · [Academic audit](docs/final-red-team.md) · [Submission checklist](docs/final-submission-checklist.md) · [Development journey](docs/development-journey.md)
 
 ## 1. Concept and leading track
-Humorous cinematic 3D satire about AI coursework, token limits, hallucinations, deadlines and perseverance. Original Hebrew song leads. Target 45–55 seconds; required 30–60.
+
+The Hebrew song leads the story and determines the cuts. The target audience is AI-course students and staff, with comic frustration escalating toward shared relief. The original 45–55 s aim evolved into a 42.433 s final film, within the lecturer’s 30–60 s requirement. [Creative brief](brief.md) · [PRD](PRD.md).
+
 ## 2. Song: lyrics, style and versions
-Livnat authored the original Hebrew lyrics and created Version A (108 BPM requested). Liat created Version B with Suno Reuse Prompt (120 BPM requested). Both embedded lyric sets contain ten lines, at most seven words each, with Verse, Chorus and Outro. Liat confirmed manually correcting PROMTIM to PROMPTIM before generating B, preserving the original meaning. The intended main variable was tempo; the spelling correction is a second difference. See [original lyric text](lyrics-original.txt), [final lyrics](lyrics.txt) and [section structure](artifacts/lyrics-structure.json). Exact style prompts remain unavailable. See [style notes](style.md) and [controlled experiment](music-experiment.md).
+
+Livnat authored the ten original Hebrew lyric lines and generated Version A in Suno (108 BPM requested). Liat manually corrected PROMTIM to PROMPTIM before generating B with Reuse Prompt (120 BPM requested), preserving meaning. Both recordings contain Verse, Chorus and Outro. Tempo was the intended main variable; the spelling correction was an additional difference. The controlled experiment records both analyzed recordings and the missing exact style prompt. Liat selected B. The [original Hebrew lyrics](lyrics-original.txt), [approved song lyrics](lyrics.txt), [Hebrew display transcript](lyrics-display.txt) and [section structure](artifacts/lyrics-structure.json) are preserved. [Style](style.md) · [A/B experiment](music-experiment.md).
+
+**Original Hebrew lyrics (Version A, without editorial changes)**
+
+> [Verse]  
+> יום רביעי בשלוש, שוב בינה מלאכותית יוצרת  
+> עוד MATALA באורך הגלות  
+> ליאת לוחשת: זה פשוט לא ייתכן!  
+> המודל שוב הוזה ומתעכב, המוח מתאבן  
+>
+> [Chorus]  
+> LIVNAT וליאת, כל אחת מול מסך משלה  
+> נותנות נשמה, נותנות את הגרסה הכי בשלה  
+> טובעות ב-PROMTIM, בלי שום נתיב  
+> והמסך מהבהב, מסרב להגיב  
+>
+> [Outro]  
+> ה-DED LINE סוגר עלינו בלי שום רחמים  
+> דוקטור יורם, רק תוסיף לנו TOKENIM!  
+
+![Measured A/B experiment](artifacts/music-experiment-comparison.png)
+
 ## 3. Requested versus measured BPM
-Both production candidates were analyzed and Liat approved Version B. Phase 2A measured the lecturer practice WAV at 99.9999 BPM over 57.600 seconds, with 96 beats (9 in the first five seconds). The practice waveform, JSON and click-track are local under ignored work/practice-audio/. See [Phase 2A analysis and commands](docs/phase2a-audio.md) and [13-test execution log](artifacts/phase2a-test-results.txt). Version A measured 107.9581 BPM over 59.053 s with 98 supported beat timestamps; Version B measured 119.0876 BPM over 42.421 s with 80 supported timestamps. The candidate comparison recommends B technically (95.24% supported positions versus A's 92.45%). The selected local song.mp3 is an exact copy of B. [Production beat data](beats.json), [waveform](artifacts/beats.png) and [diagnostics](artifacts/beat-analysis.json) contain 80 supported beats (95.24% coverage), with unsupported positions flagged for review. No unverified beat or lyric/section timing was invented. The production click track remains local.
 
-![Measured music experiment](artifacts/music-experiment-comparison.png)
+| Version | Requested BPM | Measured BPM | Duration | Supported beats |
+|---|---:|---:|---:|---:|
+| A | 108 | 107.9581 | 59.053 s | 98 |
+| B (approved) | 120 | 119.0876 | 42.421 s | 80 |
 
-![Measured production waveform and supported beats](artifacts/beats.png)
+The B beat interval is approximately 0.504 s and a four-beat bar approximately 2.015 s. Four unsupported estimates were excluded from the production grid. Liat completed the click-track and ten-line boundary review. The original approved audio is preserved. [Beat JSON](beats.json) · [Diagnostics](artifacts/beat-analysis.json) · [Practice analysis](docs/phase2a-audio.md).
+
+![Measured supported beats](artifacts/beats.png)
+
 ## 4. Visual selection and credits
-[Storyboard](storyboard.md), [shot list](shotlist.json), [character design](character-design.md), and [visual direction](visual-direction.md) guided sixteen completed original production scenes. All eight approved Pexels sources were acquired, fully decoded, credited, and integrated into prominent fictional display windows. See [actual source evidence](artifacts/phase4-validation/acquired-sources.json) and [credits](sources.csv). Lecturer confirmation of composite clip qualification remains due.
+
+[Character design](character-design.md), [visual direction](visual-direction.md), [storyboard](storyboard.md) and [shot list](shotlist.json) guided sixteen narrative scenes. The low-resolution panel approach was rejected. Phase 7A used native 1672 × 941 individual scene and acting images; nine approved pilot assets were reused and eighteen additional native images generated for Phase 7B.
+
+![Approved original storyboard](artifacts/phase3-review/storyboard-contact-sheet.png)
+
+[Character reference and planning gallery](artifacts/phase3-review/README.md) · [Final native artwork](artifacts/phase7b-scenes/README.md) · [All 16 storyboard-to-film comparisons](artifacts/phase7b-validation/README.md) · [Source approval checkpoint](docs/phase4-source-approval.md).
+
+Eight distinct approved Pexels clips appear visibly as three cutaways and five screen compositions. All eight source rows include original clip, URL, creator, license and approver. [Full credits](sources.csv) · [Final licensing assessment and use table](docs/final-licensing.md). Lecturer qualification of the composites and strict trimming remains to be confirmed.
+
 ## 5. Editing timeline
-[Final timeline](timeline.json) contains 1,273 frames at 30 FPS with 15 interior supported-beat cuts, 0.5-frame maximum deviation and zero gaps. The human-reviewed average verse shot is 3.240 s and chorus 1.863 s. The earlier [rough timeline](timeline-rough.json) is preserved. The 42.433 s local final film is 27.218 MB.
-![Actual verified production timeline](artifacts/phase4-validation/timeline.png)
+
+[Definitive cinematic timeline](timeline-cinematic.json) contains 16 scenes and 1,273 frames. All fifteen primary interior scene boundaries align within 0.5 frame of supported beats. Chorus rapid cutting contrasts with longer verse scenes. The section transition and animated overlays retain duration. The earlier timeline visualization documents the identical primary scene boundaries.
+
+![Verified scene-boundary timeline](artifacts/phase4-validation/timeline.png)
 
 ## 6. Layers, transitions and text
-The film includes split screens, a five-block token meter, a corrected animated bilingual title, a six-frame duration-neutral amber-to-navy transition, moving fictional interface cards and the final Enter payoff. Ten human-reviewed Hebrew [SRT cues](lyrics.srt) were burned in using explicit RTL embedding for mixed Hebrew-English text. [Decoded frame and timing evidence](docs/phase4-production-report.md).
+
+The final cinematic film includes diagonal split-screen, rising assignment stacks, four hallucinated objects, progress indicators, code cards, a steaming coffee cup, warning and freeze interfaces, token depletion, countdown and golden token payoff. Aligned clean plates, object alpha layers and localized optical-flow acting animate the native images. The bilingual title and all ten approved Hebrew [SRT cues](lyrics-v2.srt) are burned in with subtle outline. Actual decoded shot and subtitle evidence is documented in the [scene gallery](artifacts/phase7b-validation/README.md). Audio-only normalization preserves every encoded visual frame and maintains synchronization.
+
+![Final screen warning and cinematic layers](artifacts/phase7b-validation/S12.png)
+
 ## 7. Synchronization evidence
-Practice and candidate analyses remain documented above. Actual final full audio/video decoding verifies 1,273 constant-rate frames, 15/15 supported interior beat cuts, 0.5-frame maximum deviation, 33.333 ms audio/video difference, and the approved audio waveform correlation of 0.99919056 at zero lag. [Strict validation](artifacts/phase4-validation/final-verification.json) and [original checker](artifacts/phase4-validation/check-project.txt) passed. Liat’s [completed playback review](artifacts/phase4-validation/lyric-timing-reviewed.json) confirms all ten cues and click-track review.
-## 8. Token and prompt log
-See PROMPTS.md and ai-usage.md.
+
+The approved louder film was independently decoded and measured. The video stream and video timing match the cinematic master. Audio loudness increased from −16.78 to −13.00 LUFS, true peak −1.26 dBTP. All 16 scenes, 10 captions and 8 footage uses inherit the previously checked visual evidence. [Final validation](docs/final-validation-report.md) · [Audio normalization](docs/audio-normalization.md) · [JSON-only full-film replacement evidence](docs/phase7b-replacement.md). The checker evaluates technical criteria; the [independent academic audit](docs/final-red-team.md) identifies remaining human requirements.
+
+## 8. AI usage and prompt history
+
+| Stage | AI contribution | Deterministic processing | Requests/tokens |
+|---|---|---|---|
+| Planning and early phases | Concept, story, prompts and scripts | Audio analysis and timeline validation | See prompt archive |
+| Phase 7A | Native scene and acting assets | 365-frame pilot | 9 image requests |
+| Phase 7B | Remaining native scene and acting assets | Full cinematic render and JSON replacement | 18 image requests |
+| Final handoff | Audit, evidence and documentation | Audio-only measurement and reproducibility tests | No new creative generation; exact assistant tokens unavailable |
+
+[Prompt archive](PROMPTS.md) · [AI usage](ai-usage.md) · [Actual student contributions](COLLABORATION.md). Exact Suno style prompts and token totals remain unavailable.
+
 ## 9. Reproduction instructions
-Run `powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\complete-phase4.ps1 -NoOpen` in the complete authorized local project. FFmpeg and Python runtime accessibility were restored with project-local tools; original environment READY and the 30-frame smoke test passed. [Reproduction details](docs/phase4-production-report.md) and the [original Phase 1 report](docs/phase1-report.md). The earlier audio analyses remain reproducible from the authorized audio files.
 
-![READY terminal validation](artifacts/env-ready.png) Obtain the lecturer starter kit separately; original lecturer files stay local. Phase 1 was published at commit 2c0aaff.
+With the authorized local media, Python runtime and FFmpeg available, execute the following in the project root, using unused output names:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\render-cinematic.ps1 -Timeline timeline-cinematic.json -Output reproduced-cinematic.mp4
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\normalize-final-audio.ps1 -InputFile reproduced-cinematic.mp4 -OutputFile reproduced-cinematic-louder.mp4
+```
+
+The combined one-command wrapper is [reproduce-final.ps1](scripts/reproduce-final.ps1), with -CinematicOutput and -FinalOutput set to unused filenames. The approved film is preserved. The normalization script copies the video stream and encodes only audio. See [normalization report](docs/audio-normalization.md), [production report](docs/final-production-report.md), and [environment setup](docs/phase1-report.md).
+
 ## 10. Lessons learned
-[Development decisions](docs/development-decisions.md) preserve observed lessons. Phase 4 demonstrated the importance of checking actual mixed-language rendered text, preserving reviewed SRT text while applying RTL display controls, and separating simultaneous moving cards. The students’ final personal reflection sentences and screening remain due.
 
-## Phase 5 · Creative polish and submission readiness
+1. Generate native-resolution artwork from the approved individual reference panels instead of enlarging a contact sheet.
+2. Human creative feedback, isolated acting layers and actual decoded-frame inspection improve visual fidelity and continuity.
+3. Supported beat boundaries, explicit frame timing and measured loudness give reproducible quality; a passing automatic checker cannot certify licensing or every academic requirement.
 
-The separate local `final-v2.mp4` preserves the Phase 4 baseline and the approved song. Explore [Phase 5 production report](docs/phase5-production-report.md), [creative improvements](docs/phase5-creative-improvement.md), [corrected Hebrew display transcript](lyrics-display.txt), [subtitle timing](lyrics-v2.srt), [polished timeline](timeline-v2.json), [full-film replacement experiment](docs/phase5-replacement.md), [red-team audit](docs/phase5-red-team.md), and [submission checklist](docs/phase5-submission-checklist.md). The public record contains eligible evidence; the two completed movies and original recordings remain in the authorized local project.
+These are observed project lessons. Individual student reflection responses are outstanding. [Liat’s template](docs/reflection-liat.md) · [Livnat’s template](docs/reflection-livnat.md).
 
-## Phase 6 · Storyboard-driven rebuild
+## Development archive
 
-The student rejected the Phase 5 visual approach and required the original approved sixteen-panel artwork as the visual source. The separate local `final-v3-storyboard.mp4` directly animates all sixteen original compositions. [Production report](docs/phase6-production-report.md) · [**16-scene original-to-rendered visual gallery**](artifacts/phase6-validation/README.md) · [Storyboard timeline](timeline-storyboard.json) · [Actual validation](artifacts/phase6-validation/verification.json) · [Master licensing assessment](docs/phase6-licensing.md). The original reviewed Hebrew subtitle file [lyrics-v2.srt](lyrics-v2.srt) and the Version B song remain unchanged. The master contains one genuinely visible licensed screen texture; all eight original sources remain preserved and credited, and the eight-used-clips academic condition remains unresolved.
+| Phase | Evidence |
+|---|---|
+| 1 · Environment | [Setup](docs/phase1-report.md) |
+| 2 · Song and beats | [Practice](docs/phase2a-audio.md) · [A/B experiment](music-experiment.md) |
+| 3 · Storyboard | [Original gallery](artifacts/phase3-review/README.md) · [Approval](docs/phase3-approval.md) |
+| 4 · First cut | [Production report](docs/phase4-production-report.md) |
+| 5 · Rejected creative polish | [Historical report](docs/phase5-production-report.md) |
+| 6 · Rejected low-resolution master | [Historical report](docs/phase6-production-report.md) · [Gallery](artifacts/phase6-validation/README.md) |
+| 7A/7B · High-resolution cinematic production | [Production report](docs/phase7b-production-report.md) · [Original comparison](artifacts/phase7b-validation/README.md) · [Release verification](docs/phase7b-release-audit.md) |
+| Final · Student approval and loudness | [Final report](docs/final-production-report.md) · [Validation](docs/final-validation-report.md) · [Requirements](REQUIREMENTS.md) · [Task record](TASKS.md) |
 
-![Animated storyboard detail comparison](artifacts/phase6-validation/animated-detail-comparison.png)
-
-## Phase 7B · actual cinematic quality and validation
-
-The new local final-v4-cinematic.mp4 is 1920 × 1080, 30 FPS, 1,273 decoded frames, 42.433333 seconds and 27.41 MB. All 15 original scene cuts remain within 0.5 frame of measured supported beats; A/V difference 33.333 ms. The lecturer checker passed 15/15 and all 33 automated tests passed. Chrome playback was verified. Eight distinct licensed footage excerpts are genuinely visible, with lecturer acceptance of screen composites pending. [Measured results](artifacts/phase7b-validation/verification.json) · [Full-film JSON replacement](docs/phase7b-replacement.md) · [Final audit](docs/phase7b-red-team.md).
-
-![Cinematic final golden token payoff](artifacts/phase7b-validation/S16.png)
-
-Latest render command: \`powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\render-cinematic.ps1 -Timeline timeline-cinematic.json -Output final-v4-cinematic.mp4\`.
-
-[Verified public release audit](docs/phase7b-release-audit.md).
+[Permanent publication policy](docs/publication-policy.md) · [Detailed development decisions](docs/development-decisions.md)

@@ -1,0 +1,129 @@
+{
+  "approved_audio_stream_sha256": "c67c19da667a7a9a2256dcc1f1b7886b183d21a970ab9212b13add478499a97b",
+  "approved_loudness": -13,
+  "approved_true_peak": -1.26,
+  "audio_only_trials": [
+    {
+      "filter": "loudnorm=I=-13:TP=-1.6:LRA=11:measured_I=-16.78:measured_TP=-3.28:measured_LRA=5.70:measured_thresh=-26.83:offset=-0.99:linear=true",
+      "hash": "SHA256=8a142a202d38c2e17006f037fbe82e023e84811fe19fbb115554e8cb918aed8a",
+      "loudness": "-12.99",
+      "peak": "-1.15",
+      "file": "test--1.6-11.m4a"
+    },
+    {
+      "filter": "loudnorm=I=-13:TP=-1.7:LRA=11:measured_I=-16.78:measured_TP=-3.28:measured_LRA=5.70:measured_thresh=-26.83:offset=-0.96:linear=true",
+      "hash": "SHA256=440d4506a2f093f4c9e013f3d7bccce7bb6f94cb281b5dc003529293046349ce",
+      "loudness": "-12.98",
+      "peak": "-1.29",
+      "file": "test--1.7-11.m4a"
+    },
+    {
+      "filter": "loudnorm=I=-13:TP=-1.75:LRA=11:measured_I=-16.78:measured_TP=-3.28:measured_LRA=5.70:measured_thresh=-26.83:offset=-0.95:linear=true",
+      "hash": "SHA256=c363d8429504f1f12e980ba8103d66fba1dc3847c12db7f294dd5219cc5a823e",
+      "loudness": "-12.97",
+      "peak": "-1.35",
+      "file": "test--1.75-11.m4a"
+    },
+    {
+      "filter": "loudnorm=I=-13:TP=-1.8:LRA=11:measured_I=-16.78:measured_TP=-3.28:measured_LRA=5.70:measured_thresh=-26.83:offset=-0.93:linear=true",
+      "hash": "SHA256=438414b6a4337ef65610771cae6b29875d1cbcf0b9f008cd5a8929954f5fc786",
+      "loudness": "-12.96",
+      "peak": "-1.46",
+      "file": "test--1.8-11.m4a"
+    },
+    {
+      "filter": "loudnorm=I=-13:TP=-1.9:LRA=11:measured_I=-16.78:measured_TP=-3.28:measured_LRA=5.70:measured_thresh=-26.83:offset=-0.90:linear=true",
+      "hash": "SHA256=cbdd999623f10cdc122554946c0b700272b97c662bad8f15138a1f216b1a5752",
+      "loudness": "-12.95",
+      "peak": "-1.49",
+      "file": "test--1.9-11.m4a"
+    },
+    {
+      "filter": "loudnorm=I=-13:TP=-1.65:LRA=11:measured_I=-16.78:measured_TP=-3.28:measured_LRA=5.70:measured_thresh=-26.83:offset=-0.97:linear=true",
+      "hash": "SHA256=e389e0f90f9e39a0bfe1ee56012db88b03d2981abf490d9af290ea6913d2071a",
+      "loudness": "-12.98",
+      "peak": "-1.25",
+      "file": "test--1.65-11.m4a"
+    },
+    {
+      "filter": "loudnorm=I=-13:TP=-1.66:LRA=11:measured_I=-16.78:measured_TP=-3.28:measured_LRA=5.70:measured_thresh=-26.83:offset=-0.97:linear=true",
+      "hash": "SHA256=3b9a241f8579c881b2cc0100de3a08949e2430983341b576529cb81e47e5de28",
+      "loudness": "-12.98",
+      "peak": "-1.26",
+      "file": "test--1.66-11.m4a"
+    },
+    {
+      "filter": "loudnorm=I=-13:TP=-1.67:LRA=11:measured_I=-16.78:measured_TP=-3.28:measured_LRA=5.70:measured_thresh=-26.83:offset=-0.97:linear=true",
+      "hash": "SHA256=2c837be2752cdbe53d4ae28e9e074c93379744e1ad6b58f54abacf4177105cea",
+      "loudness": "-12.98",
+      "peak": "-1.27",
+      "file": "test--1.67-11.m4a"
+    },
+    {
+      "filter": "loudnorm=I=-13:TP=-1.68:LRA=11:measured_I=-16.78:measured_TP=-3.28:measured_LRA=5.70:measured_thresh=-26.83:offset=-0.97:linear=true",
+      "hash": "SHA256=34dbea34ff250fad1e833dcfb0d828f8892c6f19e2cdbc2e49624ab7d0442512",
+      "loudness": "-12.98",
+      "peak": "-1.28",
+      "file": "test--1.68-11.m4a"
+    },
+    {
+      "filter": "loudnorm=I=-13:TP=-1.69:LRA=11:measured_I=-16.78:measured_TP=-3.28:measured_LRA=5.70:measured_thresh=-26.83:offset=-0.96:linear=true",
+      "hash": "SHA256=75f0fb3d5fbca8d0e2dc7f12688c2aa6716a277142004d8c566db1e9b9f23209",
+      "loudness": "-12.98",
+      "peak": "-1.30",
+      "file": "test--1.69-11.m4a"
+    },
+    {
+      "filter": "loudnorm=I=-13:TP=-1.5:LRA=11:measured_I=-16.78:measured_TP=-3.28:measured_LRA=5.70:measured_thresh=-26.83:offset=-1.02:linear=true",
+      "hash": "SHA256=a0b53bd9f3e4558847029d14fe978e0ddd50adadf09ee5c4351e958591ab93fe",
+      "loudness": "-13.01",
+      "peak": "-1.08",
+      "file": "test--1.5-11.m4a"
+    },
+    {
+      "filter": "loudnorm=I=-13:TP=-2:LRA=11:measured_I=-16.78:measured_TP=-3.28:measured_LRA=5.70:measured_thresh=-26.83:offset=-0.87:linear=true",
+      "hash": "SHA256=75a1d1d1e780302064f95645c86573b8159ee99f323ed1fb24cb36553369436f",
+      "loudness": "-12.95",
+      "peak": "-1.59",
+      "file": "test--2-11.m4a"
+    },
+    {
+      "filter": "loudnorm=I=-13:TP=-1.5:LRA=7:measured_I=-16.78:measured_TP=-3.28:measured_LRA=5.70:measured_thresh=-26.83:offset=-1.02:linear=true",
+      "hash": "SHA256=a0b53bd9f3e4558847029d14fe978e0ddd50adadf09ee5c4351e958591ab93fe",
+      "loudness": "-13.01",
+      "peak": "-1.08",
+      "file": "test--1.5-7.m4a"
+    },
+    {
+      "filter": "loudnorm=I=-13:TP=-2:LRA=7:measured_I=-16.78:measured_TP=-3.28:measured_LRA=5.70:measured_thresh=-26.83:offset=-0.87:linear=true",
+      "hash": "SHA256=75a1d1d1e780302064f95645c86573b8159ee99f323ed1fb24cb36553369436f",
+      "loudness": "-12.95",
+      "peak": "-1.59",
+      "file": "test--2-7.m4a"
+    },
+    {
+      "filter": "loudnorm=I=-13:TP=-1:LRA=7:measured_I=-16.78:measured_TP=-3.28:measured_LRA=5.70:measured_thresh=-26.83:offset=-1.12:linear=true",
+      "hash": "SHA256=1a9b505ccc1174bbd6518f6735a9fcefbbacfda9a56fd161cfb4f24f2ea12a13",
+      "loudness": "-13.05",
+      "peak": "-0.63",
+      "file": "test--1-7.m4a"
+    },
+    {
+      "filter": "loudnorm=I=-13:TP=-1.25:LRA=11:measured_I=-16.78:measured_TP=-3.28:measured_LRA=5.70:measured_thresh=-26.83:offset=-1.07:linear=true",
+      "hash": "SHA256=e8c14acc41c71ed13cebb2480961c89dd51da67344ee0eb0492ad80c5d8e9bcf",
+      "loudness": "-13.03",
+      "peak": "-0.84",
+      "file": "test--1.25-11.m4a"
+    }
+  ],
+  "selected_filter_true_peak": -1.66,
+  "selected_measured_loudness": -12.98,
+  "selected_measured_true_peak": -1.26,
+  "exact_original_command_available": false,
+  "executed_script_audio_only": {
+    "sha256_audio_stream": "3b9a241f8579c881b2cc0100de3a08949e2430983341b576529cb81e47e5de28",
+    "measured_loudness": -12.98,
+    "measured_true_peak": -1.26,
+    "measured_lra": 3.6
+  }
+}

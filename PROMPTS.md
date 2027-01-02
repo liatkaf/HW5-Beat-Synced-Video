@@ -2897,3 +2897,7 @@ independently verified.
 Student rejected the low-resolution master, approved the cinematic pilot methods and requested all sixteen scenes, eight meaningful footage uses, exact subtitles, full validation and repository evidence. [Exact pilot image prompts](artifacts/phase7b-scenes/pilot-prompts.md) · [Exact Phase 7B image prompts](artifacts/phase7b-scenes/imagegen-prompts.json).
 
 Exact student instructions: [Phase 7A](docs/phase7a-student-request.md) and [Phase 7B](docs/phase7b-student-request.md), with workstation path redacted. Exact local versions are retained.
+
+Final handoff instruction approved the definitive cinematic louder film and requested non-creative technical verification, final documentation, publication of eligible process evidence, and controlled lecturer access. [Final handoff report](docs/final-production-report.md).
+
+[Exact final handoff student instruction](docs/final-student-request.md) (workstation path redacted; verbatim local copy preserved).

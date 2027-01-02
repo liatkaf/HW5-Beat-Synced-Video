@@ -48,3 +48,5 @@ The student rejected the Phase 5 visuals. The current storyboard master fulfills
 [Production report](docs/phase7b-production-report.md) and [licensing](docs/phase7b-licensing.md) supersede Phase 6. Eight approved footage references are selected for actual cinematic integration; lecturer confirmation of composite qualification and source trimming remains pending.
 
 Phase 7B actual checker 15/15, tests 33/33, environment READY, both complete movies 1,273 frames, A/V difference 33.333 ms; eight distinct source uses inspected. [Independent 30-requirement audit](docs/phase7b-red-team.md).
+
+Final handoff: the cinematic louder submission film is student-approved. [Definitive independent 30-requirement audit](docs/final-red-team.md) and [final validation](docs/final-validation-report.md) supersede earlier assessment.

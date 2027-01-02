@@ -16,3 +16,5 @@ Phase 6 student feedback explicitly rejected final-v2 for insufficient fidelity 
 
 ## Cinematic production checkpoint
 Liat approved the Phase 7A high-resolution method and requested the full cinematic rebuild. Livnat’s independent branch and historical lyrical contribution remain preserved. Personal reflections and final student screening remain for the students; no new contribution is attributed to Livnat without evidence.
+
+Final handoff: the student explicitly approved the definitive cinematic movie and the improved loudness. Earlier actual contributions remain credited. No personal reflection or new independent contribution is attributed without evidence. [Liat reflection template](docs/reflection-liat.md) · [Livnat reflection template](docs/reflection-livnat.md).

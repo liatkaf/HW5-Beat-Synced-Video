@@ -40,3 +40,5 @@ Phase 6 eligible release published at [a952c3a](https://github.com/liatkaf/HW5-B
 The student rejected the low-resolution Phase 6 master and approved Phase 7A native cinematic production methodology. Phase 7B uses nine exact pilot assets and eighteen new native images. [Production report](docs/phase7b-production-report.md) · [Submission checklist](docs/phase7b-submission-checklist.md).
 
 Actual Phase 7B master and full alternative rendered and decoded, 15/15 lecturer checks, 33/33 regression tests, READY, Chrome playback and all 16 scene/10 subtitle/8 licensed footage midpoint inspections complete. Fifteen unchanged normalized shot hashes are identical. [Final validation](artifacts/phase7b-validation/verification.json). Final human screening and lecturer clip qualification remain open.
+
+Final handoff: student approved the complete cinematic film and louder audio. Creative production is closed; [final report](docs/final-production-report.md) and [remaining actions](docs/final-submission-checklist.md).

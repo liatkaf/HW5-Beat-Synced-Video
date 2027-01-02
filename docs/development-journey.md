@@ -1,0 +1,12 @@
+# Development journey — JUST ONE MORE PROMPT
+
+1. **Concept and audio:** Liat supplied concept and scope. Livnat authored the original Hebrew lyrics and created A. Liat made the spelling correction and B via Suno Reuse Prompt. Measured A/B tempo and supported beats justified B, which Liat approved. [Experiment](../music-experiment.md)
+2. **Creative planning:** Character identity and sixteen original storyboard panels established warm classroom comedy and a red-to-gold dramatic arc. Liat approved the plan, then all eight revised source pages before acquisition. [Planning gallery](../artifacts/phase3-review/README.md) · [Source gate](phase4-source-approval.md)
+3. **First cut:** Original 16 scenes, approved timing and licensed composites were assembled. The first cut established measurable 30 CFR and supported beat timing. [Phase 4](phase4-production-report.md)
+4. **Phase 5:** Visual polish and Hebrew caption correction preserved prior files. The student rejected the visual approach for insufficient storyboard fidelity. [Phase 5](phase5-production-report.md)
+5. **Phase 6:** Direct storyboard restoration preserved appearance but enlarged approximately 418 × 235 panels, resulting in soft images and limited motion. The student rejected that quality. [Phase 6](phase6-production-report.md)
+6. **Phase 7A:** The agent created native 1672 × 941 images individually from storyboard/character references. Aligned acting plates and object layers replaced simple enlargement. The student approved the pilot methodology.
+7. **Phase 7B:** Nine existing pilot assets were copied exactly; eighteen native assets were generated. Localized optical flow, object motion, screen elements, motivated cutaways, and chorus pace produced the full cinematic edit. Full JSON-only replacement verified the unchanged fifteen slots. [Cinematic production](phase7b-production-report.md) · [All 16 comparisons](../artifacts/phase7b-validation/README.md)
+8. **Final handoff:** The student explicitly approved the cinematic video and improved loudness. The audio-only normalized film is the definitive submission version. The approved song and visual scene boundaries remain intact; all prior versions remain historical local files. [Audio normalization](audio-normalization.md) · [Final validation](final-validation-report.md).
+
+Human judgment established approval gates and rejected two unsatisfactory visuals, resulting in a higher-resolution method and purposeful animation. The final step focused solely on technical verification, documentation and controlled access.
