@@ -1,0 +1,759 @@
+{
+  "commit": "86078589e0fa7ca584dd3bf35ae91b40f7b8139a",
+  "public_repository_http": "200",
+  "changed_files": 65,
+  "readme_link_targets": 60,
+  "unique_files_checked": 107,
+  "exact_matches": 107,
+  "files": [
+    {
+      "path": "COLLABORATION.md",
+      "http": "200",
+      "remote_blob": "aaaaca3a511bf910aaf5febb2356f0049019fd67",
+      "committed_blob": "aaaaca3a511bf910aaf5febb2356f0049019fd67",
+      "match": true
+    },
+    {
+      "path": "PRD.md",
+      "http": "200",
+      "remote_blob": "ac64418a839930f059f4d9a59ae3d7dbab564a96",
+      "committed_blob": "ac64418a839930f059f4d9a59ae3d7dbab564a96",
+      "match": true
+    },
+    {
+      "path": "PROMPTS.md",
+      "http": "200",
+      "remote_blob": "bb883be7466314dae56d5ad74af9d72ae11eb613",
+      "committed_blob": "bb883be7466314dae56d5ad74af9d72ae11eb613",
+      "match": true
+    },
+    {
+      "path": "README.md",
+      "http": "200",
+      "remote_blob": "dc17b62d15eab0f9b88cc7670b303eaa7f9cf7ad",
+      "committed_blob": "dc17b62d15eab0f9b88cc7670b303eaa7f9cf7ad",
+      "match": true
+    },
+    {
+      "path": "REQUIREMENTS.md",
+      "http": "200",
+      "remote_blob": "e794c4715dd966da20ea54bbafe2cabc1724ed9d",
+      "committed_blob": "e794c4715dd966da20ea54bbafe2cabc1724ed9d",
+      "match": true
+    },
+    {
+      "path": "TASKS.md",
+      "http": "200",
+      "remote_blob": "123f1a733a1f07831846392ddf932ddc6240fb21",
+      "committed_blob": "123f1a733a1f07831846392ddf932ddc6240fb21",
+      "match": true
+    },
+    {
+      "path": "ai-usage.md",
+      "http": "200",
+      "remote_blob": "145fb0975b45b257e3413e169fed7b10bbe7fc5f",
+      "committed_blob": "145fb0975b45b257e3413e169fed7b10bbe7fc5f",
+      "match": true
+    },
+    {
+      "path": "artifacts/academic-excellence-validation/browser-playback.txt",
+      "http": "200",
+      "remote_blob": "cff125f85a340a2a0faccd5f6b5e292d5e162606",
+      "committed_blob": "cff125f85a340a2a0faccd5f6b5e292d5e162606",
+      "match": true
+    },
+    {
+      "path": "artifacts/academic-excellence-validation/checker.txt",
+      "http": "200",
+      "remote_blob": "80811ff1e2c448da9d97167cb0fb5cd8ebf1eca3",
+      "committed_blob": "80811ff1e2c448da9d97167cb0fb5cd8ebf1eca3",
+      "match": true
+    },
+    {
+      "path": "artifacts/academic-excellence-validation/environment.txt",
+      "http": "200",
+      "remote_blob": "ef98fa4c59ab42113aa9f2ed52a7e5da009f02b5",
+      "committed_blob": "ef98fa4c59ab42113aa9f2ed52a7e5da009f02b5",
+      "match": true
+    },
+    {
+      "path": "artifacts/academic-excellence-validation/tests.txt",
+      "http": "200",
+      "remote_blob": "015de46c7cd3195167144a1d7492d93fe60ed70e",
+      "committed_blob": "015de46c7cd3195167144a1d7492d93fe60ed70e",
+      "match": true
+    },
+    {
+      "path": "artifacts/academic-excellence-validation/verification.json",
+      "http": "200",
+      "remote_blob": "e798563a8424de3b7d619307e7ce3181eb1e6d55",
+      "committed_blob": "e798563a8424de3b7d619307e7ce3181eb1e6d55",
+      "match": true
+    },
+    {
+      "path": "artifacts/beat-analysis.json",
+      "http": "200",
+      "remote_blob": "37a4f2210d4441ec5977d79a9b7d031320bd44b0",
+      "committed_blob": "37a4f2210d4441ec5977d79a9b7d031320bd44b0",
+      "match": true
+    },
+    {
+      "path": "artifacts/beats.png",
+      "http": "200",
+      "remote_blob": "4d8b0c6f60c35da52ef81c6abc549dcc1708ff80",
+      "committed_blob": "4d8b0c6f60c35da52ef81c6abc549dcc1708ff80",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/README.md",
+      "http": "200",
+      "remote_blob": "b8c148d85780a183deb3619708e9e6979397cdfb",
+      "committed_blob": "b8c148d85780a183deb3619708e9e6979397cdfb",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S04-V1.png",
+      "http": "200",
+      "remote_blob": "f4009acb6d553b480e80d84bc9cc8b5f272f5c5b",
+      "committed_blob": "f4009acb6d553b480e80d84bc9cc8b5f272f5c5b",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S04-V2.png",
+      "http": "200",
+      "remote_blob": "1d0b6b0cb3d3f2539e58ea2566aa586d95ecefbc",
+      "committed_blob": "1d0b6b0cb3d3f2539e58ea2566aa586d95ecefbc",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S04-V3.png",
+      "http": "200",
+      "remote_blob": "23ea2cb4ebfcecbfbcc30ebeb6d05ee442f3852f",
+      "committed_blob": "23ea2cb4ebfcecbfbcc30ebeb6d05ee442f3852f",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S04-V4.png",
+      "http": "200",
+      "remote_blob": "376c18b2b391d6afcacfe620a79c06f12c087af3",
+      "committed_blob": "376c18b2b391d6afcacfe620a79c06f12c087af3",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S04-pilot.png",
+      "http": "200",
+      "remote_blob": "4399ccc40ff22c17a2d593761be746ff0bec62a0",
+      "committed_blob": "4399ccc40ff22c17a2d593761be746ff0bec62a0",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S06-V1.png",
+      "http": "200",
+      "remote_blob": "d7b4175aedca6de403532dd6eaffb5d8154a4030",
+      "committed_blob": "d7b4175aedca6de403532dd6eaffb5d8154a4030",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S06-V2.png",
+      "http": "200",
+      "remote_blob": "cdf03b6ac2240cc359fa66e2ead5e14291096358",
+      "committed_blob": "cdf03b6ac2240cc359fa66e2ead5e14291096358",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S06-V3.png",
+      "http": "200",
+      "remote_blob": "530f0fa6a973f4e74f3735ade1e83e4d951cffcf",
+      "committed_blob": "530f0fa6a973f4e74f3735ade1e83e4d951cffcf",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S06-V4.png",
+      "http": "200",
+      "remote_blob": "fd73125d1d7e5e64757cca809e6c1533f8bf855a",
+      "committed_blob": "fd73125d1d7e5e64757cca809e6c1533f8bf855a",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S06-pilot.png",
+      "http": "200",
+      "remote_blob": "64dcad81b8d4013302bd5dca17b1dcbd2f175c2a",
+      "committed_blob": "64dcad81b8d4013302bd5dca17b1dcbd2f175c2a",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S10-V1.png",
+      "http": "200",
+      "remote_blob": "645a7633f25c023449932fb56fb156d19b2b24fd",
+      "committed_blob": "645a7633f25c023449932fb56fb156d19b2b24fd",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S10-V2.png",
+      "http": "200",
+      "remote_blob": "3f4bb680e0bca7dfbd10dcb3f37b5b29fcbc3ea9",
+      "committed_blob": "3f4bb680e0bca7dfbd10dcb3f37b5b29fcbc3ea9",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S10-V3.png",
+      "http": "200",
+      "remote_blob": "24c5371126eb03a9beebcb82cfe0fbf50e4adb33",
+      "committed_blob": "24c5371126eb03a9beebcb82cfe0fbf50e4adb33",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S10-V4.png",
+      "http": "200",
+      "remote_blob": "48d591d7ec93df0f0c6f9019f1575ab5f5b62478",
+      "committed_blob": "48d591d7ec93df0f0c6f9019f1575ab5f5b62478",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S14-V1.png",
+      "http": "200",
+      "remote_blob": "7f38b4440ab4491d1f89014463d4cf2125ba85c3",
+      "committed_blob": "7f38b4440ab4491d1f89014463d4cf2125ba85c3",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S14-V2.png",
+      "http": "200",
+      "remote_blob": "16843aad431c79695423a8675140078ef9ccf6b2",
+      "committed_blob": "16843aad431c79695423a8675140078ef9ccf6b2",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S14-V3.png",
+      "http": "200",
+      "remote_blob": "1a824472bd859d434e9c85741617b00d2142da02",
+      "committed_blob": "1a824472bd859d434e9c85741617b00d2142da02",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S14-V4.png",
+      "http": "200",
+      "remote_blob": "6ccf0886f2a2afab7a8ed19dd46145ba9b96ea0f",
+      "committed_blob": "6ccf0886f2a2afab7a8ed19dd46145ba9b96ea0f",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S15-V1.png",
+      "http": "200",
+      "remote_blob": "97a69b581fe28bcd28b89e70b993d8cfe03e309c",
+      "committed_blob": "97a69b581fe28bcd28b89e70b993d8cfe03e309c",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S15-V2.png",
+      "http": "200",
+      "remote_blob": "e8f456da2b377c63713b1896b6b2d94eeb633307",
+      "committed_blob": "e8f456da2b377c63713b1896b6b2d94eeb633307",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S15-V3.png",
+      "http": "200",
+      "remote_blob": "b4bf119745c391ab274f50c6a5d5934d7b340781",
+      "committed_blob": "b4bf119745c391ab274f50c6a5d5934d7b340781",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S15-V4.png",
+      "http": "200",
+      "remote_blob": "39f738eb494ddfc34bef0f223ab82d53868f69f3",
+      "committed_blob": "39f738eb494ddfc34bef0f223ab82d53868f69f3",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S16-V1.png",
+      "http": "200",
+      "remote_blob": "4f42b04cea9ded74a5a3f3d7f1b065991a6b02bd",
+      "committed_blob": "4f42b04cea9ded74a5a3f3d7f1b065991a6b02bd",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S16-V2.png",
+      "http": "200",
+      "remote_blob": "18314302b222ee39cfab82a2192c6df7c5e99fbf",
+      "committed_blob": "18314302b222ee39cfab82a2192c6df7c5e99fbf",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S16-V3.png",
+      "http": "200",
+      "remote_blob": "ccef492c1742233a91b5c4849fb322855c659094",
+      "committed_blob": "ccef492c1742233a91b5c4849fb322855c659094",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/S16-V4.png",
+      "http": "200",
+      "remote_blob": "3fee3a5905940da3cd04b5388123a73f0c3c81d2",
+      "committed_blob": "3fee3a5905940da3cd04b5388123a73f0c3c81d2",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/frame-manifest.json",
+      "http": "200",
+      "remote_blob": "3faf4c81072d9e9b71210445d4995dac347efd31",
+      "committed_blob": "3faf4c81072d9e9b71210445d4995dac347efd31",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/native-dimensions.json",
+      "http": "200",
+      "remote_blob": "8a0b87304198ff3816c2a9339c341fe553d7f10b",
+      "committed_blob": "8a0b87304198ff3816c2a9339c341fe553d7f10b",
+      "match": true
+    },
+    {
+      "path": "artifacts/development-comparison/published-still-manifest.json",
+      "http": "200",
+      "remote_blob": "984ec0ffdc2ce593032644d1a4a925bf2a22046d",
+      "committed_blob": "984ec0ffdc2ce593032644d1a4a925bf2a22046d",
+      "match": true
+    },
+    {
+      "path": "artifacts/final-source-evidence/README.md",
+      "http": "200",
+      "remote_blob": "ce0370f672dd13a7d5f254e2a76e35306a095973",
+      "committed_blob": "ce0370f672dd13a7d5f254e2a76e35306a095973",
+      "match": true
+    },
+    {
+      "path": "artifacts/final-source-evidence/S04.png",
+      "http": "200",
+      "remote_blob": "3814aabfa6da6a9442f383b05d80cce3f073b75d",
+      "committed_blob": "3814aabfa6da6a9442f383b05d80cce3f073b75d",
+      "match": true
+    },
+    {
+      "path": "artifacts/final-source-evidence/S09.png",
+      "http": "200",
+      "remote_blob": "df58203ad49569a25628cfe76825e31d294b6d05",
+      "committed_blob": "df58203ad49569a25628cfe76825e31d294b6d05",
+      "match": true
+    },
+    {
+      "path": "artifacts/final-source-evidence/S10.png",
+      "http": "200",
+      "remote_blob": "b872228a3fd8fd4bb66fe5bd26051de248281932",
+      "committed_blob": "b872228a3fd8fd4bb66fe5bd26051de248281932",
+      "match": true
+    },
+    {
+      "path": "artifacts/final-source-evidence/S12.png",
+      "http": "200",
+      "remote_blob": "b63897a22db169da8ae38e7320ac0075cb21ac92",
+      "committed_blob": "b63897a22db169da8ae38e7320ac0075cb21ac92",
+      "match": true
+    },
+    {
+      "path": "artifacts/final-source-evidence/S14.png",
+      "http": "200",
+      "remote_blob": "24d492dc6fc623d5830e459087eb673b9f33562c",
+      "committed_blob": "24d492dc6fc623d5830e459087eb673b9f33562c",
+      "match": true
+    },
+    {
+      "path": "artifacts/final-source-evidence/source-use.json",
+      "http": "200",
+      "remote_blob": "4ac998fa2402f27550f228722e1870b970c979ed",
+      "committed_blob": "4ac998fa2402f27550f228722e1870b970c979ed",
+      "match": true
+    },
+    {
+      "path": "artifacts/final-source-evidence/timing-audit.json",
+      "http": "200",
+      "remote_blob": "d302ff083ff5f327d6336b327bff3850fac9b588",
+      "committed_blob": "d302ff083ff5f327d6336b327bff3850fac9b588",
+      "match": true
+    },
+    {
+      "path": "artifacts/lyrics-structure.json",
+      "http": "200",
+      "remote_blob": "7a700594fcf75b89c685b0818ca26a0d7ade422d",
+      "committed_blob": "7a700594fcf75b89c685b0818ca26a0d7ade422d",
+      "match": true
+    },
+    {
+      "path": "artifacts/music-experiment-comparison.png",
+      "http": "200",
+      "remote_blob": "54a1ba8a11d58e3ae05506e0c21f8bdf2203a638",
+      "committed_blob": "54a1ba8a11d58e3ae05506e0c21f8bdf2203a638",
+      "match": true
+    },
+    {
+      "path": "artifacts/phase3-review/README.md",
+      "http": "200",
+      "remote_blob": "d88d8b9517390c6429be0f934ff3913c86fdb35b",
+      "committed_blob": "d88d8b9517390c6429be0f934ff3913c86fdb35b",
+      "match": true
+    },
+    {
+      "path": "artifacts/phase3-review/storyboard-contact-sheet.png",
+      "http": "200",
+      "remote_blob": "0b760deddac3507e82b8ae7b069c8a3904a59bd1",
+      "committed_blob": "0b760deddac3507e82b8ae7b069c8a3904a59bd1",
+      "match": true
+    },
+    {
+      "path": "artifacts/phase4-validation/timeline.png",
+      "http": "200",
+      "remote_blob": "d71ba72d865c3d88c2837e6e5f41fb01d4fa035c",
+      "committed_blob": "d71ba72d865c3d88c2837e6e5f41fb01d4fa035c",
+      "match": true
+    },
+    {
+      "path": "artifacts/phase6-validation/README.md",
+      "http": "200",
+      "remote_blob": "5affda586a0ba05e18696758b54f180ccdbb859f",
+      "committed_blob": "5affda586a0ba05e18696758b54f180ccdbb859f",
+      "match": true
+    },
+    {
+      "path": "artifacts/phase7b-scenes/README.md",
+      "http": "200",
+      "remote_blob": "949f4f80cc9c988521939230e506b33d3f3c1585",
+      "committed_blob": "949f4f80cc9c988521939230e506b33d3f3c1585",
+      "match": true
+    },
+    {
+      "path": "artifacts/phase7b-scenes/S16.png",
+      "http": "200",
+      "remote_blob": "1e1771c9bcdf50c2b4745fed94e34542e8dfe103",
+      "committed_blob": "1e1771c9bcdf50c2b4745fed94e34542e8dfe103",
+      "match": true
+    },
+    {
+      "path": "artifacts/phase7b-validation/README.md",
+      "http": "200",
+      "remote_blob": "b6cbc9709321783c048e7091a8542117b6062c45",
+      "committed_blob": "b6cbc9709321783c048e7091a8542117b6062c45",
+      "match": true
+    },
+    {
+      "path": "artifacts/phase7b-validation/S12.png",
+      "http": "200",
+      "remote_blob": "b63897a22db169da8ae38e7320ac0075cb21ac92",
+      "committed_blob": "b63897a22db169da8ae38e7320ac0075cb21ac92",
+      "match": true
+    },
+    {
+      "path": "beats.json",
+      "http": "200",
+      "remote_blob": "6887a50042e25b294decf0e89c730b68f1a1fdc1",
+      "committed_blob": "6887a50042e25b294decf0e89c730b68f1a1fdc1",
+      "match": true
+    },
+    {
+      "path": "brief.md",
+      "http": "200",
+      "remote_blob": "4af625012da83882a3432e15a6802f2fb3371b84",
+      "committed_blob": "4af625012da83882a3432e15a6802f2fb3371b84",
+      "match": true
+    },
+    {
+      "path": "character-design.md",
+      "http": "200",
+      "remote_blob": "8024a18707b9c8131c6a16a01443101620c4d433",
+      "committed_blob": "8024a18707b9c8131c6a16a01443101620c4d433",
+      "match": true
+    },
+    {
+      "path": "docs/academic-excellence-student-request.md",
+      "http": "200",
+      "remote_blob": "b6b05c1dc561df11fee641111e285e73f2e754c1",
+      "committed_blob": "b6b05c1dc561df11fee641111e285e73f2e754c1",
+      "match": true
+    },
+    {
+      "path": "docs/audio-normalization.md",
+      "http": "200",
+      "remote_blob": "4e25f64ed0cc083213aa2ff89f6c1bfcb857d66f",
+      "committed_blob": "4e25f64ed0cc083213aa2ff89f6c1bfcb857d66f",
+      "match": true
+    },
+    {
+      "path": "docs/development-decisions.md",
+      "http": "200",
+      "remote_blob": "8bfc9029e0b1823b45925f102ad83fb7062e5611",
+      "committed_blob": "8bfc9029e0b1823b45925f102ad83fb7062e5611",
+      "match": true
+    },
+    {
+      "path": "docs/development-journey.md",
+      "http": "200",
+      "remote_blob": "c75f7b856ee87c9a18c0111bd85062f42dc6d163",
+      "committed_blob": "c75f7b856ee87c9a18c0111bd85062f42dc6d163",
+      "match": true
+    },
+    {
+      "path": "docs/final-licensing.md",
+      "http": "200",
+      "remote_blob": "c6ec1d939b76257d6c4232abf7196125bb3a235e",
+      "committed_blob": "c6ec1d939b76257d6c4232abf7196125bb3a235e",
+      "match": true
+    },
+    {
+      "path": "docs/final-production-report.md",
+      "http": "200",
+      "remote_blob": "b7093e5b89fa86ecb2dd65114efab0718038213a",
+      "committed_blob": "b7093e5b89fa86ecb2dd65114efab0718038213a",
+      "match": true
+    },
+    {
+      "path": "docs/final-red-team.md",
+      "http": "200",
+      "remote_blob": "065c2f1af5528a2cbe2ca7452c4eba1753448936",
+      "committed_blob": "065c2f1af5528a2cbe2ca7452c4eba1753448936",
+      "match": true
+    },
+    {
+      "path": "docs/final-release-audit.md",
+      "http": "200",
+      "remote_blob": "45a217ee20f80dfd0c6fee312bfcd64aaeeb4e9c",
+      "committed_blob": "45a217ee20f80dfd0c6fee312bfcd64aaeeb4e9c",
+      "match": true
+    },
+    {
+      "path": "docs/final-requirements-traceability.md",
+      "http": "200",
+      "remote_blob": "1917a8ffe7dbfc46f026c8ae89585c28a98e3586",
+      "committed_blob": "1917a8ffe7dbfc46f026c8ae89585c28a98e3586",
+      "match": true
+    },
+    {
+      "path": "docs/final-source-evidence.md",
+      "http": "200",
+      "remote_blob": "06afc5dabfe810e9b713b61bd53da2c6524ed20c",
+      "committed_blob": "06afc5dabfe810e9b713b61bd53da2c6524ed20c",
+      "match": true
+    },
+    {
+      "path": "docs/final-submission-checklist.md",
+      "http": "200",
+      "remote_blob": "7448c2ca1e0beafbfc21fa457ca43ca39d7deb51",
+      "committed_blob": "7448c2ca1e0beafbfc21fa457ca43ca39d7deb51",
+      "match": true
+    },
+    {
+      "path": "docs/final-validation-report.md",
+      "http": "200",
+      "remote_blob": "459784e188b7e65f4d42f177ea136ea73ff21d7a",
+      "committed_blob": "459784e188b7e65f4d42f177ea136ea73ff21d7a",
+      "match": true
+    },
+    {
+      "path": "docs/final-video-access.md",
+      "http": "200",
+      "remote_blob": "03ee412747fe141a24d0fc81b86ba04ec6f3f242",
+      "committed_blob": "03ee412747fe141a24d0fc81b86ba04ec6f3f242",
+      "match": true
+    },
+    {
+      "path": "docs/livnat-contribution-evidence.md",
+      "http": "200",
+      "remote_blob": "7548cc1bb392af34d9d6d3338d4deb2e6628c12c",
+      "committed_blob": "7548cc1bb392af34d9d6d3338d4deb2e6628c12c",
+      "match": true
+    },
+    {
+      "path": "docs/phase1-report.md",
+      "http": "200",
+      "remote_blob": "342668b7d6d5989ed4920552d3c2a51d7385fabe",
+      "committed_blob": "342668b7d6d5989ed4920552d3c2a51d7385fabe",
+      "match": true
+    },
+    {
+      "path": "docs/phase2a-audio.md",
+      "http": "200",
+      "remote_blob": "435b007bd6e3393a409a15411366bb6fbdabea9f",
+      "committed_blob": "435b007bd6e3393a409a15411366bb6fbdabea9f",
+      "match": true
+    },
+    {
+      "path": "docs/phase3-approval.md",
+      "http": "200",
+      "remote_blob": "e6fc916806a9c19f4987338d8f23f8d0a2bd7179",
+      "committed_blob": "e6fc916806a9c19f4987338d8f23f8d0a2bd7179",
+      "match": true
+    },
+    {
+      "path": "docs/phase4-production-report.md",
+      "http": "200",
+      "remote_blob": "8b34729e8a4334c9b865c7d0370696a58d787751",
+      "committed_blob": "8b34729e8a4334c9b865c7d0370696a58d787751",
+      "match": true
+    },
+    {
+      "path": "docs/phase4-source-approval.md",
+      "http": "200",
+      "remote_blob": "0d5245b2bf0dd12e32ebf97a48765459ea301b37",
+      "committed_blob": "0d5245b2bf0dd12e32ebf97a48765459ea301b37",
+      "match": true
+    },
+    {
+      "path": "docs/phase5-production-report.md",
+      "http": "200",
+      "remote_blob": "bab7fdebe0eb64a5bab760d0b9b7ccb217846605",
+      "committed_blob": "bab7fdebe0eb64a5bab760d0b9b7ccb217846605",
+      "match": true
+    },
+    {
+      "path": "docs/phase6-production-report.md",
+      "http": "200",
+      "remote_blob": "4b145b29794f794d0d69eb5b12ec5ceaa6666006",
+      "committed_blob": "4b145b29794f794d0d69eb5b12ec5ceaa6666006",
+      "match": true
+    },
+    {
+      "path": "docs/phase7b-production-report.md",
+      "http": "200",
+      "remote_blob": "07f4a2372412444f0ac91161dbfbd6bb19d58e5c",
+      "committed_blob": "07f4a2372412444f0ac91161dbfbd6bb19d58e5c",
+      "match": true
+    },
+    {
+      "path": "docs/phase7b-release-audit.md",
+      "http": "200",
+      "remote_blob": "c9b3ecc45624b3aaa819796be0884c20e47075af",
+      "committed_blob": "c9b3ecc45624b3aaa819796be0884c20e47075af",
+      "match": true
+    },
+    {
+      "path": "docs/phase7b-replacement.md",
+      "http": "200",
+      "remote_blob": "63c8ad5f4e5204485ef91530a9133f185efa6a0b",
+      "committed_blob": "63c8ad5f4e5204485ef91530a9133f185efa6a0b",
+      "match": true
+    },
+    {
+      "path": "docs/publication-policy.md",
+      "http": "200",
+      "remote_blob": "1298e502b7132f77c92a09a11773e9f88a3254fb",
+      "committed_blob": "1298e502b7132f77c92a09a11773e9f88a3254fb",
+      "match": true
+    },
+    {
+      "path": "docs/reflection-liat.md",
+      "http": "200",
+      "remote_blob": "7efefc83d65b054e50d1b6705ba7a54c3ae62328",
+      "committed_blob": "7efefc83d65b054e50d1b6705ba7a54c3ae62328",
+      "match": true
+    },
+    {
+      "path": "docs/reflection-livnat.md",
+      "http": "200",
+      "remote_blob": "33e2b9899a1f11ca20034e6ecf4648ec05072f8f",
+      "committed_blob": "33e2b9899a1f11ca20034e6ecf4648ec05072f8f",
+      "match": true
+    },
+    {
+      "path": "lyrics-display.txt",
+      "http": "200",
+      "remote_blob": "9097de9c2c13e854afd19a624d44c0dcb5ff8c8f",
+      "committed_blob": "9097de9c2c13e854afd19a624d44c0dcb5ff8c8f",
+      "match": true
+    },
+    {
+      "path": "lyrics-original.txt",
+      "http": "200",
+      "remote_blob": "a08fc3e75c6788dd7c971c7e786f8b85446edc88",
+      "committed_blob": "a08fc3e75c6788dd7c971c7e786f8b85446edc88",
+      "match": true
+    },
+    {
+      "path": "lyrics-v2.srt",
+      "http": "200",
+      "remote_blob": "8e31cb40debc1994b31bda68465b36e0bc22559c",
+      "committed_blob": "8e31cb40debc1994b31bda68465b36e0bc22559c",
+      "match": true
+    },
+    {
+      "path": "lyrics.txt",
+      "http": "200",
+      "remote_blob": "e02c9ba4c5970a75633260a5731e96032915d394",
+      "committed_blob": "e02c9ba4c5970a75633260a5731e96032915d394",
+      "match": true
+    },
+    {
+      "path": "music-experiment.md",
+      "http": "200",
+      "remote_blob": "f6063088653a768cf2bc15956198cec8ea050ee1",
+      "committed_blob": "f6063088653a768cf2bc15956198cec8ea050ee1",
+      "match": true
+    },
+    {
+      "path": "scripts/audit-academic-timing.py",
+      "http": "200",
+      "remote_blob": "3bade7972abe4554caa159777a30ccde891453f2",
+      "committed_blob": "3bade7972abe4554caa159777a30ccde891453f2",
+      "match": true
+    },
+    {
+      "path": "scripts/collect-academic-evidence.py",
+      "http": "200",
+      "remote_blob": "72b0f9508730f252478b88d8448848367f02f368",
+      "committed_blob": "72b0f9508730f252478b88d8448848367f02f368",
+      "match": true
+    },
+    {
+      "path": "scripts/reproduce-final.ps1",
+      "http": "200",
+      "remote_blob": "72a70e41b8503a1f41a399e784292bb11887ec59",
+      "committed_blob": "72a70e41b8503a1f41a399e784292bb11887ec59",
+      "match": true
+    },
+    {
+      "path": "scripts/verify-academic-evidence.py",
+      "http": "200",
+      "remote_blob": "446f12efdadd83bc16c904bbee18672f5d0a0efd",
+      "committed_blob": "446f12efdadd83bc16c904bbee18672f5d0a0efd",
+      "match": true
+    },
+    {
+      "path": "shotlist.json",
+      "http": "200",
+      "remote_blob": "fdcfdf0fa107a906e85c5b6745ba2a5711ef702e",
+      "committed_blob": "fdcfdf0fa107a906e85c5b6745ba2a5711ef702e",
+      "match": true
+    },
+    {
+      "path": "sources.csv",
+      "http": "200",
+      "remote_blob": "5a029b25fdf15eaebad3aa270a1b099db48e63cb",
+      "committed_blob": "5a029b25fdf15eaebad3aa270a1b099db48e63cb",
+      "match": true
+    },
+    {
+      "path": "storyboard.md",
+      "http": "200",
+      "remote_blob": "9d5b89b8e6b3cd500aabc191c6352161e5095b58",
+      "committed_blob": "9d5b89b8e6b3cd500aabc191c6352161e5095b58",
+      "match": true
+    },
+    {
+      "path": "style.md",
+      "http": "200",
+      "remote_blob": "1a957af3bd85cd90722655168ff8be0da9d2320a",
+      "committed_blob": "1a957af3bd85cd90722655168ff8be0da9d2320a",
+      "match": true
+    },
+    {
+      "path": "timeline-cinematic.json",
+      "http": "200",
+      "remote_blob": "c6a486721d76a1c0ab49169c8a40696244843122",
+      "committed_blob": "c6a486721d76a1c0ab49169c8a40696244843122",
+      "match": true
+    },
+    {
+      "path": "visual-direction.md",
+      "http": "200",
+      "remote_blob": "845729c90189910513a35fe1ed001ce0da189655",
+      "committed_blob": "845729c90189910513a35fe1ed001ce0da189655",
+      "match": true
+    }
+  ]
+}

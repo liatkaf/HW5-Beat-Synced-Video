@@ -1,0 +1,47 @@
+{
+  "commit": "09d869980fc87bf6a06438191c8b444d4edd3afa",
+  "files": [
+    {
+      "path": "creative/lyrics-alternatives_1.md",
+      "http": "200",
+      "published_blob": "1aeb4773082235159242b4b69838ffcd7cf063eb",
+      "branch_blob": "1aeb4773082235159242b4b69838ffcd7cf063eb",
+      "match": true
+    },
+    {
+      "path": "creative/song-selection.md",
+      "http": "200",
+      "published_blob": "08d3471ab295a19b357236dd94044ff2f6066ccb",
+      "branch_blob": "08d3471ab295a19b357236dd94044ff2f6066ccb",
+      "match": true
+    },
+    {
+      "path": "creative/claude-usage-log.md",
+      "http": "200",
+      "published_blob": "1dcfe7cb62d3a9e932e94619faeb073e9ac559d6",
+      "branch_blob": "1dcfe7cb62d3a9e932e94619faeb073e9ac559d6",
+      "match": true
+    },
+    {
+      "path": "creative/creative-decisions.md",
+      "http": "200",
+      "published_blob": "339958d92e2754bebe301bd872eb01084c05841f",
+      "branch_blob": "339958d92e2754bebe301bd872eb01084c05841f",
+      "match": true
+    },
+    {
+      "path": "creative/HANDOFF.md",
+      "http": "200",
+      "published_blob": "8741d0d3f22eba5c6b160d5fb033ec4dc0ca9c83",
+      "branch_blob": "8741d0d3f22eba5c6b160d5fb033ec4dc0ca9c83",
+      "match": true
+    },
+    {
+      "path": "creative/style_1.md",
+      "http": "200",
+      "published_blob": "ccacf53aff0d569b098245fb811c48330fe9d971",
+      "branch_blob": "ccacf53aff0d569b098245fb811c48330fe9d971",
+      "match": true
+    }
+  ]
+}

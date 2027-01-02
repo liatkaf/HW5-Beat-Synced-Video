@@ -1,0 +1,9 @@
+# Academic evidence release audit
+
+Authenticated GitHub identity liatkaf. Main fast-forwarded from 019679c318b496d2a5515f97fc716df86854eeff to 86078589e0fa7ca584dd3bf35ae91b40f7b8139a. Livnat's independent branch greenlivnat-patch-1 remains at 09d869980fc87bf6a06438191c8b444d4edd3afa.
+
+The staged review checked 65 files, 300 relative links, PNG chunk CRC/metadata and restricted-file/private-data patterns, with zero issues. 26 historical/pilot/final unique creative-composition comparison images and five integrated final screen-composite evidence images were reviewed. All prior released artwork and evidence remain preserved.
+
+Public repository access returned HTTP 200. All 65 changed files plus 60 unique relative README link targets (107 unique files after deduplication) were anonymously downloaded at the exact committed SHA and their Git blob hashes matched, 107/107. Six original Livnat historical documents were fetched anonymously from the pinned independent branch commit and matched their exact branch blobs, 6/6. [Release blob evidence](../artifacts/academic-excellence-validation/anonymous-verification.json) · [Livnat blob evidence](../artifacts/academic-excellence-validation/anonymous-livnat-verification.json).
+
+Standalone stock frames, eight normalized source excerpts, original source footage, song recordings, all full films, private review page and lecturer-owned materials remain local. The final approved MP4 hash is unchanged. No public complete-film publication or Moodle submission occurred. Lecturer-accessible external viewing remains pending applicable rights and recipient authorization.

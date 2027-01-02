@@ -134,3 +134,5 @@ These are observed project lessons. Individual student reflection responses are 
 [Permanent publication policy](docs/publication-policy.md) · [Detailed development decisions](docs/development-decisions.md)
 
 [Verified final public release](docs/final-release-audit.md).
+
+[Verified academic evidence release](docs/academic-excellence-release-audit.md).
