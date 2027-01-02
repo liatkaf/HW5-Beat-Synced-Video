@@ -11,7 +11,7 @@ A cinematic 3D-comedy music video about AI coursework, hallucinations, deadlines
 
 Click the thumbnail or viewing link to open the approved film in Google Drive. Liat has authorized sharing the link here and reports successful playback in an incognito window without sign-in or an access request. [Viewing access and provenance](docs/final-video-access.md).
 
-[**Eight-source evidence**](artifacts/final-source-evidence/README.md) · [**Visual development comparison**](artifacts/development-comparison/README.md) · [Requirements traceability](docs/final-requirements-traceability.md) · [Livnat’s recovered independent evidence](docs/livnat-contribution-evidence.md) · [Liat reflection draft](docs/reflection-liat.md) · [Livnat reflection template](docs/reflection-livnat.md)
+[**Eight-source evidence**](artifacts/final-source-evidence/README.md) · [**Visual development comparison**](artifacts/development-comparison/README.md) · [Requirements traceability](docs/final-requirements-traceability.md) · [Livnat’s recovered independent evidence](docs/livnat-contribution-evidence.md) · [Liat’s personal reflection — רפלקציה אישית](docs/reflection-liat.md) · [Livnat reflection template](docs/reflection-livnat.md)
 
 [Final production](docs/final-production-report.md) · [Validation](docs/final-validation-report.md) · [Academic audit](docs/final-red-team.md) · [Submission checklist](docs/final-submission-checklist.md) · [Development journey](docs/development-journey.md)
 
@@ -116,7 +116,7 @@ The combined one-command wrapper is [reproduce-final.ps1](scripts/reproduce-fina
 2. Human creative feedback, isolated acting layers and actual decoded-frame inspection improve visual fidelity and continuity.
 3. Supported beat boundaries, explicit frame timing and measured loudness give reproducible quality; a passing automatic checker cannot certify licensing or every academic requirement.
 
-These are observed project lessons. Individual student reflection responses are outstanding. [Liat’s template](docs/reflection-liat.md) · [Livnat’s template](docs/reflection-livnat.md).
+These are observed project lessons. Liat’s personal reflection (in Hebrew) is now included at her request, covering creative quality versus technical correctness, human supervision of AI, and the value of an early high-resolution pilot. [Liat’s personal reflection](docs/reflection-liat.md) · [Livnat’s separate reflection template — pending](docs/reflection-livnat.md).
 
 ## Development archive
 
