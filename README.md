@@ -122,3 +122,5 @@ These are observed project lessons. Individual student reflection responses are 
 | Final · Student approval and loudness | [Final report](docs/final-production-report.md) · [Validation](docs/final-validation-report.md) · [Requirements](REQUIREMENTS.md) · [Task record](TASKS.md) |
 
 [Permanent publication policy](docs/publication-policy.md) · [Detailed development decisions](docs/development-decisions.md)
+
+[Verified final public release](docs/final-release-audit.md).
