@@ -68,3 +68,5 @@ The new local final-v4-cinematic.mp4 is 1920 × 1080, 30 FPS, 1,273 decoded fram
 ![Cinematic final golden token payoff](artifacts/phase7b-validation/S16.png)
 
 Latest render command: \`powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\render-cinematic.ps1 -Timeline timeline-cinematic.json -Output final-v4-cinematic.mp4\`.
+
+[Verified public release audit](docs/phase7b-release-audit.md).
