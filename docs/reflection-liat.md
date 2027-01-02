@@ -1,17 +1,21 @@
-# Liat — personal reflection draft awaiting review and approval
+# רפלקציה אישית — ליאת
 
-**Draft grounded in documented project work. Liat must review, edit into her own words and approve before treating this as her personal reflection.**
+**LIATLVNT · HW5 — JUST ONE MORE PROMPT**
 
-I supplied the project concept, initiated and supervised the engineering workflow with Codex, and personally corrected the lyric spelling PROMTIM to PROMPTIM before creating Version B. I chose the faster song after comparing the two measured candidates and approved the supported beat data and lyric timing. Livnat authored the original lyrics, rewrote five lines and generated Version A.
+## 1. מה היה החלק המאתגר ביותר עבורך?
 
-I directed the visual approach and evaluated whether it remained faithful to the approved character designs and storyboard. Two technically validated versions did not meet the intended creative quality: the V2 approach was not sufficiently faithful to the storyboard, and V3 enlarged the small original panels, compromising sharpness and motion. I rejected these approaches and approved a short high-resolution cinematic pilot before authorizing the full rebuild.
+החלק המאתגר ביותר עבורי היה הפער בין התוצר שדמיינתי לבין התוצרים הראשונים שקיבלתי מהסוכן. למרות שהסרטונים עברו בהצלחה את הבדיקות הטכניות של המרצה, לא הייתי מרוצה מאיכותם הוויזואלית, מהתנועה ומההיצמדות לסטוריבורד. נדרשתי לזהות את הבעיות, להגדיר אותן בצורה מדויקת ולשנות את שיטת העבודה של הסוכן עד לקבלת תוצר שתאם את החזון היצירתי שלי. האתגר המרכזי היה לדעת מתי לא להסתפק בתוצאה שה-AI מציג כמוצלחת.
 
-The project demonstrates a distinction between measurable technical correctness and creative judgment. A checker can establish duration, beat cuts, subtitle ordering and complete credits, while human review is necessary to assess visual coherence, expressive acting and whether evidence meets the assignment. The pilot reduced the risk of committing to another full render. The final audio normalization improved loudness while preserving the encoded picture and synchronization, and I approved the final result.
+## 2. מה הייתה התובנה החשובה ביותר שלמדת?
 
-My documented decisions illustrate active supervision: specifying approval gates, reviewing alternatives, asking for evidence, rejecting weak creative approaches and approving a tested improvement. For the final three personal learning sentences, I will confirm what I personally found difficult and what I would do differently next time.
+התובנה המרכזית שלי היא ששימוש יעיל בבינה מלאכותית אינו מסתכם בכתיבת פרומפט וקבלת תוצר. מדובר בתהליך ניהולי הכולל אפיון, תכנון, קבלת החלטות, בקרת איכות ושיפור מתמשך. למדתי שקיימת הבחנה משמעותית בין הצלחה טכנית להצלחה יצירתית: העובדה שסרטון עבר 15 מתוך 15 בדיקות אינה מבטיחה שהוא איכותי, מעניין או תואם את הכוונה המקורית. לסוכן יש יכולת ביצוע גבוהה, אך האחריות להערכת התוצר ולקביעת רף האיכות נשארת בידי האדם.
 
-**For Liat to complete in her own words:**
+## 3. מה היית עושה אחרת בפרויקט הבא?
 
-- The most difficult part for me was ...
-- The most important decision or lesson was ...
-- In my next AI-assisted project, I would ...
+בפרויקט הבא הייתי מגדירה מראש מדדי איכות ויזואליים לצד הדרישות הטכניות, ובונה פיילוט קצר להערכת שיטת ההפקה לפני יצירת התוצר המלא. בפרויקט הנוכחי יצרנו מספר גרסאות של הקליפ לפני שזיהינו שהבעיה המרכזית נבעה משימוש בתמונות סטוריבורד ברזולוציה נמוכה כחומר גלם. המעבר ליצירת תמונות איכותיות ולבדיקת פיילוט קצר אפשר לשפר משמעותית את התוצאה. עבודה כזו כבר מתחילת הפרויקט הייתה יכולה לחסוך זמן, טוקנים וסבבי תיקונים מיותרים.
+
+---
+
+**תיעוד תומך:** [השוואת גרסאות](../artifacts/development-comparison/README.md) · [דוח ההפקה הסופי](final-production-report.md) · [חלוקת העבודה](../COLLABORATION.md)
+
+הרפלקציה נוסחה בסיוע AI על בסיס המשוב וההחלטות שתועדו לאורך העבודה, ושולבה לבקשת ליאת. הרפלקציה האישית של לבנת נותרה נפרדת.
