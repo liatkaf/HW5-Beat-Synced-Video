@@ -1,0 +1,120 @@
+{
+  "final-v4-cinematic.mp4": {
+    "sha256": "d01b1b6aee9168cb816029b04ed29849c0a9611aefd017e6735dc798c6aacac8",
+    "bytes": 27410125,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": "30/1",
+    "decoded_frames": 1273,
+    "max_cfr_timestamp_error_seconds": 3.3333333604446125e-07,
+    "video_duration": 42.433333,
+    "audio_duration": 42.4,
+    "audio_video_difference_ms": 33.33299999999895,
+    "audio_correlation": 0.9991905642506487,
+    "audio_samples": 2035200,
+    "full_decode": true
+  },
+  "work/phase7b-cinematic/alternative-full.mp4": {
+    "sha256": "c6e9a0314e0dccc0792b2c63b229c2649a0d43c04cbff5971ef2e9cae4ad90b1",
+    "bytes": 27294489,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": "30/1",
+    "decoded_frames": 1273,
+    "max_cfr_timestamp_error_seconds": 3.3333333604446125e-07,
+    "video_duration": 42.433333,
+    "audio_duration": 42.4,
+    "audio_video_difference_ms": 33.33299999999895,
+    "audio_correlation": 0.9991905642506487,
+    "audio_samples": 2035200,
+    "full_decode": true
+  },
+  "checker_exit": 0,
+  "environment_exit": 0,
+  "tests_exit": 0,
+  "baseline_sha256": "7bedc5f169ce6ba494bb9c150f56f00aa6afaf888500998b57019e9dead106cc",
+  "v2_sha256": "83e55b4aced774135e69079f5ff3d61a6fee7830392f34a35cb378b4df4f0916",
+  "song_sha256": "91dcc65a90a20adaefecb7453fe929384674003469700df8658060ea5c1fb656",
+  "unchanged_cut_boundaries": true,
+  "max_beat_deviation_frames": 0.5000000000000782,
+  "render_runs": [
+    {
+      "output": "final-v4-cinematic.mp4",
+      "sha256": "d01b1b6aee9168cb816029b04ed29849c0a9611aefd017e6735dc798c6aacac8",
+      "seconds": 626.1935580000063
+    },
+    {
+      "output": "alternative-full.mp4",
+      "sha256": "c6e9a0314e0dccc0792b2c63b229c2649a0d43c04cbff5971ef2e9cae4ad90b1",
+      "seconds": 645.6191403999983
+    }
+  ],
+  "changed_json_field": "slots[14].stock_use.clip",
+  "changed_reference": "clips/stock-01.mp4",
+  "all_other_json_fields_equal": true,
+  "untouched_normalized_slots_identical": 15,
+  "credited_stock_files_retained": 8,
+  "actual_licensed_video_sources_in_master": 8,
+  "actual_stock_scene": [
+    {
+      "scene": "S01",
+      "clip": "clips/stock-01.mp4",
+      "seconds": 1.0,
+      "role": "clock macro match cut"
+    },
+    {
+      "scene": "S04",
+      "clip": "clips/stock-03.mp4",
+      "seconds": 0.5,
+      "role": "AI processing on the actual laptop monitor before objects emerge"
+    },
+    {
+      "scene": "S08",
+      "clip": "clips/stock-02.mp4",
+      "seconds": 0.9666666666666667,
+      "role": "hand-writing macro match cut"
+    },
+    {
+      "scene": "S09",
+      "clip": "clips/stock-05.mp4",
+      "seconds": 0.5333333333333333,
+      "role": "digital progress display inside monitor before golden success"
+    },
+    {
+      "scene": "S10",
+      "clip": "clips/stock-06.mp4",
+      "seconds": 0.9,
+      "role": "moving digital process inside laptop as prompt cards appear"
+    },
+    {
+      "scene": "S12",
+      "clip": "clips/stock-07.mp4",
+      "seconds": 1.5,
+      "role": "red-graded moving warning-screen background with original icon preserved"
+    },
+    {
+      "scene": "S14",
+      "clip": "clips/stock-04.mp4",
+      "seconds": 1.5,
+      "role": "dark moving processing surface inside frozen interface with cursor and meter protected"
+    },
+    {
+      "scene": "S15",
+      "clip": "clips/stock-08.mp4",
+      "seconds": 1.0333333333333334,
+      "role": "red time-spiral deadline pressure cutaway"
+    }
+  ],
+  "renderer_sha256": "7e9fec80950189db01bfe91fe6d6843dae84c12610fac351798ca60477452b69",
+  "browser_playback": "PLAYBACK PASS {\"duration\":42.433333,\"currentTime\":0.16,\"videoWidth\":1920,\"videoHeight\":1080}",
+  "baseline_v3_sha256": "7b5e73757249030c4c0e379e3d3a047fe9b8cf9ae6ee630e6ccc2629d04cb803",
+  "pilot_sha256": "12bc5e7795181c2bd741ead003ca2db6c8787a90f17e716b3e181c95e5b56793",
+  "visual_scene_frames_inspected": 16,
+  "rendered_subtitle_cues_inspected": 10,
+  "stock_midpoint_frames_inspected": 8,
+  "licensed_clip_qualification": "Eight visibly integrated sources; lecturer confirmation of composites and trimming remains pending."
+}

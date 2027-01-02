@@ -2,7 +2,7 @@
 ## לבנת וליאת נגד הטוקנים
 LIATLVNT · Liat and Livnat · Bar-Ilan University · Dr. Yoram Segal
 
-Phase 6 is the current storyboard-driven master. Liat rejected the Phase 5 visual approach, and the separate local `final-v3-storyboard.mp4` directly animates the original 16 approved storyboard panels. Both earlier films and the approved song remain preserved. [Current production report](docs/phase6-production-report.md) · [16-scene visual comparison](artifacts/phase6-validation/README.md) · [Licensing assessment](docs/phase6-licensing.md). Final student screening and the eight-used-clips requirement remain unresolved.
+Phase 7B is the latest cinematic production, following student approval of the Phase 7A native high-resolution pilot methodology. The new local film is **final-v4-cinematic.mp4**. [Production report](docs/phase7b-production-report.md) · [16-scene comparison gallery](artifacts/phase7b-validation/README.md) · [Licensing](docs/phase7b-licensing.md) · [Submission checklist](docs/phase7b-submission-checklist.md).
 
 ## Development record
 
@@ -15,6 +15,7 @@ Phase 6 is the current storyboard-driven master. Liat rejected the Phase 5 visua
 | 4 · Production | [Completed first-cut report](docs/phase4-production-report.md) · [Approved original scene gallery](artifacts/phase4-scenes/README.md) · [Credits](sources.csv) · [Final timeline](timeline.json) · [Subtitles](lyrics.srt) · [33-test log](artifacts/phase4-validation/tests.txt) · [15/15 checker](artifacts/phase4-validation/check-project.txt) · [Release audit](docs/phase4-release-audit.md) |
 | 5 · Historical polish | [Phase 5 production record — subsequently rejected](docs/phase5-production-report.md) · [Original red-team report](docs/phase5-red-team.md) |
 | 6 · Storyboard master | [**Original-to-rendered 16-scene gallery**](artifacts/phase6-validation/README.md) · [Production report](docs/phase6-production-report.md) · [Timeline](timeline-storyboard.json) · [Actual validation](artifacts/phase6-validation/verification.json) · [Licensing status](docs/phase6-licensing.md) |
+| 7A/7B · Cinematic production | [**16-scene gallery**](artifacts/phase7b-validation/README.md) · [Native assets](artifacts/phase7b-scenes/README.md) · [Cinematic timeline](timeline-cinematic.json) · [Production report](docs/phase7b-production-report.md) |
 | Collaboration and development practice | [Student contributions](COLLABORATION.md) ? [Task tracker](TASKS.md) ? [Prompt archive](PROMPTS.md) ? [AI usage](ai-usage.md) ? [Permanent publication policy](docs/publication-policy.md) ? [Verified Phase 3 release audit](docs/phase3-release-audit.md) |
 
 ![Approved Liat and Livnat character reference sheet](artifacts/phase3-review/character-reference.png)
@@ -59,3 +60,11 @@ The separate local `final-v2.mp4` preserves the Phase 4 baseline and the approve
 The student rejected the Phase 5 visual approach and required the original approved sixteen-panel artwork as the visual source. The separate local `final-v3-storyboard.mp4` directly animates all sixteen original compositions. [Production report](docs/phase6-production-report.md) · [**16-scene original-to-rendered visual gallery**](artifacts/phase6-validation/README.md) · [Storyboard timeline](timeline-storyboard.json) · [Actual validation](artifacts/phase6-validation/verification.json) · [Master licensing assessment](docs/phase6-licensing.md). The original reviewed Hebrew subtitle file [lyrics-v2.srt](lyrics-v2.srt) and the Version B song remain unchanged. The master contains one genuinely visible licensed screen texture; all eight original sources remain preserved and credited, and the eight-used-clips academic condition remains unresolved.
 
 ![Animated storyboard detail comparison](artifacts/phase6-validation/animated-detail-comparison.png)
+
+## Phase 7B · actual cinematic quality and validation
+
+The new local final-v4-cinematic.mp4 is 1920 × 1080, 30 FPS, 1,273 decoded frames, 42.433333 seconds and 27.41 MB. All 15 original scene cuts remain within 0.5 frame of measured supported beats; A/V difference 33.333 ms. The lecturer checker passed 15/15 and all 33 automated tests passed. Chrome playback was verified. Eight distinct licensed footage excerpts are genuinely visible, with lecturer acceptance of screen composites pending. [Measured results](artifacts/phase7b-validation/verification.json) · [Full-film JSON replacement](docs/phase7b-replacement.md) · [Final audit](docs/phase7b-red-team.md).
+
+![Cinematic final golden token payoff](artifacts/phase7b-validation/S16.png)
+
+Latest render command: \`powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\render-cinematic.ps1 -Timeline timeline-cinematic.json -Output final-v4-cinematic.mp4\`.

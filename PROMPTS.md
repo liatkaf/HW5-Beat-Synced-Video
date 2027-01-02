@@ -2892,3 +2892,8 @@ approved 16-panel storyboard brought to life.
 Storyboard fidelity is the central creative goal.
 Technical compliance must be preserved and
 independently verified.
+
+## Phase 7A and 7B
+Student rejected the low-resolution master, approved the cinematic pilot methods and requested all sixteen scenes, eight meaningful footage uses, exact subtitles, full validation and repository evidence. [Exact pilot image prompts](artifacts/phase7b-scenes/pilot-prompts.md) · [Exact Phase 7B image prompts](artifacts/phase7b-scenes/imagegen-prompts.json).
+
+Exact student instructions: [Phase 7A](docs/phase7a-student-request.md) and [Phase 7B](docs/phase7b-student-request.md), with workstation path redacted. Exact local versions are retained.

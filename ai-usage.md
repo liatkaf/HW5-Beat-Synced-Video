@@ -34,3 +34,6 @@ One student Phase 5 direction and agent execution (repeated request recognized a
 ## Phase 6
 
 One student Phase 6 instruction, deterministic original-pixel restoration and animation (OpenCV/Pillow, FFmpeg), preliminary preview and two corrected full renders, full decoded audit and browser playback. No image generation or music generation requests were used; exact agent token consumption is unavailable.
+
+## Cinematic production
+Phase 7A: nine image requests and 365-frame pilot. Phase 7B: eighteen new image requests; nine approved pilot assets copied byte-for-byte. Exact token counts are unavailable. No music generation or paid image-to-video services used. [Prompt record](artifacts/phase7b-scenes/imagegen-prompts.json).

@@ -1,0 +1,44 @@
+{
+  "film": "cinematic-quality-pilot.mp4",
+  "sha256": "12bc5e7795181c2bd741ead003ca2db6c8787a90f17e716b3e181c95e5b56793",
+  "bytes": 7287199,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": "30/1",
+  "video_codec": "h264",
+  "pixel_format": "yuv420p",
+  "decoded_frames": 365,
+  "full_decode": true,
+  "max_cfr_timestamp_error_seconds": 3.333333342681044e-07,
+  "video_duration_seconds": 12.166667,
+  "audio_duration_seconds": 12.166667,
+  "audio_video_difference_ms": 0.0,
+  "original_song_excerpt_start_seconds": 8.2,
+  "original_song_excerpt_end_seconds": 20.366666666666667,
+  "audio_samples": 584000,
+  "expected_source_excerpt_samples": 584000,
+  "audio_zero_lag_correlation_to_original_excerpt": 0.9990793849126445,
+  "max_beat_deviation_frames": 0.5000000000000782,
+  "internal_cut_count": 4,
+  "exact_approved_caption_cues": 3,
+  "baseline_hashes_preserved": {
+    "final.mp4": "7bedc5f169ce6ba494bb9c150f56f00aa6afaf888500998b57019e9dead106cc",
+    "final-v2.mp4": "83e55b4aced774135e69079f5ff3d61a6fee7830392f34a35cb378b4df4f0916",
+    "final-v3-storyboard.mp4": "7b5e73757249030c4c0e379e3d3a047fe9b8cf9ae6ee630e6ccc2629d04cb803",
+    "song.mp3": "91dcc65a90a20adaefecb7453fe929384674003469700df8658060ea5c1fb656"
+  },
+  "original_generated_scene_count": 5,
+  "supporting_generated_assets": 4,
+  "native_resolution": [
+    1672,
+    941
+  ],
+  "stock_used_in_pilot": 0,
+  "licensed_full_film_requirement": "Unresolved; pilot is 12.167 s and not submission film",
+  "render_seconds": 96.44093720000001,
+  "browser_playback": "PLAYBACK PASS {\"duration\":12.166667,\"currentTime\":0.12,\"videoWidth\":1920,\"videoHeight\":1080}",
+  "prior_manifest_files_verified": 45,
+  "public_release": "Not published: private pilot approval checkpoint"
+}

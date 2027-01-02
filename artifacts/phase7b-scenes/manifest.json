@@ -1,0 +1,245 @@
+[
+  {
+    "file": "S01-glance.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "9a48297934ffac10e558ced2fd0fb3a0fa1da0a4522f96a3c439bb5730f87622",
+    "origin": "native Phase 7B ImageGen"
+  },
+  {
+    "file": "S01.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "c8b6d56636121c6cd92368d27a65ddfca9caa7e12bfdb0322d7b886332162668",
+    "origin": "native Phase 7B ImageGen"
+  },
+  {
+    "file": "S02-clean.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "83070af72d90a0a29296139f000aa7673f72d2bea31c049507b85763ce948e28",
+    "origin": "native Phase 7B ImageGen"
+  },
+  {
+    "file": "S02.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "7f497e945b8ecb904836ec53b409e738a02be38b9b6f84b7a5b0445b16dc7522",
+    "origin": "native Phase 7B ImageGen"
+  },
+  {
+    "file": "S03-whisper.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "6ceb9ec0c7308c560d15cc7200f75882ec99f2d2e8392daed4375761d0470a67",
+    "origin": "approved Phase 7A exact copy"
+  },
+  {
+    "file": "S03.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "5e955f79de5c1501b93226d9aec99189566c802ac0ea31d113f7539a3be4f2cd",
+    "origin": "approved Phase 7A exact copy"
+  },
+  {
+    "file": "S04-clean-plate.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "adee0b6948ffdfcb1ec3debca65ad1ea694d18a748156b3424328c2f6ce147dd",
+    "origin": "approved Phase 7A exact copy"
+  },
+  {
+    "file": "S04.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "25ee4467c5ccd240814fffcd31aac33857dc3c18ee3b7eefe690dbb6c098b725",
+    "origin": "approved Phase 7A exact copy"
+  },
+  {
+    "file": "S05-anticipation.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "4ca906d7ec6566af9d39800f3582369b68a5ce66b583382e3b844d364673bd7a",
+    "origin": "approved Phase 7A exact copy"
+  },
+  {
+    "file": "S05.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "b732194563688b1780b0498e5b9bcf63be8acb046befcfc6d727cbf2769342b4",
+    "origin": "approved Phase 7A exact copy"
+  },
+  {
+    "file": "S06-typing.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "6e8dc6fa8915ab01876417cf7da62ef904a20a45f15dda802d843eaf9db44981",
+    "origin": "approved Phase 7A exact copy"
+  },
+  {
+    "file": "S06.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "5e7411970a0bce0721ef82821824eaefa367ff164b091a7074561c2b2d26b962",
+    "origin": "approved Phase 7A exact copy"
+  },
+  {
+    "file": "S07.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "08c88830f7bee3be6221b5a3c39882e9fc2e32f45b75ee0f9332543fb0ba2203",
+    "origin": "approved Phase 7A exact copy"
+  },
+  {
+    "file": "S08-writing.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "07244c13dedc37afd3f05405235a83952b7127d55636eacc97c09cdcaa35ec0f",
+    "origin": "native Phase 7B ImageGen"
+  },
+  {
+    "file": "S08.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "df6738fa72564eccd2e0cae3244392c16b870130bcb713fb44e72d364da2705d",
+    "origin": "native Phase 7B ImageGen"
+  },
+  {
+    "file": "S09.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "ae50cf5c8bfe9bac3b51bd23af9463824b401ca3525d7789a08015b35d6bbabd",
+    "origin": "native Phase 7B ImageGen"
+  },
+  {
+    "file": "S10-clean.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "036ba88ba4ce6af18a5254426380490ccded03366815d881705cd5bda5db62eb",
+    "origin": "native Phase 7B ImageGen"
+  },
+  {
+    "file": "S10.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "458f4ee5a31a3a84ab5b7cdd840210b71974d58c7cae6a03ea67de1430b5a824",
+    "origin": "native Phase 7B ImageGen"
+  },
+  {
+    "file": "S11.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "5adb08dce6e1a687f23fd4a5146bf0d9da606310d0e5fdb8b396fb1440ac37ed",
+    "origin": "native Phase 7B ImageGen"
+  },
+  {
+    "file": "S12.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "eaff83bf1bc20ffcf97cc9a5dd6f0a3ba851e62cb39cd63861ff83e5f136f419",
+    "origin": "native Phase 7B ImageGen"
+  },
+  {
+    "file": "S13-reaction.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "f88cfb3796b91e3f6187ef72be929c0ac84f07cdc6d4d1099e56b77d31ce5681",
+    "origin": "native Phase 7B ImageGen"
+  },
+  {
+    "file": "S13.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "a20738562fc099b011e8f66e0f93a2e9ceab91d286acc565d70417a3c48675ba",
+    "origin": "native Phase 7B ImageGen"
+  },
+  {
+    "file": "S14.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "5f544967d3a56ae2fd5da0e9e1706c122e95c925b299510353dc1c270c4d52f8",
+    "origin": "native Phase 7B ImageGen"
+  },
+  {
+    "file": "S15-typing.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "545ed747ee3a370e46d830d197aafb5123784e1421dba25207b4978dd4eb13dc",
+    "origin": "native Phase 7B ImageGen"
+  },
+  {
+    "file": "S15.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "8d971f3cf57afe0e5497c674f78bc921e2a8397d5689035e9df294824d2d163b",
+    "origin": "native Phase 7B ImageGen"
+  },
+  {
+    "file": "S16-smile.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "79c2473e645b8729bd494d38e6ce524e032a33d1144446d713644ec6f7028147",
+    "origin": "native Phase 7B ImageGen"
+  },
+  {
+    "file": "S16.png",
+    "native_resolution": [
+      1672,
+      941
+    ],
+    "sha256": "6ca3e3c353ed243bc129d0c2ecc626deb0dc40e58ef4a984b8fea76c30ffb789",
+    "origin": "native Phase 7B ImageGen"
+  }
+]

@@ -1,0 +1,88 @@
+{
+  "main": {
+    "common": "ONE freshly composed, full-bleed native landscape 16:9 cinematic 3D comedy production frame at highest available native resolution, at least 1280x720. First reference exact character identity and design and palette. Second reference is the original approved storyboard composition, DIRECTOR'S REFERENCE only, recreate at high native resolution with entirely new rendered detail rather than scaling a panel. Match the approved Phase 7A pilot: high quality original rounded stylized expressive 3D animation, soft realistic matte textures, light golden blonde wavy shoulder-length hair, vivid blue eyes, purple sweater and gold hoops, no head covering for Liat; Livnat has vivid green eyes, visible blonde hair, warm amber partial draped cloth head covering, cream modest sweater. Same wood university classroom desks, windows and navy unbranded laptops, warm amber, deep navy, purple and cream palette. Clear expressive faces and natural fingers, purposeful depth, sharp full-frame imagery. Restore exact original framing and narrative objects. No storyboard numbering, contact sheet borders, blurred sidebars, titles, logos, watermarks or extraneous words. ",
+    "specs": [
+      [
+        "S01",
+        "Two students entering university classroom, Liat left and Livnat right, backpacks, cheerful optimism, original wall clock upper right showing 3:00, warm golden classroom, exactly the approved medium two shot."
+      ],
+      [
+        "S02",
+        "Original classroom tabletop, left edge of navy laptop, warm coffee mug foreground, three distinct growing piles of assignment paperwork from small left to tall right, original golden curved arrows between piles and three golden emphasis rays above largest stack, clean papers, no text. Preserve the precise still-life framing."
+      ],
+      [
+        "S08",
+        "Both focused side-by-side writing intensely at desks, Liat on left purple sweater blue eyes, Livnat right cream sweater amber partial headscarf green eyes, real notebooks and pens, navy laptops, coffee mug, stacks of books. Match original medium composition."
+      ],
+      [
+        "S09",
+        "Over shoulders of Liat left and Livnat right, navy laptop in center with a glowing cream document, golden circular success checkmark medal and warm golden rays. Preserve actual original monitor arrangement, no written text."
+      ],
+      [
+        "S10",
+        "Over shoulders of Liat on left and Livnat right inside classroom, original laptop with many distinct colorful floating fictional prompt cards, cream/purple/red/gold cards with simple dot and slider icons, no words, layered perspective, original composition."
+      ],
+      [
+        "S11",
+        "Exact classroom desk close-up of the original cream ceramic coffee cup with warm amber horizontal stripe, steam rising, surrounded by distinct colorful floating purple/gold/red prompt cards with simple dot, slider and cube graphics. No words, no characters, original composition, cinematic depth."
+      ],
+      [
+        "S12",
+        "Over-the-shoulder view Liat left and Livnat right, navy laptop centered, dark deep red screen with prominent glowing red warning triangle with exclamation mark and original empty thin red rounded loading bar beneath, red reflected lighting. Leave ample interior dark red background behind warning icon for animated screen texture, no words."
+      ],
+      [
+        "S13",
+        "Exact original diagonal split: Liat left blue eyes, blonde wavy hair, purple sweater, one hand holding head, extremely anxious open mouth, Livnat right green eyes, blonde hair amber partial head covering, cream sweater, frightened expressive raised eyebrows. Tight close-up split by fine cream diagonal line, original classroom behind."
+      ],
+      [
+        "S14",
+        "Exact macro original dark navy digital interface: large white frozen arrow pointer with blue ice icicles, small white snowflake, bright red rounded token meter at right with symbolic stack of red coins and seven small outlined rectangular blocks, first four red lit, three empty dark. Frost on top and screen edges, no letters or extra graphics."
+      ],
+      [
+        "S15",
+        "Both students determined and typing frantically behind navy laptops, Liat left purple, Livnat right cream with partial amber head covering, warm classroom, original dramatic red digital countdown centered above their heads showing exactly 00:17:36, red clock icon and red warning rays, no other text. Keep countdown high and readable."
+      ],
+      [
+        "S16",
+        "Original hopeful smile exchange, Liat left purple sweater blue eyes, Livnat right cream sweater green eyes partial amber head covering, two navy laptops foreground, a golden glowing interface at bottom center showing one symbolic golden token at right, cream rounded progress frame with sparkle on left. Warm golden classroom lighting, both smile at each other. Preserve original visual payoff."
+      ]
+    ]
+  },
+  "support": [
+    [
+      "S02-clean",
+      "S02",
+      "Edit only the three paper stacks and yellow arrows/rays: remove them entirely to create a clean plate of the exact original warm tabletop, background chairs and desks. Keep left laptop, red mug, notebook, pens and all framing/perspective identical. This is an aligned animation background plate. No new objects or text."
+    ],
+    [
+      "S10-clean",
+      "S10",
+      "Edit only the floating prompt cards: remove all colorful cards and reveal the original underlying laptop screen with clean deep navy-purple blank screen. Preserve keyboard, desk, books, students' shoulders and classroom exactly. Preserve camera and geometry; aligned clean plate for separate floating cards. No words or new objects."
+    ],
+    [
+      "S01-glance",
+      "S01",
+      "Subtle aligned acting keyframe: preserve all original composition, clock, backpacks, wardrobe, hands, lighting and classroom. Liat closes her smile slightly and looks a little toward Livnat; Livnat glances slightly upward toward the wall clock, smiling. Keep heads aligned and change only eyes and mouth, original blue and green eye colors. No extra text."
+    ],
+    [
+      "S08-writing",
+      "S08",
+      "Edit only the two original hands holding pens: shift pen tips a few pixels along their open notebooks, natural writing gesture. Keep all faces, pose, clothing, laptops, desks, lighting and identical camera framing. Same native widescreen, no new objects."
+    ],
+    [
+      "S13-reaction",
+      "S13",
+      "Slightly alternate expressions for animation keyframe: Liat's and Livnat's mouths less open, brows slightly higher, anxious eye gaze toward screen, preserving their exact identities, hands, hair and original diagonal composition and classroom. Only subtle face expression changes."
+    ],
+    [
+      "S15-typing",
+      "S15",
+      "Edit only both students' visible hands and fingers on the keyboards into the next subtle keypress pose. Keep exact faces, clothing, countdown 00:17:36 and red sign, screen direction, original perspective, lighting and both laptop positions. No new words or objects."
+    ],
+    [
+      "S16-smile",
+      "S16",
+      "Subtle joyful ending acting keyframe of the exact original composition. Liat and Livnat smile a little wider at each other, eyes soften, mouths slightly open in affectionate shared amusement, same heads aligned, wardrobe and original golden token graphic, same lighting and classroom. Only change expressions. No added text."
+    ]
+  ]
+}
