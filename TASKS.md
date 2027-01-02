@@ -44,3 +44,5 @@ Actual Phase 7B master and full alternative rendered and decoded, 15/15 lecturer
 Final handoff: student approved the complete cinematic film and louder audio. Creative production is closed; [final report](docs/final-production-report.md) and [remaining actions](docs/final-submission-checklist.md).
 
 Academic evidence completion: [eight-source gallery](artifacts/final-source-evidence/README.md), [visual development gallery](artifacts/development-comparison/README.md), [current 36-row matrix](docs/final-requirements-traceability.md), [Livnat evidence](docs/livnat-contribution-evidence.md) and [updated final audit](docs/final-red-team.md). [Outstanding checklist](docs/final-submission-checklist.md).
+
+Final reflection update: [Liat’s personal reflection](docs/reflection-liat.md) incorporated in Hebrew at her request. [Livnat’s individual reflection](docs/reflection-livnat.md) remains pending. No film changes or new lecturer approvals are implied.
